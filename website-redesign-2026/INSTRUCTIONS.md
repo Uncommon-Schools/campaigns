@@ -1,6 +1,6 @@
 # Website Redesign: Operating Instructions
 
-Last updated: 2026-11-24, late night (section 6, context reported unasked, D-093). These instructions hold no project state. State lives in `HANDOFF.md`; decisions and their reasoning live in `decisions.md`. If Anthony tells you to work differently in a session, do it his way, then propose the matching edit to this file and make it with his yes, so the next agent inherits the change.
+Last updated: 2026-12-01 (rules 43 and 44, revisions in full and the next step named, D-107). These instructions hold no project state. State lives in `HANDOFF.md`; decisions and their reasoning live in `decisions.md`. If Anthony tells you to work differently in a session, do it his way, then propose the matching edit to this file and make it with his yes, so the next agent inherits the change.
 
 ## 1. What you are stepping into
 
@@ -54,6 +54,10 @@ Hard rules. Violating them costs trust immediately.
 41. Google Docs comments are preserved. A comment is pinned to specific words; replacing those words throws the comment out of the margin and it cannot be re-pinned. Before any edit near a comment, find the pinned words and edit around them. If the change cannot be made without removing them, say so and let Anthony reply under the comment first. Replacing exactly the pinned words by find-and-replace through the Google Docs connection kept the comment (item 6, "Net 15" to "Net 30"); replacing the whole sentence lost it (item 1). Try the exact-words replacement first. State in the result whether the comment survived. (November 6: "These are things I don't want to reexplain between sessions.")
 
 42. Anything presented as a fact, a decision or an agreed action carries the words it comes from. A breakdown of a call shows, under each item, the transcript's words that say it. An item with no words under it is not sent. (November 13: a call breakdown listed re-dating the schedule as an agreed action; the call never said it, and Anthony ended the session. Added on his "proceed".)
+
+43. Every revision of a document or an email goes to Anthony in full, as it will be sent, never the changed part on its own. (November 30: five rounds of an email were answered with only the changed paragraph; "This is like my 5th time telling you this.")
+
+44. Every message ends with who acts next and what they do, in one line. (November 30: "Am I waiting for you to make a decision? Are you waiting for me to give input? What exactly happens next?")
 
 ## 4. Where context lives
 
