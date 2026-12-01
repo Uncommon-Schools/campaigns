@@ -16,7 +16,7 @@ Where things stand on December 1: Lindsey Miller is the copywriter, working from
 
 Uncommon Schools is rebuilding uncommonschools.org and its five regional sites with the agency Spinutech. WordPress multisite, soft launch January to February 2027, live by end of March 2027. In the approved taxonomy the regional sites become folders of uncommonschools.org.
 
-- **Copy.** Copywriting is Uncommon's; Spinutech populates the CMS (D-015). Lindsey's SOW of November 2: $30,000 fixed, up to 350 pages, completion January 28, 2027. The counter SOW, https://docs.google.com/document/d/10GsXJ7YMgGbHqSIZFCrV-gdEO37bx0KrfeHQpQUpP7I/edit, is Uncommon's answer; unsigned. Net 30 days waits on Annette Riffle. Anthony posts his own replies; the code agent never replies to, resolves or adds a comment, and never accepts a suggestion.
+- **Copy.** Copywriting is Uncommon's; Spinutech populates the CMS (D-015). Lindsey's SOW of November 2: $30,000 fixed, up to 350 pages, completion January 28, 2027. The counter SOW, https://docs.google.com/document/d/10GsXJ7YMgGbHqSIZFCrV-gdEO37bx0KrfeHQpQUpP7I/edit, is Uncommon's answer; unsigned. Net 30 days waits on Annette Riffle. The code agent never replies to, resolves or adds a comment, and never accepts a suggestion.
 - **SEO.** Spinutech's (Portia, November 10): Julie Rooda built the inventory's keywords and metadata.
 - **Design.** Spinutech's wireframes (`wireframes/`, ten templates) are superseded by the Figma designs in the file Web Redesign (FINAL), created by an agency, not by Anthony (D-096; links in section 4). Spinutech's page designs run to December 7.
 - **Data visualizations.** Spinutech sent Anneliese two options for the stats block, an animated "chart style" (Drive folder) and the "tile style" in the Figma file, and said the homepage is being built without the stats block for now. Anthony's feedback went to Portia on November 30 (D-106, text in `log.md`). Their reply is awaited.
@@ -55,7 +55,7 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 **The auto-update is dead.** The Scheduled task "Copywriting Master Map auto-update" reads a column and a Status board that no longer exist. Reported November 20, no decision.
 
-**The other open items.** The alternate Homepage template, "Homepage Content Population B: Website Redesign", https://docs.google.com/document/d/1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg/edit, shared with no one yet. Round 2 note on the Schedule tab, unanswered. Lindsey as owner of the documents.
+**The other open items.** The alternate Homepage template, https://docs.google.com/document/d/1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg/edit, shared with no one yet. Round 2 note on the Schedule tab, unanswered. Lindsey as owner of the documents.
 
 **The Design Guidelines deck.** `deck/homepage-design-guidelines/Homepage Design Guidelines.pptx`, 16 pages. Anthony's Slides copy, https://docs.google.com/presentation/d/1-bDIDBQlEtRxAz204lhuVq1ceSbsESwAiYYK-fRsyUc/edit, lacks pages 2, 5 and 10 (D-060, D-062, D-063); only he can import them. Standing orders: black, never dark navy (D-057).
 
