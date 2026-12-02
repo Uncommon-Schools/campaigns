@@ -55,6 +55,8 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 **The auto-update is dead.** The Scheduled task "Copywriting Master Map auto-update" reads a column and a Status board that no longer exist. Reported November 20, no decision.
 
+**Design Guidelines addition, set December 2.** Add to the Design Guidelines deck a rule that no headline or copy sits over a person's face, above all in the hero image, and flag it to Spinutech. Source, the Slack thread of December 1 and 2: Mary Ann, "I just saw Portia's note with the latest homepage and was curious if we OK'ed the headline overprinting our student's face. I think it's obvious to avoid - especially for the hero image - but perhaps this needs to be baked into the design principles/guidelines."; Anneliese, "can you please update this @Anthony Emezu (after copywriting & media work)"; Anthony, "We never ok'd it ... I'll add it in the guidance document today and flag with them." Anthony imports deck pages into Slides himself (D-060); the code agent writes the page in the repo deck when he says which task comes first.
+
 **The other open items.** The alternate Homepage template, https://docs.google.com/document/d/1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg/edit, shared with no one yet. Round 2 note on the Schedule tab, unanswered. Lindsey as owner of the documents.
 
 **The Design Guidelines deck.** `deck/homepage-design-guidelines/Homepage Design Guidelines.pptx`, 16 pages. Anthony's Slides copy, https://docs.google.com/presentation/d/1-bDIDBQlEtRxAz204lhuVq1ceSbsESwAiYYK-fRsyUc/edit, lacks pages 2, 5 and 10 (D-060, D-062, D-063); only he can import them. Standing orders: black, never dark navy (D-057).
