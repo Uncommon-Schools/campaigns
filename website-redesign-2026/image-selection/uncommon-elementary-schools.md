@@ -6,7 +6,7 @@ How the options are chosen: the rules and method in `GUIDE.md`. Read first: Lind
 
 Working collection in MediaValet: "Website Redesign - Uncommon Elementary Schools" (exists; the Hero options below are being added). Portal: not yet created.
 
-Status: searching, December 3, 2026 (window 9230). Hero proposed (7); Feature banner, A Day in Elementary School and Enroll in Elementary School in progress.
+Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (4, in the collection; more may follow once the rest of the shortlist loads); A Day in Elementary School and Enroll in Elementary School in progress.
 
 ## The page's photo blocks
 
@@ -103,7 +103,53 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 
 **What the photo has to do.** Show confidence on a young child's face in the first second: one elementary student, or a small group, looking at the camera and lit up, in a classroom or hallway this year or last. The child is the subject; a teacher may be in frame but the child carries it. A portrait, or a landscape with the subject central.
 
-## Feature banner (brief)
+## Feature banner (proposed December 3, 2026)
+
+**What the copy says.** "There's something extraordinary about the moment a child realizes they can do something they couldn't do yesterday. At Uncommon, our teachers make those moments possible through exceptional instruction and the belief that every student can achieve more." Button: Explore the Student Experience.
+
+**What the slot is.** The full-width photo under a light tint with the white text card over its bottom-left quarter. The design's placeholder is a group of young students sitting on a gym floor, one girl in a hijab beaming at the camera.
+
+**What the photo has to do.** Catch the moment of a breakthrough: a child's pride at getting something right and a teacher reacting to it. A teacher in frame proves "our teachers make those moments possible". Landscape, the faces in the upper half or right of centre, clear of the card.
+
+**Searches run (Smart Image Search, landscape):** "teacher celebrating with a young student who got the answer right"; "elementary student proudly showing her work to her teacher"; "young student raising hand excitedly in elementary classroom"; "teacher kneeling beside a young student's desk helping them read" (the last one stopped on a slow page and is rerun with the later sections); plus the four elementary regions' Enrollment Final Selects collections, which hold two teacher high-fives, both from the Camden shoot and both marked Rejected (Do Not Use Externally) in their records, so not proposed. About 430 results looked at as thumbnails; 21 records read; 7 judged at full size so far. Seven more candidates (two more Newark high-fives, a Rochester teacher showing a boy his paper, a Williamsburg teacher at a boy's desk, and three hands-up classroom scenes from Bed-Stuy West, Rochester St. Jacob and Camden Mt. Ephraim) are still loading at full size on the busy machine; if any holds up it is added here and to the collection.
+
+### Option 1: 20261029_7-11_UBWE_NYC_0545
+
+![Option 1](uncommon-elementary-schools/20261029_7-11_UBWE_NYC_0545.jpg)
+
+- MediaValet ID: e7cd20fe-4540-4634-b3aa-2765d8c8e3b4
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A teacher high-fives a boy at his desk and he is grinning straight out of the frame, classmates and maths cubes around him. The moment after getting it right, with the teacher who made it happen. Faces in the upper left, above where the card sits.
+
+### Option 2: 20261105_7-11_RPACES-ROC_0840
+
+![Option 2](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_0840.jpg)
+
+- MediaValet ID: 6bcc3e0a-a63d-4b9f-994f-08d748f3ce40
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A small girl reaches up for a high-five across the desk and the teacher leans in to meet it, both beaming, laptop open between them. Child left, teacher right of centre, so the card covers neither. Rochester for the range of regions.
+
+### Option 3: 20261102_NWK-LES_0539
+
+![Option 3](uncommon-elementary-schools/20261102_NWK-LES_0539.jpg)
+
+- MediaValet ID: 079976e9-9a0d-4f95-a8d4-a95a29213a3b
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl with beaded braids high-fives her teacher over a finished worksheet, the teacher delighted, a bright window behind. Clean and calm, the teacher right of centre. Newark.
+
+### Option 4: 20261116_7-11_CAM_CPCES_0935
+
+![Option 4](uncommon-elementary-schools/20261116_7-11_CAM_CPCES_0935.jpg)
+
+- MediaValet ID: c0f4cc47-b48b-464d-b450-b18a5b0f6ee1
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl in glasses high-fives her teacher at her desk, the teacher's hand on her worksheet, bookshelves behind. The teacher sits right of centre. Camden, three weeks ago.
+
+**Also looked at, not proposed.** 20261104_7-11_RPJCES-ROC_0752 (Rochester, teacher and boy with fingers raised: the boy's back is to the camera). 20251217_NWK_LES_0463 (Newark, high-five: the girl's face is turned away). 20251010_BK_UKES_7-1230_1235 (Kings Elementary, a girl presenting at a podium: seen from behind). _retouched_20251113_CAM_CPCES_7-11_0652 and _1374 in the Camden Enrollment Final Selects (teacher high-fives: Rejected, Do Not Use Externally). 20261020_UEBE_UEPK_0533, 20251024_ROC_RPAC–ES_7-11_0014 and similar (two adults, no child). Middle school frames (UEGMS, CPMMS, CHMS, UBEM in the file name) and everything shot before 2024 were passed over.
+
+---
+
+## Feature banner (brief, kept for the record)
 
 **What the copy says.** "There's something extraordinary about the moment a child realizes they can do something they couldn't do yesterday. At Uncommon, our teachers make those moments possible through exceptional instruction and the belief that every student can achieve more." Button: Explore the Student Experience.
 
