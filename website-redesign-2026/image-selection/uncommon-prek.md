@@ -10,7 +10,7 @@ Working collection in MediaValet: "Website Redesign - Uncommon PreK". Portal: "W
 
 **What the design has and where the photos go.** Lindsey's copy has eight blocks. Five take a photo. Block 1, the Hero, is a tall photo card to the right of the headline (about 550 by 665 at desktop width; a landscape photo is cropped to it, a portrait fits as is). Block 2, the Feature banner, is one wide landscape photo with a white text box over its lower left. Block 3, Find a Pre-K School, is a card per school with a landscape photo across the top; the design shows building fronts, which Anthony's rule 8 replaces with people, so each of the four schools gets its own section: Uncommon Bed-Stuy Pre-K, Uncommon Crown Heights Pre-K, Uncommon Excellence Pre-K, Camden Prep Pre-K. Block 5, A Day in Pre-K, is a wide video card whose poster frame is a landscape photo with the text box over its left. Block 8, Enroll in Pre-K, is a full-width landscape banner under a dark tint with the headline on the left. Blocks 4 (What Students Learn), 6 (Pre-K Results) and 7 (FAQs) have no photo.
 
-Status of each section: Hero, Feature banner, Bed-Stuy, Crown Heights, Excellence, A Day in Pre-K and Enroll in Pre-K proposed, all 44 in the collection; Camden Prep Pre-K still being searched.
+Status of each section: all eight proposed and in the collection (49 photos); the Camden Prep Pre-K card holds Mt. Ephraim Elementary children because the library has no Camden Pre-K photo.
 
 ---
 ## Hero
@@ -305,6 +305,49 @@ Status of each section: Hero, Feature banner, Bed-Stuy, Crown Heights, Excellenc
 **What the copy and the design say.** As above; this card is Camden Prep Pre-K, 1575 Mt. Ephraim Avenue, Camden.
 
 **What the photo has to do.** Children of Camden Prep's Pre-K, at the school, happy and facing the camera, one to three faces. Landscape.
+
+**What the library holds, for Anthony to decide.** No photo in MediaValet is tagged Camden Prep Pre-K: the School Level filter "Pre-K" with the Region filter "Camden" returns nothing, no Camden file name carries a Pre-K code, and the Camden Enrollment Final Selects hold none. The Pre-K sits in the Mt. Ephraim building, so the five options below are the youngest children in the Camden Prep Mt. Ephraim Elementary shoots of November 17, 2026 and November 11, 2025; every record says Elementary School. They are kindergarten age or a little older, not four-year-olds. The choice is Anthony's: use one of these for the Camden card, or leave the card without a photo until a Camden Pre-K shoot is in the library.
+
+### Option 1: 20261117_7-11_CPMES-CAM_0974
+
+![Option 1](uncommon-prek/20261117_7-11_CPMES-CAM_0974.jpg)
+
+- MediaValet ID: 3394414d-c714-44d7-ae28-5f1814a240e5
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Elementary School, Camden. 4742 x 3163, landscape. Release status: blank.
+- Why: A Mt. Ephraim girl at her desk, hands folded, beams at the camera with a classmate grinning behind her. The youngest-looking face of the Camden shoots; reads at card size.
+
+### Option 2: 20261117_7-11_CPMES-CAM_0843
+
+![Option 2](uncommon-prek/20261117_7-11_CPMES-CAM_0843.jpg)
+
+- MediaValet ID: 241240f7-5b23-4441-9e10-12d0f9d87a72
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Elementary School, Camden. 4742 x 3163, landscape. Release status: blank.
+- Why: Three Mt. Ephraim children stand arm in arm in front of the easel, all three laughing at the camera. Friends, small, joyful.
+
+### Option 3: 20261117_7-11_CPMES-CAM_0196
+
+![Option 3](uncommon-prek/20261117_7-11_CPMES-CAM_0196.jpg)
+
+- MediaValet ID: f83bcb84-e9b6-4245-8748-e9879c9f9d42
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Elementary School, Camden. 4742 x 3163, landscape. Release status: blank.
+- Why: Two Mt. Ephraim children in the hallway, both laughing straight at the camera, the Uncommon Schools Camden Prep logo on the shirt. Two faces, card-sized.
+
+### Option 4: 20251111_CAM_CPMES_7-11_0246
+
+![Option 4](uncommon-prek/20251111_CAM_CPMES_7-11_0246.jpg)
+
+- MediaValet ID: 8e50064c-ef2a-4587-aaaa-9051e3b35cee
+- Shot November 11, 2025. CPMES - Camden Prep Mt Ephraim Elementary, Elementary School, Camden. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: A Mt. Ephraim girl with a navy bow gives a thumbs up at the lunch table, backpack on, smiling at the camera. Everyday warmth; she sits right of centre.
+
+### Option 5: 20261117_7-11_CPMES-CAM_0984
+
+![Option 5](uncommon-prek/20261117_7-11_CPMES-CAM_0984.jpg)
+
+- MediaValet ID: 6c8ecaa1-3b50-4e6d-ba91-5de6da598dda
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Elementary School, Camden. 4742 x 3163, landscape. Release status: blank.
+- Why: A Mt. Ephraim girl with curly hair at her desk, chin on her folded hands, smiling at the camera, a boy behind her doing the same. Calm and sweet.
+
 
 ---
 ## A Day in Pre-K
