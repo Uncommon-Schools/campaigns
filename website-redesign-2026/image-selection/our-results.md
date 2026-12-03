@@ -25,6 +25,98 @@ No photo: the Graduate quote and six figures (stat tiles and charts), Results by
 
 ---
 
+## Hero (proposed December 3, 2026)
+
+**What the copy says.** "Our Results. We don't just believe. We prove it. We set extraordinary expectations for our students because we know what they're capable of achieving. From their earliest classroom breakthroughs to college graduation, their accomplishments tell the story of what's possible when great teaching meets an unwavering commitment to student success." Buttons: Enroll, Find a School.
+
+**What the slot is.** One photo on the right of the blue hero panel, taller than wide, headline and buttons on the left. The design's own placeholder is five Roxbury Prep students sitting together on a staircase, grinning at the camera. Any orientation: a portrait fits as is, a landscape is cropped to the upright slot.
+
+**What the photo has to do.** Prove "we prove it" in one look: a group of students, proud and at ease, facing the reader. Because the copy runs "from their earliest classroom breakthroughs to college graduation", the options span elementary, middle and high school and all five regions, so whichever is chosen the hero carries a different age from the sections below it.
+
+**Searches run (Smart Image Search):** "proud smiling students sitting together on school stairs in uniform"; "group of students celebrating a success together in a classroom"; plus the five Enrollment Final Selects collections. About 200 results read as thumbnails; 35 records read; 19 judged at full size. Three further hero searches (a graded test held up, graduates in caps and gowns, students of different ages) are still running and may add options.
+
+### Option 1: 20251117_BOS_RPC_7-11_0713
+
+![Option 1](our-results/20251117_BOS_RPC_7-11_0713.jpg)
+
+- MediaValet ID: 3216a81c-21f5-478c-95b2-fa4fe37f1b55
+- Shot November 17, 2025. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 3163 x 4742, portrait. Release status: Approved, Approved for External Use: Yes.
+- Why: Five Roxbury Prep students seated on a staircase, every face to the camera. This is the scene the design's own placeholder shows, in portrait, and one of the few photos in the library already approved for external use.
+
+### Option 2: 20261116_7-11_CAM_CPCES_1324
+
+![Option 2](our-results/20261116_7-11_CAM_CPCES_1324.jpg)
+
+- MediaValet ID: 8056539c-ecfe-4f10-8e9e-7715968bba24
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 3163 x 4742, portrait. Release status: blank.
+- Why: A dozen Camden elementary students posing on a yellow staircase whose steps read Courage, Justice, Responsibility. The youngest group, the newest shoot, and portrait like the slot.
+
+### Option 3: 20261026_12-4_CMS_NWK_0197
+
+![Option 3](our-results/20261026_12-4_CMS_NWK_0197.jpg)
+
+- MediaValet ID: 9269668b-56da-4255-910d-a0046526ae69
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Seven Newark middle schoolers in green fleeces on the school steps, relaxed and smiling. Crops to the upright slot on the centre of the group without losing a face.
+
+### Option 4: 20261026_12-4_CMS_NWK_0216
+
+![Option 4](our-results/20261026_12-4_CMS_NWK_0216.jpg)
+
+- MediaValet ID: 4dc89d22-6ed7-4fc8-944d-e1c572a1893f
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Three boys arm in arm on the steps, laughing. Tighter than Option 3; the upright crop holds all three.
+
+### Option 5: 20250929_NWK_CMS_7-11_0844
+
+![Option 5](our-results/20250929_NWK_CMS_7-11_0844.jpg)
+
+- MediaValet ID: 63230f7b-c8af-4d51-a737-ce2b75c5eb16
+- Shot September 29, 2025. NSA CMS - Central Avenue Middle, Newark, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported.
+- Why: Three girls on a white staircase making heart shapes with their hands, all three beaming. The most openly joyful of the staircase options.
+
+### Option 6: 20251119_BOS_RPDC_7-1130_0983
+
+![Option 6](our-results/20251119_BOS_RPDC_7-1130_0983.jpg)
+
+- MediaValet ID: 9aab7ba3-9f18-434f-ae58-886f2ad72062
+- Shot November 19, 2025. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Two boys on the stairs, mouths open, thumbs up. Pure energy; a close crop that reads at hero size.
+
+### Option 7: NYC_UPCHS_IGNOTZ_20240923_00274
+
+![Option 7](our-results/NYC_UPCHS_IGNOTZ_20240923_00274.jpg)
+
+- MediaValet ID: f4614f6d-8381-43de-bf80-d71e6a2fefe1
+- Shot September 23, 2024. UPC - Uncommon Prep Charter High School, NYC, high school. 3872 x 2581, landscape. Release status: Not Yet Reported.
+- Why: Two high school students seated close on a stairway, both laughing at the camera. The high school end of the copy's journey; 2024 is the oldest year allowed and it is here for the age range.
+
+### Option 8: 20261007_7-4_RPHS_BOSTON_1594
+
+![Option 8](our-results/20261007_7-4_RPHS_BOSTON_1594.jpg)
+
+- MediaValet ID: b812c694-3d9c-4588-910b-ff72651bc361
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Roxbury Prep high schoolers with hands raised in class, the girl in front grinning straight at the camera. The one option that is academic first and celebratory second; "great teaching" is in the frame.
+
+### Option 9: 20261013_UCC_0210
+
+![Option 9](our-results/20261013_UCC_0210.jpg)
+
+- MediaValet ID: d59e1820-c1e1-47e2-962e-6b26058fd5c6
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A high school student and his teacher cheek to cheek, both giving a thumbs up. Student and teacher together, which is the copy's "when great teaching meets" line; Francesca Perry's school.
+
+### Option 10: 20261105_7-11_RPACES-ROC_0609
+
+![Option 10](our-results/20261105_7-11_RPACES-ROC_0609.jpg)
+
+- MediaValet ID: 92022bed-4649-477c-b7c3-d1348e23db2b
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester elementary class with hands up, one boy sharp and delighted in the middle of the blur. The "earliest classroom breakthroughs" end of the copy, and the fifth region.
+
+Not proposed after judging at full size: the second frame of the Roxbury staircase group (0707, same scene as Option 1), the wider Camden staircase frames (1320, 1331, same scene as Option 2), the Bed-Stuy East staircase group (a post splits the frame and an adult is the focus), the whole-class cheers from Brooklyn (faces too small once cropped upright), and the teacher-led celebrations from Newark (the adult is the subject).
+
 ## College Persistence (proposed December 3, 2026)
 
 **What the copy says.** "Getting Into College Is Just the Beginning. The real measure of college readiness is what happens after students arrive. Uncommon's commitment doesn't end at high school graduation. Through continued guidance and financial support, we help graduates navigate college life and keep moving toward the degrees they've worked so hard to earn." Figures under it: 55% of alumni have earned or are on track to earn a bachelor's degree; 1,761 campus visits by Alumni Success Coaches; about $160,000 in microgrants and persistence grants. Button: Explore Alumni Success. The page's opening quote is Francesca Perry, Uncommon Collegiate Charter High School Class of 2019, SUNY Oswego Class of 2026.
