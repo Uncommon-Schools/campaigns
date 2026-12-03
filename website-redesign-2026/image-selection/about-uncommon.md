@@ -239,3 +239,207 @@ A note on the design's own placeholders: the We Build Schools block shows a scho
 - Why: a young student's hand stretched high toward a smiling teacher at the board. The youngest grades reaching for the answer; pairs with the older options above for the age range.
 
 ---
+
+## Great Teaching 03: Preparing for What's Next (proposed December 3, 2026)
+
+**What the copy says.** "We prepare students for more than the next exam or the next grade. From their earliest years through college, we help them build the skills to pursue their ambitions, with support that continues as they take their next steps beyond our classrooms."
+
+**What the slot is.** The third portrait card in the Great Teaching stack. The design's placeholder is a student at a locker with a notebook.
+
+**What the photo has to do.** Point past the classroom: a senior in the sweatshirt of the college that took them, graduates, students doing college-level work. Older students only; the two cards above carry the younger grades. Portrait photos fit as they are; landscape ones crop to the card.
+
+**Searches run (Smart Image Search):** "high school senior smiling in a college sweatshirt"; "high school students working on laptops preparing for college"; "high school students in a college counseling session"; "graduates in caps and gowns celebrating with joy". About 200 thumbnails looked at; 21 records read; 21 judged at full size.
+
+### Option 1: 20261007_7-4_RPHS_BOSTON_3001
+
+![Option 1](about-uncommon/20261007_7-4_RPHS_BOSTON_3001.jpg)
+
+- MediaValet ID: ebf0e398-10cd-40fa-af30-9f71164dfa3f
+- Shot October 7, 2026. Roxbury Prep High School, Boston, high school. 3163 x 4742, portrait. Release: Not Yet Reported.
+- Why: a senior in a Penn sweatshirt, hands in pockets, beaming in the school hallway. "Through college" in one frame; already portrait for the card. The same student appears in 3003, 3005, 3000 and 3013 from the same shoot, so one of the five is enough.
+
+### Option 2: 20261109_7-1_RPHS_ROC_0573
+
+![Option 2](about-uncommon/20261109_7-1_RPHS_ROC_0573.jpg)
+
+- MediaValet ID: edd17b86-f683-4941-a8e8-23c8628eaf5a
+- Shot November 9, 2026. Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release: blank.
+- Why: a senior in the school quarter-zip, glasses and a wide smile, standing outside the school entrance. Rochester for the region spread; crops to the card on the student.
+
+### Option 3: 2025113_BROOKLYN_ULC_0161-2
+
+![Option 3](about-uncommon/2025113_BROOKLYN_ULC_0161-2.jpg)
+
+- MediaValet ID: 7cb3cd92-c367-4e61-a41e-cd88194a46b2
+- Shot November 2025 (the file name's date is missing a digit). Uncommon Leadership Charter High School, NYC, high school. 3162 x 4743, portrait. Release: Not Yet Reported.
+- Why: a senior in a Manhattan College "Jaspers" sweatshirt over a collared shirt, hands in pockets, laughing. College named, already portrait.
+
+### Option 4: 20240614_BROOKLYN_RPHS_AlumniPortraits-IGNOTZ_0217
+
+![Option 4](about-uncommon/20240614_BROOKLYN_RPHS_AlumniPortraits-IGNOTZ_0217.jpg)
+
+- MediaValet ID: 35600d48-40a3-44e6-9823-a6c5d612a890
+- Shot June 14, 2024. Alumni portrait session, Brooklyn; the record carries no school or region. 3463 x 2310, landscape. Release: blank.
+- Why: an alum in a George Mason University sweatshirt, studio background, confident smile. The one option that is literally "beyond our classrooms". Within the 2024 to 2026 range.
+
+### Option 5: 20261006_7-2_UCHS-BROOKLY_0426
+
+![Option 5](about-uncommon/20261006_7-2_UCHS-BROOKLY_0426.jpg)
+
+- MediaValet ID: 76e9c1e3-5933-44e1-be1c-42a99eca915e
+- Shot October 6, 2026. Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release: Not Yet Reported.
+- Why: two seniors at laptops, one smiling straight at the camera. College-level work in a real classroom; the pair crops to the card.
+
+### Option 6: 20261007_7-4_RPHS_BOSTON_0442
+
+![Option 6](about-uncommon/20261007_7-4_RPHS_BOSTON_0442.jpg)
+
+- MediaValet ID: a21c3a1c-51b5-40c8-a07f-9435a799d0c0
+- Shot October 7, 2026. Roxbury Prep High School, Boston, high school. 3163 x 4742, portrait. Release: Not Yet Reported.
+- Why: a senior in the Class of 2026 hoodie at the lockers, calm smile. Already portrait; the quieter option if the college sweatshirts feel like too much branding.
+
+### Option 7: 20250612_1-UCC-Graduation-IGNOTZ_0810
+
+![Option 7](about-uncommon/20250612_1-UCC-Graduation-IGNOTZ_0810.jpg)
+
+- MediaValet ID: 6b8cca64-e397-435a-a70a-ebe3c3342555
+- Shot June 12, 2025. Uncommon Collegiate Charter High School graduation, NYC. 4241 x 2829, landscape. Release: Not Yet Reported.
+- Why: a row of graduates in blue caps and gowns cheering, the center graduate open-mouthed with joy toward the camera. "Next steps beyond our classrooms" as the moment itself. Crops to the card on the center graduate.
+
+---
+
+## Proven Results (proposed December 3, 2026)
+
+**What the copy says.** "High Expectations. Proven Results." with three stat cards: "Uncommon alumni graduate from college at four times the rate of their lowest-income peers nationally"; "$30M+ in grants and scholarships"; "96% of Uncommon graduates earned acceptance to a two- or four-year college".
+
+**What the slot is.** One near-square photo tile in the stats grid, beside the numbers.
+
+**What the photo has to do.** Be the human side of the numbers: college acceptance and graduation, as joy on faces. Signing day and graduation are the two scenes that prove this copy. Near-square crop, so the subject has to sit center.
+
+**Searches run (Smart Image Search):** "high school students celebrating college acceptance letters"; "graduates in caps and gowns celebrating with joy"; "graduate hugging a teacher at graduation ceremony"; "student cheering with arms raised in a school hallway". About 200 thumbnails looked at; 16 records read; 16 judged at full size.
+
+### Option 1: 20250528_UCC-SSD-BROOKLYN-IGNOTZ_1379
+
+![Option 1](about-uncommon/20250528_UCC-SSD-BROOKLYN-IGNOTZ_1379.jpg)
+
+- MediaValet ID: c2f06cac-d20f-4aa0-b409-13b8aa00fba1
+- Shot May 28, 2025. Senior Signing Day, Uncommon Collegiate Charter High School, NYC. 3871 x 2582, landscape. Release: Not Yet Reported.
+- Why: two seniors on their feet shouting with joy, one waving a college shirt overhead, balloons behind. The "96% accepted" number as a moment.
+
+### Option 2: ssd_rochesterprep_2026-05-22-284
+
+![Option 2](about-uncommon/ssd_rochesterprep_2026-05-22-284.jpg)
+
+- MediaValet ID: bf1c9982-c07e-4cad-a46d-c600ac6ae84c
+- Shot May 22, 2026. Senior Signing Day, Rochester Prep High School, Rochester. 5187 x 3458, landscape. Release: Not Yet Reported.
+- Why: one senior holding a graduation-cap sign overhead and laughing out loud, the crowd soft behind. The most recent signing day in the library; crops to a square on her.
+
+### Option 3: 20260608_UCHS-Graduation_0028
+
+![Option 3](about-uncommon/20260608_UCHS-Graduation_0028.jpg)
+
+- MediaValet ID: bba801b2-dadf-4c3b-acb6-31696f5438b8
+- Shot June 8, 2026. Uncommon Charter High School graduation, NYC. 4743 x 3162, landscape. Release: Not Yet Reported.
+- Why: two graduates in blue gowns hugging, the one facing the camera smiling. Graduation as relationship, not ceremony. The most recent graduation in the library.
+
+### Option 4: 20250612_4-ULC-Graduation-IGNOTZ_2412
+
+![Option 4](about-uncommon/20250612_4-ULC-Graduation-IGNOTZ_2412.jpg)
+
+- MediaValet ID: a56b01d0-2290-4948-aca4-5047d57955cc
+- Shot June 12, 2025. Uncommon Leadership Charter High School graduation, NYC. 4242 x 2828, landscape. Release: Not Yet Reported.
+- Why: a graduate striding down the aisle through a tunnel of applauding teachers, arms out, grinning. "Proven results" with the adults who got them there in the frame.
+
+### Option 5: 20240529_BROOKLYN_UCC-SSD_IGNOTZ_0490
+
+![Option 5](about-uncommon/20240529_BROOKLYN_UCC-SSD_IGNOTZ_0490.jpg)
+
+- MediaValet ID: b23016d9-2d15-4c76-bb71-ef266dbce8fc
+- Shot May 29, 2024. Senior Signing Day, Uncommon Collegiate Charter High School, NYC. 4898 x 3266, landscape. Release: Not Yet Reported.
+- Why: two seniors outdoors holding a hand-made "Congrats" poster and a St. Francis College shirt, both smiling at the camera. Acceptance made specific. Within the 2024 to 2026 range.
+
+### Option 6: _DSC3210
+
+![Option 6](about-uncommon/_DSC3210.jpg)
+
+- MediaValet ID: 54e204cb-60ef-40c7-8e2a-98929b22289f
+- Shoot date not in the file name; the stoles read "2024". Rochester Prep High School graduation, Rochester (from the record). 4752 x 3168, landscape. Release: Not Yet Reported.
+- Why: graduates in kente stoles taking a selfie, heads thrown back laughing. Pure celebration, Rochester, crops square on the two in front. Proposed with the date caveat; drop it if the 2024 reading is wrong.
+
+### Option 7: 20260527_SSD_ULC_JoshStrauss_2275
+
+![Option 7](about-uncommon/20260527_SSD_ULC_JoshStrauss_2275.jpg)
+
+- MediaValet ID: 85b75ebb-2e65-49ea-8968-178cb139f0ef
+- Shot May 27, 2026. Senior Signing Day, Uncommon Leadership Charter High School, NYC. 4743 x 3162, landscape. Release: Not Yet Reported.
+- Why: a group of seniors on the school steps holding "Congratulations" boards, a college pennant and a varsity jacket, all smiling at the camera. The group version of the result.
+
+---
+
+## Support Uncommon Students (proposed December 3, 2026)
+
+**What the copy says.** "Their potential is limitless. Let's make sure their opportunities are, too. An extraordinary future shouldn't be out of reach for any child. Your generosity helps Uncommon students discover what's possible and gives them more opportunities to make it happen." Lindsey notes this block is shared with the Homepage and should carry one set of messaging.
+
+**What the slot is.** One landscape photo across the full width, under a dark tint, headline and a Donate button on the left. The design's placeholder is a young student at a desk with books.
+
+**What the photo has to do.** One child whose face makes a donor want to act: young, hopeful, looking at the camera. Landscape only. The Homepage's Support section already holds four photos; none of them is repeated here, so the two pages can be reconciled later without a clash.
+
+**Searches run (Smart Image Search):** "student cheering with arms raised in a school hallway"; "young student smiling at a desk with books in a bright classroom"; "teacher helping a young student one on one with care"; plus the five Enrollment Final Selects collections. About 200 thumbnails looked at; 18 records read; 18 judged at full size.
+
+### Option 1: 20261028_7-11_IPES_NWK_0422
+
+![Option 1](about-uncommon/20261028_7-11_IPES_NWK_0422.jpg)
+
+- MediaValet ID: bb62849d-2693-4e39-a080-a52e8fb46c69
+- Shot October 28, 2026. Independence Park Elementary, North Star Academy, Newark, elementary. 4742 x 3163, landscape. Release: blank.
+- Why: a small girl in the hallway with arms stretched wide and a huge smile, classmates reaching up around her. "Potential is limitless" as a gesture; she sits center-right, leaving the left for the headline.
+
+### Option 2: NWK_WPES_2024241
+
+![Option 2](about-uncommon/NWK_WPES_2024241.jpg)
+
+- MediaValet ID: 6a8701db-eb2f-4f71-9546-8063ffd17b42
+- Shot 2024 (from the file name). West Side Park Elementary, North Star Academy, Newark, elementary. 8954 x 6273, landscape. Release: Not Yet Reported.
+- Why: one young student alone in a hallway, both fists up, grinning at the camera. The single-child version; very high resolution for a full-width slot.
+
+### Option 3: RETOUCHED_20251120_BK_UCES_309-2
+
+![Option 3](about-uncommon/RETOUCHED_20251120_BK_UCES_309-2.jpg)
+
+- MediaValet ID: 08b27e07-42f0-4e62-8249-5ec54b13cdc9
+- Shot November 20, 2025. Uncommon Crown Heights Elementary, NYC (from the file name). 4743 x 3162, landscape. Release: Approved, Approved for External Use: Yes. From NYC Enrollment Final Selects.
+- Why: a young girl at her desk with a pencil, looking up at the camera with a bright smile. The closest match to the design's own placeholder, retouched and release-approved.
+
+### Option 4: _retouched_20251113_CAM_CPCES_7-11_1116
+
+![Option 4](about-uncommon/_retouched_20251113_CAM_CPCES_7-11_1116.jpg)
+
+- MediaValet ID: 86846364-0fc4-40e9-8d25-2bdadf377d12
+- Shot November 13, 2025. Camden Prep Copewood Elementary, Camden (from the file name). 4742 x 3163, landscape. Release: Approved, Approved for External Use: Yes. From Camden Enrollment Final Selects.
+- Why: a boy in headphones at a laptop by the window, smiling at the camera. "Discover what's possible" with a tool in front of him; Camden for the region spread.
+
+### Option 5: 20261028_7-11_IPES_NWK_0199
+
+![Option 5](about-uncommon/20261028_7-11_IPES_NWK_0199.jpg)
+
+- MediaValet ID: 05982632-5c41-437e-901d-dde5745545a8
+- Shot October 28, 2026. Independence Park Elementary, North Star Academy, Newark, elementary. 4742 x 3163, landscape. Release: blank.
+- Why: a young girl in a hallway line, smiling straight at the camera, classmates soft around her. Quieter than Option 1 from the same shoot; the headline would sit over the blurred children on the left.
+
+### Option 6: RETOUCHED_20251106_NWK_LPES_7-11_1869
+
+![Option 6](about-uncommon/RETOUCHED_20251106_NWK_LPES_7-11_1869.jpg)
+
+- MediaValet ID: b4370dc7-cf69-4842-8dca-88d10f5eb523
+- Shot November 6, 2025. Lincoln Park Elementary, North Star Academy, Newark (from the file name). 4742 x 3163, landscape. Release: Approved, Approved for External Use: Yes. From Newark Enrollment Final Selects.
+- Why: a girl in red glasses at her desk, hands folded, smiling at the camera with a worksheet in front of her. Steady and hopeful rather than exuberant; approved for external use.
+
+### Option 7: 20261008_7-11_RPC_BOSTON_0137
+
+![Option 7](about-uncommon/20261008_7-11_RPC_BOSTON_0137.jpg)
+
+- MediaValet ID: 5ce379c2-c87e-4d3e-98ef-a97b61482aa8
+- Shot October 8, 2026. Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release: blank.
+- Why: a middle schooler at the lockers, backpack on, peace sign and a wide grin at the camera. The one older child in this set, and Boston for the region spread.
+
+---
