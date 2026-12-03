@@ -14,7 +14,7 @@ Working collection in MediaValet: "Website Redesign - Mission" (created December
 
 **Overlap with About Uncommon.** The three What We Believe cards, the Results/Stats block and the Our Story paragraph repeat copy that is also on the About Uncommon page, whose photos were chosen on December 3. No photo chosen for About Uncommon is proposed here, so the two pages, which sit next to each other under About, will not show the same picture. That is a choice for Anthony to keep or drop.
 
-Status of each section: proposed (awaiting Anthony's prune), approved, in portal.
+Status of each section: proposed (awaiting Anthony's prune), approved, in portal. All nine sections proposed December 3, 2026; 57 photos, all in the working collection, read back and matched to this catalog.
 
 ## The page's photo sections
 
