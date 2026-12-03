@@ -4,9 +4,9 @@ Catalog of the photos proposed for each section of the About Uncommon page (main
 
 Read for this page, December 3, 2026: Lindsey's Draft 1 copy in "About Content Population: Website Redesign" (https://docs.google.com/document/d/1-GgdjOT_-wl-WMICKZDyqjUiU5LaPyfZyKUYWqiTdio/edit, the document the Copywriting Master Map links from the About row; it is the only main-site About document in Drive, checked); the About Uncommon design in the agency's Figma file "Web Redesign (FINAL)" (flow 12246-9190, read in the headless browser); the Design Guidelines deck. Rules followed: `GUIDE.md`.
 
-Working collection in MediaValet: "Website Redesign - About Uncommon". Portal: "Website Redesign - About Uncommon" (not yet created; made after Anthony's prune by duplicating the Homepage portal).
+Working collection in MediaValet: "Website Redesign - About Uncommon". Portal: "Website Redesign - About Uncommon", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-AboutUncommon, published December 3, 2026 with all 60 photos in nine sections; Anthony prunes in the portal (D-116).
 
-Status: all nine sections proposed and in the working collection, December 3, 2026; awaiting Anthony's prune. Open points: five executive headshots are not in the library; the Uncommon Stories student's school does not match the copy.
+Status: all nine sections proposed, in the working collection and published in the portal, December 3, 2026; awaiting Anthony's prune in the portal. Open points: five executive headshots are not in the library; the Uncommon Stories student's school does not match the copy.
 
 ## The page's photo blocks
 
