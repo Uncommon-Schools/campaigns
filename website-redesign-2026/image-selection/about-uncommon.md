@@ -6,7 +6,7 @@ Read for this page, December 3, 2026: Lindsey's Draft 1 copy in "About Content P
 
 Working collection in MediaValet: "Website Redesign - About Uncommon". Portal: "Website Redesign - About Uncommon" (not yet created; made after Anthony's prune by duplicating the Homepage portal).
 
-Status: draft, searching (December 3, 2026).
+Status: all nine sections proposed and in the working collection, December 3, 2026; awaiting Anthony's prune. Open points: five executive headshots are not in the library; the Uncommon Stories student's school does not match the copy.
 
 ## The page's photo blocks
 
@@ -449,6 +449,104 @@ A note on the design's own placeholders: the We Build Schools block shows a scho
 - MediaValet ID: 85b75ebb-2e65-49ea-8968-178cb139f0ef
 - Shot May 27, 2026. Senior Signing Day, Uncommon Leadership Charter High School, NYC. 4743 x 3162, landscape. Release: Not Yet Reported.
 - Why: a group of seniors on the school steps holding "Congratulations" boards, a college pennant and a varsity jacket, all smiling at the camera. The group version of the result.
+
+---
+
+## Meet Our Executive Team (proposed December 3, 2026)
+
+**What the copy says.** "Leadership Driven by Conviction", then eight cards: Julie Jackson, Brett Peiser, Alison Washabaugh, John Powell, Priam Dutta, Juliana Worrell, Michael Blake, Mary Ann Villanueva, each with a bio and a View Bio button.
+
+**What the slot is.** A carousel of eight cards, one headshot per card.
+
+**What the photo has to do.** Be the named person, in a matching studio style across the eight. The library holds one studio headshot series, shot April 26, 2023 (43 people, file names beginning 20230426_Uncommon_). Three of the eight executives are in it. The other five are not in the library as headshots: searches by name (plain and Smart Image Search) for Julie Jackson, Alison Washabaugh, John Powell, Juliana Worrell and Michael Blake return event photos, speaking photos and video stills, none of them a headshot. Those five need headshots supplied from outside MediaValet, or a new sitting.
+
+**Searches run:** name searches for all eight (plain), "executive team headshot" (plain, no results), the April 2023 series listed in full.
+
+### Option 1: 20230426_Uncommon_Brett Peiser_329
+
+![Option 1](about-uncommon/20230426_Uncommon_Brett_Peiser_329.jpg)
+
+- MediaValet ID: adaf068b-c060-4c6e-bd5b-cc1c02fc925f
+- Shot April 26, 2023. Studio headshot series. 5040 x 3360, landscape. Release: blank.
+- Why: Brett Peiser, Co-Chief Executive Officer. Grey studio background, black sweater, direct smile. Outside the 2024 to 2026 range, allowed here because the card needs this person and no newer headshot exists.
+
+### Option 2: 20230426_Uncommon_Priam Dutta_016
+
+![Option 2](about-uncommon/20230426_Uncommon_Priam_Dutta_016.jpg)
+
+- MediaValet ID: 1e3aea26-5c5c-4a2f-a0ec-93d5b3105d90
+- Shot April 26, 2023. Studio headshot series. 5040 x 3360, landscape. Release: blank.
+- Why: Priam Dutta, Chief Operating Officer. Same series, same background, arms crossed, smiling.
+
+### Option 3: 20230426_Uncommon_Mary Ann Villanueva_070
+
+![Option 3](about-uncommon/20230426_Uncommon_Mary_Ann_Villanueva_070.jpg)
+
+- MediaValet ID: cf971e62-3f76-4b5a-8281-b4cf7c15cc70
+- Shot April 26, 2023. Studio headshot series. 5040 x 3360, landscape. Release: blank.
+- Why: Mary Ann Villanueva, Chief External Officer. Same series, black blazer, smiling.
+
+**Not in the library as headshots:** Julie Jackson, Alison Washabaugh, John Powell, Juliana Worrell, Michael Blake.
+
+---
+
+## Uncommon Stories (proposed December 3, 2026)
+
+**What the copy says.** The quote: "Just wanted to say I had an amazing experience at Brown!! ... I'm so grateful for this opportunity and am excited to write about it." Attributed to Chisom, Lincoln Park High School, Class of 2027, Brown University Pre-College Program participant.
+
+**What the slot is.** One landscape photo beside the quote card.
+
+**What the photo has to do.** Be the student quoted. The library has one student tagged Chisom: Chisom Amaihe, photographed October 2, 2025 at Washington Park High School, Newark, in a set of eleven frames with Na'Ziyah Palmer and Angeliana Alvarez. One frame has the three holding their names on cards, which is how the identification was made. **One thing for Anthony to settle:** the copy says Lincoln Park High School; the photos and their records say Washington Park High School. Either the copy's school is wrong or this is a different Chisom. The options are proposed on the assumption it is the same student; if it is not, the section has no photo in the library and needs one from the Brown program or the school.
+
+**Searches run:** "Chisom" (plain; 14 results, eleven of them this set); "Lincoln Park High School student portrait" (Smart Image Search; returned Lincoln Park Middle School portraits from 2021 to 2023 and no Chisom).
+
+### Option 1: 20251002_NWK_WPHS_7-11_0254
+
+![Option 1](about-uncommon/20251002_NWK_WPHS_7-11_0254.jpg)
+
+- MediaValet ID: d7a1ac6a-f3b9-4d3d-9e5a-c09aaa3579e7
+- Shot October 2, 2025. Washington Park High School, North Star Academy, Newark, high school. 4742 x 3163, landscape. Release: Not Yet Reported. Keywords: Chisom Amaihe, Na'Ziyah Palmer, Angeliana Alvarez.
+- Why: the three students arms crossed and laughing under the North Star sign, Chisom on the left. The cleanest group frame; a crop to Chisom alone is possible at this resolution.
+
+### Option 2: 20251002_NWK_WPHS_7-11_0249
+
+![Option 2](about-uncommon/20251002_NWK_WPHS_7-11_0249.jpg)
+
+- MediaValet ID: 34193b61-121e-4732-8635-218463e25be0
+- Shot October 2, 2025. Washington Park High School, Newark. 4742 x 3163, landscape. Release: Not Yet Reported.
+- Why: the same three, Chisom mid-laugh on the left, a wider frame with the school behind.
+
+### Option 3: 20251002_NWK_WPHS_7-11_0264
+
+![Option 3](about-uncommon/20251002_NWK_WPHS_7-11_0264.jpg)
+
+- MediaValet ID: 671af2f9-eb94-48b1-9609-367451c52a45
+- Shot October 2, 2025. Washington Park High School, Newark. 4742 x 3163, landscape. Release: Not Yet Reported.
+- Why: the three in polos rather than fleeces, Chisom smiling at the camera on the left.
+
+### Option 4: 20251002_NWK_WPHS_7-11_0345
+
+![Option 4](about-uncommon/20251002_NWK_WPHS_7-11_0345.jpg)
+
+- MediaValet ID: 25c2827d-a9a1-452b-ae74-f87ebd4af335
+- Shot October 2, 2025. Washington Park High School, Newark. 3163 x 4742, portrait. Release: Not Yet Reported. Keywords: Chisom Amaihe, Na'Ziyah Palmer.
+- Why: two of the three at the school entrance, one standing and one seated, both smiling at the camera. Portrait, so it would be cropped for the landscape slot only if the slot allows; otherwise for reference.
+
+### Option 5: 20251002_NWK_WPHS_7-11_0339
+
+![Option 5](about-uncommon/20251002_NWK_WPHS_7-11_0339.jpg)
+
+- MediaValet ID: 4a65bec9-0862-4797-903d-70ca35449c61
+- Shot October 2, 2025. Washington Park High School, Newark. 3163 x 4742, portrait. Release: Not Yet Reported.
+- Why: the same pair, wider. Portrait; same caveat as Option 4.
+
+### Option 6: 20251002_NWK_WPHS_7-11_0239
+
+![Option 6](about-uncommon/20251002_NWK_WPHS_7-11_0239.jpg)
+
+- MediaValet ID: 2030c3fa-8c85-4a3b-a124-effabc72866d
+- Shot October 2, 2025. Washington Park High School, Newark. 4742 x 3163, landscape. Release: Not Yet Reported.
+- Why: the identification frame: the three holding cards with their names, Chisom Amaihe on the left. For Anthony's check, not for the page.
 
 ---
 
