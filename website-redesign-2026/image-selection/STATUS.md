@@ -13,7 +13,7 @@ A new agent takes the first row marked "unclaimed" that has a design, in the ord
 | Support Uncommon | image agent, December 3, 2026 | 9226 | Website Redesign - Support Uncommon | not yet created | claimed, awaiting Anthony's go | [support-uncommon.md](support-uncommon.md) (not yet written) |
 | Our Results | image agent, December 3, 2026 | 9228 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Our Results | [our-results.md](our-results.md) (not yet written) |
 | Uncommon PreK | image agent, December 3, 2026 (evening) | 9229 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Home 2 (Grade) | [uncommon-prek.md](uncommon-prek.md) (not yet written) |
-| Uncommon Elementary Schools | unclaimed | | | | unclaimed; design: Home 2 (Grade) | |
+| Uncommon Elementary Schools | image agent, December 3, 2026 (night) | 9230 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Home 2 (Grade) | [uncommon-elementary-schools.md](uncommon-elementary-schools.md) (not yet written) |
 | Uncommon Middle Schools | unclaimed | | | | unclaimed; design: Home 2 (Grade) | |
 | Uncommon High Schools | unclaimed | | | | unclaimed; design: Home 2 (Grade) | |
 | Enroll Now | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
