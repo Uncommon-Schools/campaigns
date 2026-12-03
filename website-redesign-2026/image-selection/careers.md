@@ -6,9 +6,9 @@ How the options were chosen: the rules and method in `GUIDE.md`. Read first: Lin
 
 Shoot dates come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies in the Enrollment Final Selects collections carry no school, region or date in their records; those come from the file name, and the original's record is named where it was found.
 
-Working collection in MediaValet: "Website Redesign - Careers" (created December 3, 2026; every option below is in it). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
+Working collection in MediaValet: "Website Redesign - Careers" (created December 3, 2026; every option below is in it, 75 photos). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
 
-Status: catalog in progress, December 3, 2026. Seven of ten sections proposed; Professional Development, Our People and Want to Learn More to follow.
+Status: proposed, December 3, 2026. All ten sections proposed; the collection holds every option. Next: Anthony prunes the collection, then on his go the portal is created and filled.
 
 ## The page's photo blocks
 
@@ -521,5 +521,258 @@ No photo: the Find Career Opportunities map (block 4), the Benefits cards (block
 - Why: A staff room with five adults at laptops and in conversation. Reads as a team at work. Excellence Boys Middle School, NYC, November 2024.
 
 **Also considered, not proposed:** 20261105_NYC_UEBM_0462 and 0465 (other frames of options 2 and 3); NYC_UEBM_20241118-IGNOTZ_241 (second frame of option 5); NYC_UBWE_IGNOTZ_20241015_00005 and 00011 (teachers in a training session, proposed under Professional Development instead); 20230427_OfficeCandids_0102, 0109, 0119, 0171 (the real Home Office, April 2023, outside the date rule); 20181210_HomeOfficeShoot series (2018, too old); 20231024-BROOKLYN_LPBMA_20231024_1441, BROOKLYN_WCCS_20231108_0303 and 0908, 20231025-BROOKLYN_BedstuyCollegiate_20231025_0083 (2023).
+
+---
+
+
+## Professional Development (proposed December 3, 2026)
+
+**What the copy says.** "Great Educators Never Stop Learning. Our instructional staff receives over 250 hours of professional development each year." Cards: Teacher Training & Coaching ("personalized coaching, regular classroom observations and dedicated weekly training"); Leadership Development ("the skills to lead and inspire other educators"); New Teacher Development ("120 hours of summer training and ongoing support throughout your first year").
+
+**What the slot is.** Three carousel cards, each with a tall photo on its right half. The design's placeholders are student photos; the copy is about adults learning, so the options show adults learning and coaching, with students in frame where the scene is a classroom.
+
+**What the photo has to do.** Adults in the act of learning or coaching: a coach beside a teacher, teachers around a training table, a teacher at the board in their own room. Faces visible and engaged. The library's training-session photos are mostly 2016 to 2019 and 2023; the 2024 to 2026 options are fewer, so one 2023 photo is named as a fallback.
+
+**Searches run (Smart Image Search):** "teachers in a professional development training session taking notes"; "instructional coach observing a teacher in a classroom"; "group of teachers collaborating and laughing around a table"; "teacher presenting to colleagues at a whiteboard"; "teachers seated at tables in a staff training workshop, smiling, bright room, name tags"; "instructional coach and teacher reviewing a lesson plan together, two adults, laptop"; "staff in matching white shirts celebrating at a school rally with gold noisemakers". About 500 results looked at as thumbnails; 23 records read; 23 judged at full size. Most training-session photos in the library are from 2016 to 2019 and 2023 (the UNCOMMON_IMPACT, UNCOMMON_ZH, Uncommon-Camden, UncommonRetreat and LeadFromWithin sets); the date rule left the eight above.
+
+### Option 1: NYC_UBWE_IGNOTZ_20241015_00016
+
+![Option 1](careers/NYC_UBWE_IGNOTZ_20241015_00016.jpg)
+
+- MediaValet ID: fcb9aab8-8e6e-472b-a2eb-db0e262a0340
+- Shot October 15, 2024. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two teachers at a training table laughing together over their notes, colleagues at tables behind them. The copy's 'surrounded by people committed to mastering their craft', and the warmest training picture from 2024 on. Bed-Stuy West Elementary, NYC, October 2024. Faces sit in the centre, so the tall crop keeps them.
+
+### Option 2: 20260120_BK_UEGMS_0443
+
+![Option 2](careers/20260120_BK_UEGMS_0443.jpg)
+
+- MediaValet ID: 43e0aac4-0a73-400a-b3fa-2fc9d46fb1e1
+- Shot January 20, 2026. UEGM - Uncommon Excellence Girls Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two staff leaning over a laptop together at the front of a classroom, a Materials Check slide behind them. Reads as coach and teacher planning side by side. Excellence Girls Middle School, NYC, January 2026.
+
+### Option 3: 20261027_NYC_UEGM_0787
+
+![Option 3](careers/20261027_NYC_UEGM_0787.jpg)
+
+- MediaValet ID: f6bb9c0b-e0df-4fc2-9f3e-bc3885199abb
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, middle school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two staff at a laptop, one explaining and the other listening closely. Coaching in its plainest form. Excellence Girls Middle School, NYC, this October.
+
+### Option 4: NYC_UBWE_IGNOTZ_20241015_00489
+
+![Option 4](careers/NYC_UBWE_IGNOTZ_20241015_00489.jpg)
+
+- MediaValet ID: 7c5104db-498b-4d86-bbec-719286a4984a
+- Shot October 15, 2024. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two staff across a table with a laptop, both smiling, in a classroom. Reads as a coaching conversation that is going well. Bed-Stuy West Elementary, NYC, October 2024.
+
+### Option 5: 20261105_7-11_RPACES-ROC_0600
+
+![Option 5](careers/20261105_7-11_RPACES-ROC_0600.jpg)
+
+- MediaValet ID: 0cccf2ac-159a-43b2-af62-f7e9bbd7a3a3
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A teacher at the whiteboard, delighted, hands up as students raise theirs. The craft itself; fits the Teacher Training & Coaching card. Rochester Prep Andrews Campus, this November.
+
+### Option 6: 20261013_UCC_0171
+
+![Option 6](careers/20261013_UCC_0171.jpg)
+
+- MediaValet ID: 1cae5411-d754-4cbf-a8b8-804eef060721
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A teacher at the whiteboard explaining a calculus step to his class. The craft at the high school end. Uncommon Collegiate Charter High School, NYC, this October.
+
+### Option 7: NYC_UBWE_IGNOTZ_20241015_00003
+
+![Option 7](careers/NYC_UBWE_IGNOTZ_20241015_00003.jpg)
+
+- MediaValet ID: 4f372d1e-27f7-401e-aabd-655415449a2b
+- Shot October 15, 2024. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A table of four teachers at laptops in a training session, one smiling at his screen. Fits the New Teacher Development card. Bed-Stuy West Elementary, NYC, October 2024.
+
+### Option 8: 20260810_Uncommon_AtlanticCity-kickoff_0974
+
+![Option 8](careers/20260810_Uncommon_AtlanticCity-kickoff_0974.jpg)
+
+- MediaValet ID: 7f858cab-0407-46fa-9e99-81b5d137c20e
+- Shot August 10, 2026. school not recorded, Camden, Newark. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two staff in conversation at a round table at the August 2026 kickoff in Atlantic City, name cards in front of them, colleagues in yellow shirts behind. The one true off-site training photo shot this year; the record lists Camden and Newark as regions. The faces are small for the tall card, so it is last in the set.
+
+**Also considered, not proposed:** 20260120_BK_UEGMS_0441 and 0438, 20261027_NYC_UEGM_0786 (other frames of options 2 and 3); 20251204_NWK_LPHS_0890 (two staff at a laptop, serious faces); 20261102_7-11_RPCCMS-ROC_0342 and 20261013_UCC_0199 (teachers at the board, good, held for range); 20261006_7-2_UCHS-BROOKLY_0273 and 20250925_BROOKLYN_UEBMS_123 (teacher with a student, reads as teaching not training); ROC_RPBCMS_20240911_12-4_IGNOTZ_0099 (two adults at a laptop, faces down); NYC_UCHS_IGNOTZ_20241008_00143 (three adults at a table, in profile); 119A8397 (two staff taking notes at the Roxbury Prep rally, portrait, no date); 20230427_UncommonRetreat_0758 and 0615, 20230324_Uncommon-LeadFromWithin_0003, 0136 and 0137 (April and March 2023, outside the date rule; 0003, two staff laughing at a training table, is the fallback if Anthony wants a bigger training room than the library has from 2024 on).
+
+---
+
+
+## Our People (proposed December 3, 2026)
+
+**What the copy says.** "In Exceptional Company. Our leaders have earned their expertise in the classroom and helped shape teaching practices that reach far beyond our schools. With principals averaging more than 11 years at Uncommon, we're a community that believes in developing talent from within." Button: Meet Our Leaders.
+
+**What the slot is.** One landscape photo, about 3 by 2, left of the headline. The design's placeholder is four staff members arm in arm, smiling at the camera, in a classroom with college pennants.
+
+**What the photo has to do.** A group of adults who work together, at ease and proud, facing the camera: the colleagues a candidate would join. Landscape only.
+
+**Searches run (Smart Image Search, landscape):** "group of teachers smiling together at the camera"; "school staff team posing together in a hallway". About 200 results looked at as thumbnails; 22 records read; 22 judged at full size.
+
+### Option 1: 20261027_12-4-VES-NWK_2286
+
+![Option 1](careers/20261027_12-4-VES-NWK_2286.jpg)
+
+- MediaValet ID: 10225c47-0e6f-440c-94f1-f806c7da79b0
+- Shot October 27, 2026. NSA VES - Vailsburg Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Five colleagues arm in arm in the hallway, every one of them smiling wide, the warmest of the group portraits. Vailsburg Elementary, Newark, this October.
+
+### Option 2: 20261026_12-4_CMS_NWK_1100
+
+![Option 2](careers/20261026_12-4_CMS_NWK_1100.jpg)
+
+- MediaValet ID: 3db852bb-5abe-4bb2-bcf5-a8d05c2e25c4
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Five staff in the hallway, dressed sharp, arms around each other. Reads as a leadership team. Central Avenue Middle, Newark, this October.
+
+### Option 3: 20261015_UBSE_0944
+
+![Option 3](careers/20261015_UBSE_0944.jpg)
+
+- MediaValet ID: fc9d1f4d-bc23-4f4e-b8f3-26990ef78d87
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Five staff in matching rust and brown under the college pennants, arm in arm. The closest to the design's own placeholder. Brownsville South Elementary, NYC, this October.
+
+### Option 4: 20261104_7-11_RPJCES-ROC_0510
+
+![Option 4](careers/20261104_7-11_RPJCES-ROC_0510.jpg)
+
+- MediaValet ID: cbf15d7a-cc96-4c8d-acb5-006fc0b5f805
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Five staff in the hallway, relaxed and smiling, a mix of ages. Rochester Prep St. Jacob Campus, this November.
+
+### Option 5: 20261105_7-11_RPACES-ROC_0253
+
+![Option 5](careers/20261105_7-11_RPACES-ROC_0253.jpg)
+
+- MediaValet ID: 9d2d042d-c7c2-4f15-a176-f454ab8eb353
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Five staff by the lockers, easy smiles. Rochester Prep Andrews Campus, this November.
+
+### Option 6: 20261116_7-11_CAM_CPCES_1161
+
+![Option 6](careers/20261116_7-11_CAM_CPCES_1161.jpg)
+
+- MediaValet ID: 4fd344ae-f5b0-4ad5-bf3a-fa6a97e90a04
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Four staff arm in arm in a bright hallway. Camden Prep Copewood Elementary, this November.
+
+### Option 7: 20261008_7-11_RPC_BOSTON_1190
+
+![Option 7](careers/20261008_7-11_RPC_BOSTON_1190.jpg)
+
+- MediaValet ID: 14e763cf-5866-4086-9ae4-486464326092
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A dozen staff squeezed together on a stairway, laughing, arms around each other. The most 'community' picture in the set. Roxbury Prep Proctor Street, Boston, this October.
+
+### Option 8: 20260121_NWK_AES_1603
+
+![Option 8](careers/20260121_NWK_AES_1603.jpg)
+
+- MediaValet ID: 930802e0-85c6-40a9-a020-e2979f70a5f9
+- Shot January 21, 2026. NSA AES - Alexander Street Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Six staff laughing together in front of a wall of planning charts, candid rather than posed. Alexander Street Elementary, Newark, January 2026.
+
+**Also considered, not proposed:** 20261029_NWK-WPES_0536 and 20261117_7-11_CPMES-CAM_1091 (eight and twelve staff, faces small at 3 by 2); 20261015_UBSE_0625 (second frame of option 3); 20261105_NYC_UEBM_0390, 20261022_UBWM_NYC_0466, 20261027_NYC_UEGM_0771, 20251215_NWK_CHMS_0487, 20251112_CAM_CPMMS_1139, 20251117_BOS_RPC_7-11_0385, 20251021_BROOKLYN_UPC_346-2, 20261020_UEBE_UEPK_0428 (good group portraits, held back to keep the set to eight; any can swap in); 20260121_NWK_AES_1616, BOS_RPC_20240917_7-11_IGNOTZ_0048 and 0053 (smaller groups, 2024 and January 2026); 20251027_BK_UEBES-PK_7-2_1727 (three staff, close, could serve here too).
+
+---
+
+
+## Want to Learn More (proposed December 3, 2026)
+
+**What the copy says.** "Let's Talk About Your Future. Your next great career move might be a conversation away. Connect with our recruitment team to explore where your talents could take you at Uncommon." Button: Connect With Us.
+
+**What the slot is.** A full-width photo under a dark tint with the headline on the left, like the hero. The design's placeholder is a graduation crowd in caps and gowns, a cap in the air.
+
+**What the photo has to do.** The payoff of the work: a graduation or a staff celebration, a crowd mid-cheer, energy that reads through a dark tint. Landscape only; the subject should sit right of centre so the headline has room. Graduations are from 2024 to 2026 (the 2026 season's photos are in the library since July).
+
+**Searches run (Smart Image Search, landscape):** "graduates in caps and gowns celebrating with joy"; "teachers celebrating with students at graduation"; "staff and students cheering at a school celebration". About 250 results looked at as thumbnails; 30 records read; 28 judged at full size.
+
+### Option 1: 20250612_4-ULC-Graduation-IGNOTZ_1554
+
+![Option 1](careers/20250612_4-ULC-Graduation-IGNOTZ_1554.jpg)
+
+- MediaValet ID: c9dfd7d0-fbcb-4b69-8750-ba10f1c0f5e2
+- Shot June 12, 2025. ULC - Uncommon Leadership Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two graduates reaching up to high-five, caps and gowns, dark stage behind them. The subjects sit right of centre, so the headline has the left half. Uncommon Leadership Charter High School, NYC, June 2025.
+
+### Option 2: 20250612_4-ULC-Graduation-IGNOTZ_2410
+
+![Option 2](careers/20250612_4-ULC-Graduation-IGNOTZ_2410.jpg)
+
+- MediaValet ID: 6d324ea2-a7ac-4f70-82e8-d7502e5980be
+- Shot June 12, 2025. ULC - Uncommon Leadership Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Graduates throwing their arms up as they walk between rows of applauding teachers. The payoff of the work, with the staff in the picture. Uncommon Leadership Charter High School, NYC, June 2025.
+
+### Option 3: 20250612_1-UCC-Graduation-IGNOTZ_1130
+
+![Option 3](careers/20250612_1-UCC-Graduation-IGNOTZ_1130.jpg)
+
+- MediaValet ID: c32ee2b1-51b4-483d-942b-8558e054d34e
+- Shot June 12, 2025. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A row of graduates cheering and filming, flowers and banners behind. Uncommon Collegiate Charter High School, NYC, June 2025.
+
+### Option 4: grad_c_rochesterprep_2026-06-04-189
+
+![Option 4](careers/grad_c_rochesterprep_2026-06-04-189.jpg)
+
+- MediaValet ID: 30494452-c8b8-4a84-a521-f539d4f236ea
+- Shot June 4, 2026. RPHS - Rochester Prep High School, Rochester, high school. 5751 x 3834, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Graduates tossing their caps in front of the Kodak Center sign. Rochester Prep High School, June 4, 2026.
+
+### Option 5: _DSC3208
+
+![Option 5](careers/_DSC3208.jpg)
+
+- MediaValet ID: 625bedad-dc9f-4ce7-884d-168e5f9665dc
+- Shoot date not in the file name; uploaded Jul 14, 2026. RPHS - Rochester Prep High School, Rochester, high school. 4752 x 3168, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three graduates with arms flung up, mid-cheer, on a dark stage. Energy that reads through a tint. Rochester Prep High School; the record gives the school, the file name no date, the sashes read 2024.
+
+### Option 6: 202050604_Uncommon-RPHS-Grad-BOSTON-early-14
+
+![Option 6](careers/202050604_Uncommon-RPHS-Grad-BOSTON-early-14.jpg)
+
+- MediaValet ID: 0c8c755f-be14-48c0-beed-235e47459b03
+- Shot June 4, 2025 (file name reads 202050604; the record's school and the graduation season put it in June 2025). RXPHS - Roxbury Prep High School, Boston, high school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A graduate laughing out loud among his classmates in caps and gowns. Roxbury Prep High School, Boston.
+
+### Option 7: 20240613_CAMDEN-Grad-IGNOTZ_0969
+
+![Option 7](careers/20240613_CAMDEN-Grad-IGNOTZ_0969.jpg)
+
+- MediaValet ID: a50e76aa-3aca-41e5-ab4d-b51838d0ae94
+- Shot June 13, 2024. CPHS - Camden Prep High School, Camden, high school. 3872 x 2581, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A graduate with flowers and a 'Class of 2024' sash laughing in the crowd. Camden Prep High School, June 2024.
+
+### Option 8: 20240611_BROOKLYN_ULCHS_Grad_Barclays-IGNOTZ_1154
+
+![Option 8](careers/20240611_BROOKLYN_ULCHS_Grad_Barclays-IGNOTZ_1154.jpg)
+
+- MediaValet ID: 15e45a26-ed8b-404d-93cb-54ef4b2a1094
+- Shot June 11, 2024. ULC - Uncommon Leadership Charter High School, NYC, high school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Seated graduates clapping and laughing, blue gowns filling the frame. Uncommon Leadership Charter High School at Barclays Center, NYC, June 2024.
+
+### Option 9: 119A8331
+
+![Option 9](careers/119A8331.jpg)
+
+- MediaValet ID: b805eba5-74d3-48aa-ba7e-4f6679eedbb5
+- Shoot date not in the file name; uploaded Dec 1, 2026. School and region not recorded. 1620 x 1080, landscape. Release status: blank.
+- Why: Staff in white Roxbury Prep shirts cheering in a gym, arms up, one woman mid-shout. A staff celebration rather than a graduation: the future the copy offers is this team. Boston; the record has no date, uploaded December 1, 2026.
+
+### Option 10: 119A8243
+
+![Option 10](careers/119A8243.jpg)
+
+- MediaValet ID: 91bce68c-3da4-4fc0-89ac-a44682ca4222
+- Shoot date not in the file name; uploaded Dec 1, 2026. School and region not recorded. 1620 x 1080, landscape. Release status: blank.
+- Why: A crowd of staff in white shirts and sunglasses, pom-poms up, laughing. Same Roxbury Prep rally. Boston; no date in the record, uploaded December 1, 2026.
+
+**Also considered, not proposed:** 20250612_4-ULC-Graduation-IGNOTZ_2384, 2524 and 1414, 20250612_1-UCC-Graduation-IGNOTZ_1353, 1354, 1404 and 0403 (other frames of the June 2025 ceremonies; 0403 is teachers applauding, a good second choice); 20240610_BROOKLYN_UCC_Grad-IGNOTZ_1320, 1323, 1383 and 1496, 20240611_BROOKLYN_ULCHS_Grad_Barclays-IGNOTZ_0758, 1981 and 2013, 20240610_BROOKLYN_UPC_Grad-IGNOTZ_1169 (2024, weaker frames); 202050604_RPHS_Graduation_BOSTON-IGNOTZ_0875 (one graduate in profile); 9Z0A1556, 9Z0A1552, 9Z0A0877, 9Z0A1926 (North Star graduates with fans and phones, no date or school in most records; uploaded October 2026); _DSC3210 (second frame of option 5); 20260608_UCHS-Graduation_0028 (a hug, faces hidden); 119A8329, 119A8368, 119A8369, 119A8129, 119A8148, 119A8232, DSC08611 (other frames of the Roxbury Prep staff rally); 20261117_7-11_CPMES-CAM_1101 (staff with arms up in a hallway, posed); 20240529_BROOKLYN_UCC-SSD_IGNOTZ_0141, 20260527_SSD_UCHS_0129, 20260527_SSD_ULC_JoshStrauss_0387 (college signing day crowds, good energy but the celebrants are hard to read); 20261007_7-1_UBEM-BROOKLYN_0710 (staff selfie in a hallway). Photos older than 2024 (the 2022 and 2023 ceremonies, 9Z0A1933 and the rest of the 2023 North Star set) were not considered under the date rule.
 
 ---
