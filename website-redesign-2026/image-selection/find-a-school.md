@@ -12,7 +12,7 @@ Working collection in MediaValet: "Website Redesign - Find a School" (52 photos)
 
 **Open item for Anthony:** the school results cards (block 2) need one photo per school, 32 schools. If those are to come from this library too, that is a separate list by school, not part of this page's portal.
 
-Status of each section: in portal, published December 3, 2026, unpruned.
+Status of each section: in portal, published December 3, 2026, final; Anthony said pruning was not necessary (D-119).
 
 ---
 ## Explore by Region: Boston (proposed December 3, 2026)
