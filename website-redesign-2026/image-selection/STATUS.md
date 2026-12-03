@@ -5,3 +5,4 @@ Claim a page by adding its row and pushing before any search. Pull before every 
 | Page | Agent (session start) | Window | Collection | Portal | Status | Catalog |
 |---|---|---|---|---|---|---|
 | Homepage | code agent, December 2 to 3, 2026 | 9222 | Website Redesign - Homepage | Website Redesign - Homepage | published December 3, final: Hero 4, Statement 12, Explore Our Schools 10, Why Families 8, Big Dreams 7, Uncommon Stories 6, Support 4; no photo in two sections | [homepage.md](homepage.md) |
+| Find a School | image agent, December 3, 2026 | 9223 | Website Redesign - Find a School | not yet created | claimed, awaiting Anthony's go | [find-a-school.md](find-a-school.md) (not yet written) |
