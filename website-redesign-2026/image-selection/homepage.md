@@ -8,7 +8,7 @@ Shoot dates come from the file names (the first eight digits, year month day) un
 
 Working collection in MediaValet: "Website Redesign - Homepage". Portal: "Website Redesign - Homepage" (sections Hero, Statement, Explore Our Schools, Why Families Choose Uncommon Schools, Big Dreams. Proven Results., Uncommon Stories, Support Uncommon Students).
 
-Status of each section: proposed, approved, in portal. December 3: Anthony pruned the collection from 62 to 48 and the 48 are in the portal by section; the entries below are the original proposals, so a few per section were cut.
+Status of each section: proposed, approved, in portal. December 3: Anthony pruned the collection from 62 to 48; the portal was filled by section and published; then, on his notes, the Explore Our Schools exteriors were replaced by ten people-forward photos from the Enrollment Final Selects collections, and the two photos that sat in two sections each (20261028_7-11_IPES_NWK_0655, 20261027_7-11_VMS-NWK_1124) were left in one section only. Published again December 3. Anthony's notes for every page from here are in GUIDE.md. Note: Lindsey's Homepage copy now sits in the document "Homepage Content Population B" (the alternate template), not only in the benchmark document this catalog was written from; the next agent on a Homepage revision reads B.
 
 **One thing to settle before any photo goes live:** most records in the library show Media Release Status as "Not Yet Reported" or blank; of the hundred-odd records read for this page, one shows "Approved" with "Approved for External Use: Yes". This catalog does not filter on release status until Anthony says it should.
 
@@ -201,7 +201,92 @@ Status of each section: proposed, approved, in portal. December 3: Anthony prune
 
 ---
 
-## Explore Our Schools (proposed December 3, 2026)
+## Explore Our Schools (proposed December 3, 2026; revised the same day)
+
+**Revised December 3, after Anthony's notes.** The seven building shots were removed from the portal: Anthony ruled out exteriors entirely (people in every picture). The ten options below replaced them, all from the five Enrollment Final Selects collections, two per region.
+
+### Revised option 1: _retouched_20251113_CAM_CPCES_7-11_1536
+
+![Revised option 1](homepage/_retouched_20251113_CAM_CPCES_7-11_1536.jpg)
+
+- MediaValet ID: 19dcef92-8d95-438a-9e02-8071dd73f6d1
+- Shot November 13, 2025. school and region not recorded in MediaValet. 4742 x 3163, landscape. Release status: Approved.
+- Why: Camden. Three Copewood Elementary girls in the gym with a basketball, arms around each other. From the Camden Enrollment Final Selects.
+
+### Revised option 2: _retouched_20251113_CAM_CPCES_7-11_1357
+
+![Revised option 2](homepage/_retouched_20251113_CAM_CPCES_7-11_1357.jpg)
+
+- MediaValet ID: c8d190e9-4a78-4f49-a125-fbc34fcbde15
+- Shot November 13, 2025. school and region not recorded in MediaValet. 4742 x 3163, landscape. Release status: Approved.
+- Why: Camden. A Copewood Elementary class with hands up, every face lit. Camden Enrollment Final Selects.
+
+### Revised option 3: RETOUCHED_20251216_NWK_FES_1177
+
+![Revised option 3](homepage/RETOUCHED_20251216_NWK_FES_1177.jpg)
+
+- MediaValet ID: 6a7bfc66-df70-4c46-bd24-496bc0853dfc
+- Shot December 16, 2025. school and region not recorded in MediaValet. 4742 x 3163, landscape. Release status: Approved.
+- Why: Newark. Two Fairmount Elementary students posing in front of the North Star banner; the region reads from the picture. Newark Enrollment Final Selects.
+
+### Revised option 4: 20251002_NWK_WPHS_7-11_0240
+
+![Revised option 4](homepage/20251002_NWK_WPHS_7-11_0240.jpg)
+
+- MediaValet ID: a655b884-4d61-401c-8073-c55b00ac9c8d
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Newark. Three Washington Park High School students outside, the North Star sign behind them. Newark Enrollment Final Selects.
+
+### Revised option 5: RETOUCHED_20251120_BK_UCES_411-2
+
+![Revised option 5](homepage/RETOUCHED_20251120_BK_UCES_411-2.jpg)
+
+- MediaValet ID: 38e20205-d60a-4503-863c-dd963f83bd3d
+- Shot November 20, 2025. school and region not recorded in MediaValet. 4743 x 3162, landscape. Release status: Approved.
+- Why: NYC. Canarsie Elementary students on the bleachers holding basketballs high, a coach behind. NYC Enrollment Final Selects.
+
+### Revised option 6: RETOUCHED_20250930_BK_UBSM_7-11_0929
+
+![Revised option 6](homepage/RETOUCHED_20250930_BK_UBSM_7-11_0929.jpg)
+
+- MediaValet ID: fc27534a-e0ae-4d07-95be-dce3ae87aa7d
+- Shot September 30, 2025. school and region not recorded in MediaValet. 2829 x 4241, portrait. Release status: blank.
+- Why: NYC. Two Brownsville South middle schoolers with peace signs in the hallway. NYC Enrollment Final Selects.
+
+### Revised option 7: RETOUCHED_20251021_ROC_RPHS_7-11_0150
+
+![Revised option 7](homepage/RETOUCHED_20251021_ROC_RPHS_7-11_0150.jpg)
+
+- MediaValet ID: 09a5e122-71c3-4101-8271-bd5cb8a3e1c0
+- Shot October 21, 2025. school and region not recorded in MediaValet. 4742 x 3163, landscape. Release status: blank.
+- Why: Rochester. Three Rochester Prep High School students, arms crossed, under the wall of college pennants. Rochester Enrollment Final Selects.
+
+### Revised option 8: RETOUCHED_20251020_ROC_RPJC–ES_7-11_0678
+
+![Revised option 8](homepage/RETOUCHED_20251020_ROC_RPJC–ES_7-11_0678.jpg)
+
+- MediaValet ID: bd95b8d9-bbae-4051-bda2-bfbfc7d1f45d
+- Shot October 20, 2025. school and region not recorded in MediaValet. 3163 x 4742, portrait. Release status: blank.
+- Why: Rochester. Two Jay Campus elementary students with basketballs in the gym, pennants above. Rochester Enrollment Final Selects.
+
+### Revised option 9: 20251119_BOS_RPDC_7-1130_0998
+
+![Revised option 9](homepage/20251119_BOS_RPDC_7-1130_0998.jpg)
+
+- MediaValet ID: 75f5c247-d35a-4d09-9db2-b2311619d1c7
+- Shot November 19, 2025. school and region not recorded in MediaValet. 4742 x 3163, landscape. Release status: blank.
+- Why: Boston. Two Roxbury Prep Dorchester students leaning on each other in front of the painted Roxbury Prep wall. Boston Enrollment Final Selects.
+
+### Revised option 10: 20260129_RPHS__Cheer-Groups_0133
+
+![Revised option 10](homepage/20260129_RPHS__Cheer-Groups_0133.jpg)
+
+- MediaValet ID: ef74c767-9a7f-4857-9b42-70476c798e59
+- Shot January 29, 2026. school and region not recorded in MediaValet. 4742 x 3163, landscape. Release status: blank.
+- Why: Boston. Three Roxbury Prep High School cheerleaders in RPHS uniforms, pom-poms up. Boston Enrollment Final Selects.
+
+**The original proposal, superseded.** Exteriors only, one of the building shots per region; rejected December 3 as emotionless, no humans in it.
+
 
 **What the copy and the design say.** "A Great Education, Right in Your Community. Explore our 53 free public charter schools and four Pre-K sites across Boston, Camden, Newark, New York City, and Rochester." The design is a six-card grid: five region cards plus Find a School. Anthony's design notes: each region card holds an exterior photo of one of its schools.
 

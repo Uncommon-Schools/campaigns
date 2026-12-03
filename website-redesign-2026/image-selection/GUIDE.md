@@ -1,0 +1,70 @@
+# Image selection guide: MediaValet to portal, one page at a time
+
+Read this whole file before the first search. It holds every rule Anthony has set for choosing photos, the method, the MediaValet steps and the tools. It changes only on Anthony's word; when he changes a rule in a session, the agent edits this file with his yes so every other agent inherits it. State lives in `STATUS.md` (which page is with which agent and where it stands) and in each page's catalog, `<page>.md`. This file holds no state.
+
+## 1. The rules (Anthony's, December 2 and 3, 2026)
+
+Search:
+
+1. Smart Image Search, MediaValet's AI search, for every search. Turn it on with "Enable Semantic Search" at the top; the page then says "Smart Image Search is activated". The plain search finds nothing useful.
+2. Phrase searches as scenes ("teacher kneeling beside a student's desk"), several phrasings per section.
+3. Use the Custom Attributes filter to narrow by Region, School Level, School Name and school year. The Orientation filter sets landscape or portrait.
+4. Look in the five collections "Boston / Camden / Newark / NYC / Rochester Enrollment Final Selects" first. They are pre-selected, retouched, and show the feel Anthony wants: joyous, energetic, academic. Go to the wider library when they do not cover a section.
+5. Shoot dates: 2024 to 2026 first. 2022 and 2023 only when a section has nothing in those three years. Nothing older.
+
+Choose:
+
+6. Cross-check every section against Lindsey's Draft 1 copy in that page's Content Population document (the Draft 1 box) and against the design's picture slot. The photo has to prove what the copy says, not decorate it. Name the copy line it answers in the catalog.
+7. Several options per section, three to five at least, never one.
+8. People in every picture. No building exteriors; they confuse the reader and carry no feeling.
+9. No photo where the talent faces away from the camera.
+10. No photo where the talent does not look happy. A learning scene may be serious; when a joyous version exists, choose it.
+11. A range of ages and grade levels across the page, and across the regions where the page is network-wide.
+12. Never the same photo in two sections of one page.
+13. Ratio and orientation do not exclude a photo: a landscape image can be cropped or positioned in its container. The one exception: a portrait image never goes in a landscape slot. Do not search for "open space for a headline"; it shrinks the pool for nothing. None of the library's photos carry text, so do not think about text in photos.
+14. Judge candidates at full size and read each one's record (date, school, region, release status) before proposing it. Never assume from the thumbnail.
+
+Record and touch nothing:
+
+15. Never rename, edit, retag, move or delete a photo in MediaValet. The only things an agent changes are its own working collection and its page's portal.
+16. The catalog records, for every option: file name, permanent MediaValet ID (the long code in the record's address; it survives a rename), shoot date, school, region, release status, a screenshot and one to three sentences of reason.
+17. Release status: most records say "Not Yet Reported" or are blank; a few say "Approved" with "Approved for External Use: Yes"; a few say "Rejected (Do Not Use Externally)". Do not propose a Rejected photo. Do not filter on the rest; Anthony has not asked for that.
+18. Anthony prunes the working collection himself. The portal is filled only from what survives, after his go.
+
+## 2. The method, page by page
+
+1. Claim the page in `STATUS.md` (section 4) and push before anything else.
+2. Read: the page's Content Population document, Draft 1 box (the link is the page name in the Copywriting Master Map); the page's design in the agency Figma file (links in `HANDOFF.md` section 4; the prototype opens in the headless browser, the Figma connection cannot open it); the Design Guidelines deck in `deck/homepage-design-guidelines/`. Note which design blocks take a photo; those are the portal's sections.
+3. Write a one-paragraph brief per section: what the copy claims, what the slot is, what the photo must do. These go in the catalog.
+4. Search (rules 1 to 5), harvest thumbnails, read the contact sheets, shortlist, read records and full-size previews (rule 14), choose (rules 6 to 13).
+5. Write the catalog `image-selection/<page>.md` in the Homepage catalog's form, with previews in `image-selection/<page>/`. Commit and push.
+6. Create the working collection "Website Redesign - <Page>" (Collections, Create) and fill it. Send Anthony the catalog link and the collection name, with a one-line list of what each section holds. He prunes.
+7. On his go: create the portal if it does not exist (Portals, duplicate "Website Redesign - Homepage", rename, set the sections to the page's photo blocks), fill each section from the collection, verify every section against the plan, Next, Publish. Update `STATUS.md` and the catalog's status line. Commit and push.
+8. Record every decision Anthony makes in `decisions.md` as it happens.
+
+## 3. MediaValet, the exact steps
+
+- Sign-in: the agent's own Chrome for Testing window on the Mac mini (section 5). Anthony signs in once per window with the admin account's email and password. The single sign-on account (permission group Home Office) cannot edit portals; if the left menu lacks Portals editing, Reports and Settings, it is the wrong account.
+- Search: top bar, Enable Semantic Search, type the scene, Enter. Filters are the chips under the bar: Custom Attributes (type the attribute name in its search box, pick it, pick the value), Orientation, Upload Date.
+- Record: the "i" icon on a card opens the record; Metadata tab shows School Name, School Level, Region, Media Release Status, Approved for External Use.
+- Collection: select a card's checkbox, "Add to Collections", pick the collection, Add.
+- Portal: Portals in the left menu, pencil on the row, each section has "Click Here to Add Assets to This Section" (or the Add Assets icon in the section's side toolbar), Collections tab, pick the collection, scroll the list until every photo is loaded, click the photos, Add. The trash icon appears on a card when the mouse rests on it. Next, then Publish, makes the change live.
+
+## 4. STATUS.md and working with other agents
+
+- One row per page in `STATUS.md`: page, agent, date claimed, collection, portal, status (searching, catalog sent, awaiting prune, in portal, published), catalog link.
+- Claim before you search; pull before every commit; never edit another page's row or catalog.
+- Each agent: its own page, its own collection, its own catalog, its own browser window. Anthony's opening message names the page.
+
+## 5. Tools on the Mac mini (`~/.claude/scratch/uncommon-mv/`)
+
+Every tool takes the window number from `MV_PORT` (default 9222). Pick a free number from `STATUS.md`, write it in your row, then:
+
+- `MV_PORT=9223 MV_PAGE=<page-slug> node open_window.js` opens the agent's window with its own saved sign-in. Leave it running. Ask Anthony to sign in there. `MV_PORT=9223 node check_login.js` confirms the right account.
+- `node search.js <batch.json>`: runs Smart Image Search for a list of `{key, q, pages, or, region, mode}` items, saves thumbnails and `hp/<key>.json`. `python3 sheet2.py <key> 0` builds a contact sheet to look at.
+- `node read_records.js <names.txt>`: reads each photo's record into `hero/detail/<name>.json`. `node save_previews.js <names.txt>`: saves the full-size preview. `python3 summ.py <names.txt>` prints the records. `python3 bigsheet.py <names.txt> out.png` lays previews out for judging.
+- `node fill_collection.js "<collection name>" <names.txt>`: adds each photo to the collection (skips names already in `hp/added.txt`; clear that file per page).
+- `node portal_fill.js <sectionIndex> <names...>`: with the portal editor open in the window, fills the first still-empty section with the named photos from the working collection; run it once per section, in page order, top to bottom. Check the result against the plan before publishing.
+- `node collharvest.js`: saves thumbnails of the five Enrollment Final Selects collections.
+
+Known behaviors: a search page takes about ten seconds to load and a record about seven; the add-assets window shows 24 photos until scrolled; a section's trash icon only appears on hover, and removal is one card at a time; the remote-devices file sending does not work in these sessions, so screenshots for Anthony go in the repo.
