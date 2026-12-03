@@ -232,3 +232,93 @@ Not proposed from the same pool: 20260529_SSD_RPHS-BOSTON_0147 (a senior speakin
 - Why: A middle school boy at his desk with an open book, smiling at the camera. The one older student, for the range of ages the page should carry.
 
 No Boston option in this section yet: the Boston Enrollment Final Selects hold middle and high school photos only. One will be added from the running search if it fits.
+
+## Student Quote (proposed December 3, 2026)
+
+**What the copy says.** A carousel of testimonials. Draft 1 gives one: "This opportunity helped me understand that there is always another path forward and that I should never give up." Rreyonna Hurst, Rochester Prep High School, Class of 2025, Persistence Grant recipient. Button: Explore Alumni Spotlights. Lindsey's note under it asks for "an accompanying photograph and additional testimonials for the carousel."
+
+**What the slot is.** One roughly square photo of the speaker on the left of each quote card. Any orientation; a landscape crops to the square.
+
+**What the photo has to do.** Put a face to the quote: a Rochester Prep high school student first, happy, looking at the reader. The library holds no photo filed under Rreyonna Hurst's name among the records read so far (a name search is still running; if it finds her, she replaces these for her own card). Until then the options are Rochester Prep high school students for her card, and high school students from the other four regions for the extra testimonials the carousel will need.
+
+**Where the options came from.** The Rochester, NYC, Camden, Newark and Boston Enrollment Final Selects, and the Rochester Prep signing day of May 2026. Records and full-size previews read; each judged at full size. No Rejected photo among them. Retouched copies carry no school or region in their records; the school code and date come from the file name.
+
+### Option 1: RETOUCHED_20251021_ROC_RPHS_7-11_0887
+
+![Option 1](our-results/RETOUCHED_20251021_ROC_RPHS_7-11_0887.jpg)
+
+- MediaValet ID: 40222d78-4020-46ed-a044-537c41cbb38e
+- Shot October 21, 2025 (file name: Rochester, RPHS, Rochester Prep High School). School and region not in the record. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep high school student at a computer, pencil raised, grinning straight at the camera in an Uncommon sweatshirt. Rochester Prep High School, the school the quote names; the face carries "never give up".
+
+### Option 2: 20251021_ROC_RPHS_7-11_0230
+
+![Option 2](our-results/20251021_ROC_RPHS_7-11_0230.jpg)
+
+- MediaValet ID: d83537c8-442d-4a9b-8c14-26750a7f7350
+- Shot October 21, 2025. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Two Rochester Prep students arm in arm outside the school entrance, both smiling at the camera. Crops to the square on either face or both; the one option with the record naming the school.
+
+### Option 3: RETOUCHED_20251021_ROC_RPHS_7-11_0150
+
+![Option 3](our-results/RETOUCHED_20251021_ROC_RPHS_7-11_0150.jpg)
+
+- MediaValet ID: 09a5e122-71c3-4101-8271-bd5cb8a3e1c0
+- Shot October 21, 2025 (file name: Rochester, RPHS). School and region not in the record. 4742 x 3163, landscape. Release status: blank.
+- Why: Three Rochester Prep students, arms crossed, in front of a wall of college pennants. The pennants tie the testimonial to the college story the rest of the page tells.
+
+### Option 4: ssd_rochesterprep_2026-05-22-101
+
+![Option 4](our-results/ssd_rochesterprep_2026-05-22-101.jpg)
+
+- MediaValet ID: c332f67e-cf35-4847-aa63-aad2a224ce90
+- Shot May 22, 2026. RPHS - Rochester Prep High School, Rochester, high school. 4968 x 3312, landscape. Release status: Not Yet Reported.
+- Why: Two Rochester Prep seniors on signing day, hands to their mouths, laughing. The most candid Rochester option; a different mood from the posed ones.
+
+### Option 5: _retouched_20251021_BROOKLYN_UPC_193-2
+
+![Option 5](our-results/_retouched_20251021_BROOKLYN_UPC_193-2.jpg)
+
+- MediaValet ID: 15476fe7-4173-456d-b28e-a2e98f7ed100
+- Shot October 21, 2025 (file name: Brooklyn, UPC, Uncommon Prep Charter High School). School and region not in the record. 4743 x 3162, landscape. Release status: blank.
+- Why: A high school student at her desk, turned to the camera with an easy smile, Uncommon Schools on her sweatshirt. For an NYC testimonial.
+
+### Option 6: _retouched_20260312_CAMDEN_CPHS_1690
+
+![Option 6](our-results/_retouched_20260312_CAMDEN_CPHS_1690.jpg)
+
+- MediaValet ID: 20f41d51-b5b3-48f3-aae2-1538fcccf1d6
+- Shot March 12, 2026 (file name: Camden, CPHS, Camden Prep High School). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A Camden Prep student at her laptop and notebook, hands together, smiling at the camera. The newest photo in the set; for a Camden testimonial.
+
+### Option 7: _retouched_20260312_CAMDEN_CPHS_1666
+
+![Option 7](our-results/_retouched_20260312_CAMDEN_CPHS_1666.jpg)
+
+- MediaValet ID: 5072a826-aaac-4b94-8c00-08dabde5e4cc
+- Shot March 12, 2026 (file name: Camden, CPHS). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A Camden Prep student in glasses at her desk, books stacked beside her, beaming. A second Camden face; square crop lands on her at once.
+
+### Option 8: 20251118_BOS_RPHS_7-12_0329
+
+![Option 8](our-results/20251118_BOS_RPHS_7-12_0329.jpg)
+
+- MediaValet ID: b313f2d3-c617-425d-9382-e4e6fd7ac1bc
+- Shot November 18, 2025 (file name: Boston, RPHS, Roxbury Prep High School). School and region not in the record. 4742 x 3163, landscape. Release status: blank.
+- Why: A Roxbury Prep student holding up her work and laughing with a classmate across the table. For a Boston testimonial; the laugh is real.
+
+### Option 9: _retouched_2025113_BROOKLYN_ULC_0450-2
+
+![Option 9](our-results/_retouched_2025113_BROOKLYN_ULC_0450-2.jpg)
+
+- MediaValet ID: 4123cfd2-8399-4efd-99ec-bddfd763e1ab
+- Shot November 2025 (file name: Brooklyn, ULC, Uncommon Leadership Charter High School; the date in the name is seven digits). School and region not in the record. 3162 x 4743, portrait. Release status: blank.
+- Why: A student at her desk raising a hand and smiling at the camera. Portrait, so it sits in the square slot without a crop decision; a second NYC face.
+
+### Option 10: _retouched_20250929_NWK_LPHS_12-4_0630
+
+![Option 10](our-results/_retouched_20250929_NWK_LPHS_12-4_0630.jpg)
+
+- MediaValet ID: 80bdcb6a-ef89-42d2-b854-7dc9827baf5a
+- Shot September 29, 2025 (file name: Newark, LPHS). School and region not in the record. 2829 x 4241, portrait. Release status: blank.
+- Why: A young man in shirt and tie by the lockers, arms crossed, smiling. The one male option and the Newark one; portrait fits the square.
