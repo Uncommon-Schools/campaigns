@@ -25,7 +25,11 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 ---
 
-## 2. Current task: the design retrofit study, lean form (D-099 to D-102)
+## 2. Current task: image selection in MediaValet, Homepage first (D-109 to D-111)
+
+**Set December 2 and 3, above everything below.** Every section of every Draft 1 page gets image options from MediaValet, found with Smart Image Search and the Custom Attributes filter, put in the working collection "Website Redesign - Homepage" for Anthony's approval against the catalog `image-selection/homepage.md`, then added from the collection into the page's portal sections. Method and rules: D-109, D-110, D-111. State: five Hero options are in the catalog and the collection, awaiting Anthony's approval; the other six portal sections follow one at a time. The portal "Website Redesign - Homepage" has seven sections (Hero, Statement, Explore Our Schools, Why Families Choose Uncommon Schools, Big Dreams. Proven Results., Uncommon Stories, Support Uncommon Students); the agency design also has photos in Make an Impact (three cards) and News (one image), which have no portal section yet. The work runs in the Chrome for Testing window on the Mac mini that Anthony signs in to; portal editing is Portals, pencil on the row, Add Assets to a section from Categories or Collections. Queued after this: the column P task below, then the Design Guidelines face-overprint page (D-108).
+
+## 2b. Queued: the design retrofit study, lean form (D-099 to D-102)
 
 **First, a small task Anthony set on December 1.** Align the map's <PROJECT MANAGER ONLY> Status column (P) with the Batch 2 documents Lindsey has written in: read the Draft 1 box of each of the fifteen documents Drive shows him as last editor of (and any other Batch 2 document changed since), set "LM Draft 1" on the rows that hold his copy, and show Anthony the list of rows before changing the cells. Last editor alone is not proof; some of those files have not grown in size.
 
@@ -94,10 +98,6 @@ Links not in the repo: the approved taxonomy sheet https://docs.google.com/sprea
 ## 5. Session log
 
 Earlier entries are in git history (commit a236ffb and before).
-
-### November 29, 2026, afternoon (code agent on the Mac mini)
-
-The study's scope was listed back; Anthony changed it to every page getting one of the ten designs (D-100) and added the thirty-three Batch 3 pages (D-101). The study was delivered as a 13,745-word Google Doc and rejected (D-102).
 
 ### November 30 to December 1, 2026 (code agent on the Mac mini)
 
