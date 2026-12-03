@@ -8,7 +8,7 @@ Shoot dates come from the file names (the first eight digits, year month day) un
 
 Working collection in MediaValet: "Website Redesign - Our Results" (created December 3, 2026). Portal: "Website Redesign - Our Results", made December 3 by duplicating "Website Redesign - Homepage" on Anthony's "build the portal" (D-121), four sections: Hero; Student Quote; College Persistence; Explore Uncommon Schools.
 
-Status: December 3, 2026. Three of four sections proposed (College Persistence 13, Explore Uncommon Schools 10, Student Quote 10) and in the collection; the Hero is being searched. On Anthony's "build the portal" (D-121) the portal is being created and filled before he prunes; he prunes inside the portal.
+Status: December 3, 2026. The portal "Website Redesign - Our Results" is published at https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-OurResults with three of four sections filled (Student Quote 10, College Persistence 13, Explore Uncommon Schools 10; every section read back against this catalog and matched, no photo in two sections). Hero is being searched and is added when chosen. Anthony prunes inside the portal (D-121).
 
 ## The page's photo blocks
 
