@@ -4,4 +4,4 @@ Claim a page by adding its row and pushing before any search. Pull before every 
 
 | Page | Agent (session start) | Window | Collection | Portal | Status | Catalog |
 |---|---|---|---|---|---|---|
-| Homepage | code agent, December 2 to 3, 2026 | 9222 | Website Redesign - Homepage | Website Redesign - Homepage | published December 3 (after exteriors and the duplicate were removed) | [homepage.md](homepage.md) |
+| Homepage | code agent, December 2 to 3, 2026 | 9222 | Website Redesign - Homepage | Website Redesign - Homepage | published December 3, final: Hero 4, Statement 12, Explore Our Schools 10, Why Families 8, Big Dreams 7, Uncommon Stories 6, Support 4; no photo in two sections | [homepage.md](homepage.md) |
