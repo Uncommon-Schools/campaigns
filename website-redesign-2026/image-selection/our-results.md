@@ -140,3 +140,95 @@ No photo: the Graduate quote and six figures (stat tiles and charts), Results by
 - Why: A packed signing-day hall with seniors on their feet, arms up, laughing. Wide enough to crop freely for the video poster; the crowd reads as a whole class headed to college.
 
 Not proposed from the same pool: 20260529_SSD_RPHS-BOSTON_0147 (a senior speaking at the podium; the person beside him looks down, so the frame does not read as joyous), the wide pennant crowds from the ULC signing day (faces too small for a poster), and the studio portrait of Francesca reading a picture book (0178; the book does not fit the copy).
+
+## Explore Uncommon Schools (proposed December 3, 2026)
+
+**What the copy says.** "See What's Possible for Your Child. Behind every Uncommon achievement is a student who was given the chance to succeed. Find a school in your community and discover how we can help your child write their own success story." Button: Find a School.
+
+**What the slot is.** One photo across the full width of the page's last section, under a dark tint, with the headline and button on the left. Landscape only. The design's own placeholder is a young student at a desk with an open book, smiling at the camera.
+
+**What the photo has to do.** Show "your child": one young student, at work and happy, looking at the reader, so a parent at the end of a page of statistics sees their own child in it. Elementary first, with one or two older students for range. Wide enough to carry a headline on its left.
+
+**Where the options came from.** The five Enrollment Final Selects collections, read first as the guide asks; all ten are retouched selects from the 2025 enrollment shoots, and all but one are marked Approved for external use. Their records and full-size previews were read, and each was judged at full size. Retouched copies carry no school or region in their records; the school code and date come from the file name. Smart Image Search for "young student at a desk with an open book" is still running and may add options.
+
+### Option 1: RETOUCHED_20251120_BK_UCES_309-2
+
+![Option 1](our-results/RETOUCHED_20251120_BK_UCES_309-2.jpg)
+
+- MediaValet ID: 08b27e07-42f0-4e62-8249-5ec54b13cdc9
+- Shot November 20, 2025 (file name: Brooklyn, UCES). School and region not in the record. 4743 x 3162, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A young girl at her desk, pencil in hand, grinning straight into the camera with the classroom soft behind her. The closest match to the design's own placeholder, and the clearest "your child" face in the five collections.
+
+### Option 2: RETOUCHED_20251016_BROOKLYN_UBSE_325-2
+
+![Option 2](our-results/RETOUCHED_20251016_BROOKLYN_UBSE_325-2.jpg)
+
+- MediaValet ID: 18eb233b-ceca-4a12-bf93-3746c3c57821
+- Shot October 16, 2025 (file name: Brooklyn, UBSE). School and region not in the record. 4743 x 3162, landscape. Release status: blank.
+- Why: A girl writing at her desk and smiling up at the camera, a classmate working behind her. Work in progress and happiness in one frame; open space to the left for the headline.
+
+### Option 3: RETOUCHED_20251106_NWK_LPES_7-11_1869
+
+![Option 3](our-results/RETOUCHED_20251106_NWK_LPES_7-11_1869.jpg)
+
+- MediaValet ID: b4370dc7-cf69-4842-8dca-88d10f5eb523
+- Shot November 6, 2025 (file name: Newark, LPES). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A girl in red glasses turning from her worksheet to beam at the camera. Warm, close and clearly mid-lesson. Newark.
+
+### Option 4: RETOUCHED_20251106_NWK_LPES_7-11_1668
+
+![Option 4](our-results/RETOUCHED_20251106_NWK_LPES_7-11_1668.jpg)
+
+- MediaValet ID: 3996cab2-404c-4f3d-bad7-50448ca147b5
+- Shot November 6, 2025 (file name: Newark, LPES). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A girl at a laptop smiling at the camera with the empty classroom stretching behind her. The wide, quiet background takes a dark tint and a headline well.
+
+### Option 5: RETOUCHED_20251217_NWK_LES_0199
+
+![Option 5](our-results/RETOUCHED_20251217_NWK_LES_0199.jpg)
+
+- MediaValet ID: 948c3130-92d7-4f2d-979d-317d8dd94cdc
+- Shot December 17, 2025 (file name: Newark, LES). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A girl with her pencil up and a huge smile, classmates around her. The youngest and most joyous of the desk photos.
+
+### Option 6: _retouched_20251113_CAM_CPCES_7-11_1154
+
+![Option 6](our-results/_retouched_20251113_CAM_CPCES_7-11_1154.jpg)
+
+- MediaValet ID: 075900e2-60f5-444f-ad44-7ff5b8a54f19
+- Shot November 13, 2025 (file name: Camden, CPCES). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A boy writing at his desk and smiling at the camera, hands raised behind him. A boy among the girls, and Camden.
+
+### Option 7: _retouched_20251113_CAM_CPCES_7-11_1357
+
+![Option 7](our-results/_retouched_20251113_CAM_CPCES_7-11_1357.jpg)
+
+- MediaValet ID: c8d190e9-4a78-4f49-a125-fbc34fcbde15
+- Shot November 13, 2025 (file name: Camden, CPCES). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A whole row of young students with hands in the air, every face lit up. The one group option, for a section that invites every family.
+
+### Option 8: RETOUCHED_20251022_ROC_RPSJC–ES_7-11-360
+
+![Option 8](our-results/RETOUCHED_20251022_ROC_RPSJC_ES_7-11-360.jpg)
+
+- MediaValet ID: 075bdee9-a86f-45fc-ab1a-cb5eea0e3a29
+- Shot October 22, 2025 (file name: Rochester, RPSJC-ES). School and region not in the record. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A boy at a laptop laughing straight at the camera, Rochester Prep on his shirt. The most infectious grin in the set, and Rochester.
+
+### Option 9: RETOUCHED_20251014_BROOKLYN_UCHE_540-2
+
+![Option 9](our-results/RETOUCHED_20251014_BROOKLYN_UCHE_540-2.jpg)
+
+- MediaValet ID: 1a854a75-0f22-4f4a-b403-ce9ebb181b7d
+- Shot October 14, 2025 (file name: Brooklyn, UCHE). School and region not in the record. 4743 x 3162, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A small girl in headphones at a laptop, chin on her hands, smiling at the camera. Calm and young; reads as the start of the journey the page describes.
+
+### Option 10: RETOUCHED_20250925_BROOKLYN_UEBMS_253
+
+![Option 10](our-results/RETOUCHED_20250925_BROOKLYN_UEBMS_253.jpg)
+
+- MediaValet ID: d8920ca2-9e0d-483d-aa1e-76dbaf4b4190
+- Shot September 25, 2025 (file name: Brooklyn, UEBMS). School and region not in the record. 4743 x 3162, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A middle school boy at his desk with an open book, smiling at the camera. The one older student, for the range of ages the page should carry.
+
+No Boston option in this section yet: the Boston Enrollment Final Selects hold middle and high school photos only. One will be added from the running search if it fits.
