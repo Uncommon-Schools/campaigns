@@ -1,6 +1,8 @@
 # Image selection status, one row per page
 
-The pages are the pages of the Copywriting Master Map, Batch 1 first (the Figma files are designs that pages use, not pages). Every Batch 1 page has a row below; Batch 2 and 3 pages are added as Anthony assigns them. A row that says "unclaimed" is free: claim it by writing your session start in the Agent column, taking the next free window number, and pushing, before any search. Pull before every commit. Statuses: unclaimed, claimed, searching, catalog sent, awaiting prune, in portal, published. If Anthony's opening message does not name your page, ask him which of the unclaimed rows is yours; do not pick one yourself.
+The pages are the pages of the Copywriting Master Map, Batch 1 first (the Figma files are designs that pages use, not pages). Every Batch 1 page has a row below.
+
+A new agent takes the first row marked "unclaimed" that has a design, in the order listed, without asking Anthony: write your session start in the Agent column, take the next free window number, change the status to "claimed", push, and then tell Anthony which page you took. If the push fails because another agent took it first, pull and take the next one. Rows with no design yet are not taken until the design study names their design. Pull before every commit.
 
 | Page | Agent (session start) | Window | Collection | Portal | Status | Catalog |
 |---|---|---|---|---|---|---|

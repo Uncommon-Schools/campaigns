@@ -33,7 +33,7 @@ Record and touch nothing:
 
 ## 2. The method, page by page
 
-1. Claim the page in `STATUS.md` (section 4) and push before anything else.
+1. Take the first unclaimed page with a design on `STATUS.md` (section 4), push the claim, and tell Anthony which page you took, before anything else.
 2. Read: the page's Content Population document, Draft 1 box (the link is the page name in the Copywriting Master Map). One exception: for the Homepage, Lindsey's copy is in "Homepage Content Population B: Website Redesign", https://docs.google.com/document/d/1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg/edit, not in the document the map links to; the December 2 to 3 Homepage work used the wrong one; the page's design in the agency Figma file (links in `HANDOFF.md` section 4; the prototype opens in the headless browser, the Figma connection cannot open it); the Design Guidelines deck in `deck/homepage-design-guidelines/`. Note which design blocks take a photo; those are the portal's sections.
 3. Write a one-paragraph brief per section: what the copy claims, what the slot is, what the photo must do. These go in the catalog.
 4. Create the working collection "Website Redesign - <Page>" (Collections, Create) before the first search, and tell Anthony its name.
@@ -53,8 +53,8 @@ Record and touch nothing:
 ## 4. STATUS.md and working with other agents
 
 - One row per page in `STATUS.md`: page, agent, date claimed, collection, portal, status (searching, catalog sent, awaiting prune, in portal, published), catalog link.
-- Claim before you search; pull before every commit; never edit another page's row or catalog.
-- Each agent: its own page, its own collection, its own catalog, its own browser window. Anthony's opening message names the page.
+- A new agent takes the first unclaimed row with a design on `STATUS.md`, in the order listed, without asking Anthony, pushes the claim, then tells him which page it took. Pull before every commit; never edit another page's row or catalog.
+- Each agent: its own page, its own collection, its own catalog, its own browser window. Anthony does not assign pages; the board does.
 
 ## 5. Tools on the Mac mini (`~/.claude/scratch/uncommon-mv/`)
 
