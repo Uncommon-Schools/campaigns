@@ -6,13 +6,13 @@ How the options were chosen: Lindsey's Draft 1 copy for the page (the document "
 
 Shoot dates come from the file names (the eight digits, year month day) unless the record says otherwise.
 
-Working collection in MediaValet: "Website Redesign - Find a School". Portal: "Website Redesign - Find a School", to be created on Anthony's go, with one section per photo block below.
+Working collection in MediaValet: "Website Redesign - Find a School" (52 photos). Portal: "Website Redesign - Find a School", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-FindaSchool, one section per photo block below, published December 3, 2026 with all 52 photos before any pruning, on Anthony's "build portal" (D-118). Anthony prunes inside the portal or the collection as he prefers; the collection stays as the source. Settings carried over from the Homepage portal unchanged (downloads on, access key required with the Homepage's key, assets searchable, navigation bar on).
 
 **What the design has and where the photos go.** The page has five blocks in Lindsey's copy. Block 1, the search form, has no photo. Block 2, the school results, shows a card per school with that school's own photo; those are the schools' own pictures (32 of them), not a choice for this page, so no section is proposed; see the open item below. Block 3, Explore by Region, is five cards (Camden, NYC, Newark, Rochester, Boston), each with a wide landscape photo above the region name and school count; the design shows building exteriors, which Anthony's rule 8 replaces with people. Block 4, Explore by Grade, is four cards (Pre-K, Elementary School, Middle School, High School), each with a near-square landscape photo above a coloured title bar and the paragraph. Block 5, Enroll, is one landscape photo across the full width under a dark tint, with the headline on the left; the design's placeholder is a graduation.
 
 **Open item for Anthony:** the school results cards (block 2) need one photo per school, 32 schools. If those are to come from this library too, that is a separate list by school, not part of this page's portal.
 
-Status of each section: proposed.
+Status of each section: in portal, published December 3, 2026, unpruned.
 
 ---
 ## Explore by Region: Boston (proposed December 3, 2026)
