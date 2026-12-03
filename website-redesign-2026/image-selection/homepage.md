@@ -4,7 +4,7 @@ Catalog of the photos proposed for each photo block of the Homepage, for Anthony
 
 **Why this is a redo.** The December 2 to 3 catalog chose photos against the benchmark document "Homepage Content Population: Website Redesign". Lindsey's Homepage copy is in "Homepage Content Population B: Website Redesign" (https://docs.google.com/document/d/1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg/edit), Draft 1 box. This catalog is written from document B only, against the agency's Homepage design in the Figma file "Web Redesign (FINAL)" and the Design Guidelines deck, under the rules in `GUIDE.md`. None of the old catalog's reasons were kept.
 
-**How the redo was done (December 3, 2026, image agent, window 9227).** Every one of the 58 photos in the working collection "Website Redesign - Homepage" was checked at full size, with its record, against document B's section copy and the guide's rules. 17 were removed from the collection (listed at the end; removed from the collection only, nothing deleted from the library). Each section was then searched for what it still lacked, the five Enrollment Final Selects collections first, then Smart Image Search, and the new picks added to the collection section by section. The portal "Website Redesign - Homepage" still shows the first attempt's photos; it is refilled from the pruned collection only on Anthony's go.
+**How the redo was done (December 3, 2026, image agent, window 9227).** Every one of the 58 photos in the working collection "Website Redesign - Homepage" was checked at full size, with its record, against document B's section copy and the guide's rules. 17 were removed from the collection (listed at the end; removed from the collection only, nothing deleted from the library). Each section was then searched for what it still lacked, the five Enrollment Final Selects collections first, then Smart Image Search, and the new picks added to the collection section by section. The portal "Website Redesign - Homepage" was refilled from the collection and published on December 3 on Anthony's go.
 
 Shoot dates come from the file names (the first eight digits, year month day) unless the record says otherwise. "Campaign shoot" means the set named UncommonCampaign, shot October 4, 2025, with no school or region recorded. "Final Selects" means one of the five collections "Boston / Camden / Newark / NYC / Rochester Enrollment Final Selects", pre-selected and retouched; their records carry no school or region, so those come from the file name.
 
@@ -14,7 +14,7 @@ Working collection in MediaValet: "Website Redesign - Homepage". Portal: "Websit
 
 **Two design blocks take photos and have no portal section:** "Be Part Of Something Uncommon" (three cards: Alumni, Educator Resources, Careers; document B now carries copy for all three) and the image card in News. Candidates are proposed at the end under "Proposed new sections", not added to the collection, for Anthony's decision.
 
-Status of each section: proposed (awaiting Anthony's prune), approved, in portal.
+Status of each section: in portal, published December 3, 2026, after Anthony's "build the portal". The collection was not pruned before the build, so every option below is in its portal section; sections were read back against this catalog after filling (Hero 6, Uncommon Schools Are 15, Explore 12, Why Families 10, High Expectations 14, Uncommon Stories 3, Give Dreams 5), and no photo sits in two sections. The two Francesca Perry portraits stay in the collection only, for the proposed Alumni card.
 
 ---
 
