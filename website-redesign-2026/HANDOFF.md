@@ -61,13 +61,13 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 **The master map.** "Website Redesign: Copywriting Master Map", https://docs.google.com/spreadsheets/d/18fjYqpuM7aTuV_lmAX_QWcYSkGr5Ruq5avV0XFkUB8Q/edit (D-068). Pages tab (sheetId 0), sixteen columns: Site, Batch, Page (the name is the link to the page document, set with updateCells on the cell's text link), Reviewer- Round 1, Reviewer: Status, Final Review & Approval: Executive Manager, Final Approver: Status, Draft 1 ready, Comments due: Draft 1, Draft 2 ready, Round 2, Comments due: Draft 2, Final Review & Approval due, Final version due, New address, <PROJECT MANAGER ONLY> Status. 319 page rows (Batch 1 15, Batch 2 55, Batch 3 33, Batch 4 76, Batch 5 66, Batch 6 74). Reviewers and approvers are filled for Batch 1 only. The Schedule tab still shows Attachment A's dates.
 
-**The auto-update is dead.** The Scheduled task "Copywriting Master Map auto-update" reads a column and a Status board that no longer exist. Reported November 20, no decision.
+**The auto-update is dead** (the Scheduled task "Copywriting Master Map auto-update"; reported November 20, no decision).
 
 **Design Guidelines addition, set December 2.** Add to the Design Guidelines deck a rule that no headline or copy sits over a person's face, above all in the hero image, and flag it to Spinutech. Source, the Slack thread of December 1 and 2: Mary Ann, "I just saw Portia's note with the latest homepage and was curious if we OK'ed the headline overprinting our student's face. I think it's obvious to avoid - especially for the hero image - but perhaps this needs to be baked into the design principles/guidelines."; Anneliese, "can you please update this @Anthony Emezu (after copywriting & media work)"; Anthony, "We never ok'd it ... I'll add it in the guidance document today and flag with them." Anthony imports deck pages into Slides himself (D-060); the code agent writes the page in the repo deck when he says which task comes first.
 
 **The other open items.** The alternate Homepage template is now the live Homepage document (B, section 2). Round 2 note on the Schedule tab, unanswered. Lindsey as owner of the documents.
 
-**The Design Guidelines deck.** `deck/homepage-design-guidelines/Homepage Design Guidelines.pptx`, 16 pages. Anthony's Slides copy, https://docs.google.com/presentation/d/1-bDIDBQlEtRxAz204lhuVq1ceSbsESwAiYYK-fRsyUc/edit, lacks pages 2, 5 and 10 (D-060, D-062, D-063); only he can import them. Standing orders: black, never dark navy (D-057).
+**The Design Guidelines deck.** `deck/homepage-design-guidelines/Homepage Design Guidelines.pptx`, 16 pages; Anthony's Slides copy lacks pages 2, 5 and 10 (D-060, D-062, D-063). Black, never dark navy (D-057).
 
 ---
 
