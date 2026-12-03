@@ -24,20 +24,89 @@ Lindsey's copy has eight blocks. Four take a photo of the page's own, and the th
 
 No photo: block 4 (What Students Learn), block 6 (High School Results) and block 7 (FAQs). Proposed portal sections, in page order: Hero; Feature banner; the nine school cards, grouped by region (Boston: Roxbury Prep High School; Camden: Camden Prep High School; Newark: North Star Academy Lincoln Park High School, North Star Academy Washington Park High School; New York City: Uncommon Charter High School, Uncommon Collegiate Charter High School, Uncommon Leadership Charter High School, Uncommon Preparatory Charter High School; Rochester: Rochester Prep High School); A Day in High School; Enroll in High School. Thirteen sections.
 
-
-## Section briefs
-
-**Hero.** What the copy claims: "Ambition Meets Its Match. Big goals demand an extraordinary education. At Uncommon, students rise to rigorous academic challenges with exceptional teachers and dedicated college support that help turn their ambitions into real achievements." Buttons Enroll and Find a High School. (Alt copy: "Uncommon High Schools With Higher Expectations", college-level work, support through college graduation.) The slot: A tall rounded photo card on the right of a blue section (about 550 by 665 at desktop width), headline and buttons on the left; the design's placeholder is a line of children giving thumbs up to the camera. What the photo must do: High schoolers (grades nine to twelve) who look like their ambition has met its match: confident, facing the camera, smiling or mid-laugh, in a real Uncommon hallway, classroom or at graduation. One to five faces that read at card size, centred so the tall crop keeps them. Across the options, several regions.
-
-**Feature banner.** What the copy claims: "At Uncommon, academic rigor comes with a powerful commitment: students won't have to navigate their biggest challenges alone. Our educators invest in their success, helping them build the knowledge and confidence to pursue the futures they envision." Button Explore the Student Experience. (Alt: we hold students to high standards and ourselves to equally high standards, teaching and personal support.) The slot: One wide photo across the page with the white text box over its lower left third. What the photo must do: A student not alone in a hard thing: a teacher or counselor beside a high schooler at a desk, a laptop or a problem, both engaged and at ease. Wide landscape with the main faces in the right two thirds so the text box does not cover them.
-
-**A Day in High School.** What the copy claims: "This Is Where Ambition Takes Shape. There's an unmistakable energy in a school where students know their goals matter. At Uncommon, they find teachers who take their ambitions seriously and a community that challenges them to make every day count." Button Explore the Student Experience. The slot: A wide video card: a photo as the poster frame, a white text box over its lower left, a play button at the lower right. What the photo must do: Energy of a school day for teenagers: a lively class discussion, a lab bench, the hallway between classes, a team or a stage. Wide landscape, faces in the upper and right parts of the frame, clear of the text box.
-
-**Enroll in High School.** What the copy claims: "The Future Is Theirs to Shape. The next four years can change everything. At Uncommon, students find an education that matches their drive and a community that believes in where they can go. Their future is waiting. Let's help them make it extraordinary." Button Enroll. The slot: A full-width banner photo under a dark tint, headline and button on the left. What the photo must do: The future in view: graduates cheering, caps in the air, seniors celebrating, students arriving with energy. Must survive a dark tint, with the main faces right of centre so the headline never sits on a face. Wide landscape.
-
-**School cards.** What the copy claims: "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour. The slot: A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people. What the photo must do: Students of that school, happy and facing the camera, in a scene that reads at card size. Nine sections, one per school: Roxbury Prep High School; Camden Prep High School; North Star Academy Lincoln Park High School; North Star Academy Washington Park High School; Uncommon Charter High School; Uncommon Collegiate Charter High School; Uncommon Leadership Charter High School; Uncommon Preparatory Charter High School; Rochester Prep High School.
+---
 
 
-## Options by section
+## Hero (proposed December 3, 2026)
 
-To come, section by section, as each lands in the working collection.
+**What the copy says.** "Ambition Meets Its Match. Big goals demand an extraordinary education. At Uncommon, students rise to rigorous academic challenges with exceptional teachers and dedicated college support that help turn their ambitions into real achievements." Buttons Enroll and Find a High School. (Alt copy: "Uncommon High Schools With Higher Expectations", college-level work, support through college graduation.)
+
+**What the slot is.** A tall rounded photo card on the right of a blue section (about 550 by 665 at desktop width), headline and buttons on the left; the design's placeholder is a line of children giving thumbs up to the camera.
+
+**What the photo has to do.** High schoolers (grades nine to twelve) who look like their ambition has met its match: confident, facing the camera, smiling or mid-laugh, in a real Uncommon hallway, classroom or at graduation. One to five faces that read at card size, centred so the tall crop keeps them. Across the options, several regions.
+
+**Searches run (Smart Image Search):** "high school students smiling confidently at the camera in a hallway"; "high school graduate in cap and gown smiling at the camera"; "high school students laughing together with arms around each other", each narrowed with the filter School Level: High School; plus the high school photos in the five Enrollment Final Selects collections. About 300 results read on contact sheets, 144 of them from 2024 to 2026; 29 candidates' records read and judged at full size.
+
+### Option 1: 20261103_NWK-LPHS_0328
+
+![Option 1](uncommon-high-schools/20261103_NWK-LPHS_0328.jpg)
+
+- MediaValet ID: 6e562b26-b34b-4a4c-ab2d-1329935b68a7
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Five Lincoln Park High School students in a row giving thumbs up and grinning at the camera in the hallway, Newark, November 2026. The closest match in the library to the design's own placeholder, a line of children giving thumbs up; the group fills the centre of the tall card.
+
+### Option 2: 20261013_UCC_0489
+
+![Option 2](uncommon-high-schools/20261013_UCC_0489.jpg)
+
+- MediaValet ID: 42bf4f49-111f-48c1-b838-7d069d235a5c
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Uncommon Collegiate students, thumbs up and smiling, under a row of college pennants in the hallway, October 2026. Confident, joyous and about college; the three faces group tightly for the tall crop.
+
+### Option 3: 20260608_UPC-Graduation_0080
+
+![Option 3](uncommon-high-schools/20260608_UPC-Graduation_0080.jpg)
+
+- MediaValet ID: f190a2b0-24d4-4605-a1df-ede59fe90185
+- Shot June 8, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A graduate in cap and gown smiling straight at the camera at Uncommon Prep's June 2026 graduation, the ambition of the headline turned into the real achievement the paragraph promises. Her face sits in the centre, so the tall card keeps it.
+
+### Option 4: 20261009_RPHS-SP_AnjanetteMyrick_2384
+
+![Option 4](uncommon-high-schools/20261009_RPHS-SP_AnjanetteMyrick_2384.jpg)
+
+- MediaValet ID: c0e09692-bd35-4dbd-9bea-2135c5b01508
+- Shot October 9, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A Roxbury Prep senior in her 2026 cap and gown, holding the cap and beaming at the camera. A clean studio portrait that reads instantly at card size; the proof of "real achievements" with nothing else in the frame.
+
+### Option 5: 20261007_7-4_RPHS_BOSTON_2496
+
+![Option 5](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_2496.jpg)
+
+- MediaValet ID: db2891a6-fa71-4f29-b172-43792c3a86f4
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Roxbury Prep students with notebooks smiling at the camera in a busy hallway, Boston, October 2026. A real school day with the warmth the hero needs; the pair sits in the centre of the frame.
+
+### Option 6: 20260312_CAMDEN_CPHS_1637
+
+![Option 6](uncommon-high-schools/20260312_CAMDEN_CPHS_1637.jpg)
+
+- MediaValet ID: a339f3e4-67a0-4946-b49f-48b02985d6a2
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Camden Prep students with laptop and bag grinning at the camera between the lockers, March 2026. Easy confidence in a real hallway; both faces are centred for the tall card.
+
+### Option 7: _retouched_20260312_CAMDEN_CPHS_0673
+
+![Option 7](uncommon-high-schools/_retouched_20260312_CAMDEN_CPHS_0673.jpg)
+
+- MediaValet ID: 68f6488b-4533-4b02-ac31-d65f95faebe5
+- Shot March 12, 2026. School and region not recorded. Retouched copy from the Enrollment Final Selects; the file name gives the school and date. 4742 x 3163, landscape. Release status: Approved; Approved for External Use: Yes.
+- Why: Two Camden Prep students flexing and laughing at the camera on the field, March 2026. The confidence the hero copy describes, retouched for the Camden enrollment selects and approved for external use.
+
+### Option 8: _retouched_20251002_NWK_WPHS_7-11_0240
+
+![Option 8](uncommon-high-schools/_retouched_20251002_NWK_WPHS_7-11_0240.jpg)
+
+- MediaValet ID: 529a1dad-e4d1-4d4d-8f5c-39d0fc5e0985
+- Shot October 2, 2025. School and region not recorded. Retouched copy from the Enrollment Final Selects; the file name gives the school and date. 4742 x 3163, landscape. Release status: blank.
+- Why: Three Washington Park High School students arm in arm, grinning at the camera under the North Star sign, October 2025. Energy and belonging; the three faces group in the centre for the tall card.
+
+### Option 9: RETOUCHED_20251021_ROC_RPHS_7-11_0150
+
+![Option 9](uncommon-high-schools/RETOUCHED_20251021_ROC_RPHS_7-11_0150.jpg)
+
+- MediaValet ID: 09a5e122-71c3-4101-8271-bd5cb8a3e1c0
+- Shot October 21, 2025. School and region not recorded. Retouched copy from the Enrollment Final Selects; the file name gives the school and date. 4742 x 3163, landscape. Release status: blank.
+- Why: Three Rochester Prep students, arms crossed and smiling, in front of a wall of college pennants, October 2025. The college ambition in the copy is literally behind them; retouched for the Rochester enrollment selects.
+
+---
