@@ -6,9 +6,9 @@ How the options were chosen: the rules and method in `GUIDE.md`. Read first: Lin
 
 Shoot dates come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies in the Enrollment Final Selects collections carry no school, region or date in their records; those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Our Results" (created December 3, 2026). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
+Working collection in MediaValet: "Website Redesign - Our Results" (created December 3, 2026). Portal: "Website Redesign - Our Results", made December 3 by duplicating "Website Redesign - Homepage" on Anthony's "build the portal" (D-121), four sections: Hero; Student Quote; College Persistence; Explore Uncommon Schools.
 
-Status: searching, December 3, 2026.
+Status: December 3, 2026. Three of four sections proposed (College Persistence 13, Explore Uncommon Schools 10, Student Quote 10) and in the collection; the Hero is being searched. On Anthony's "build the portal" (D-121) the portal is being created and filled before he prunes; he prunes inside the portal.
 
 ## The page's photo blocks
 
