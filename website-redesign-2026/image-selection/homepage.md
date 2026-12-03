@@ -8,7 +8,7 @@ Shoot dates come from the file names (the first eight digits, year month day) un
 
 Working collection in MediaValet: "Website Redesign - Homepage". Portal: "Website Redesign - Homepage" (sections Hero, Statement, Explore Our Schools, Why Families Choose Uncommon Schools, Big Dreams. Proven Results., Uncommon Stories, Support Uncommon Students).
 
-Status of each section: proposed, approved, in portal. All seven sections below are proposed; none is approved yet.
+Status of each section: proposed, approved, in portal. December 3: Anthony pruned the collection from 62 to 48 and the 48 are in the portal by section; the entries below are the original proposals, so a few per section were cut.
 
 **One thing to settle before any photo goes live:** most records in the library show Media Release Status as "Not Yet Reported" or blank; of the hundred-odd records read for this page, one shows "Approved" with "Approved for External Use: Yes". This catalog does not filter on release status until Anthony says it should.
 
