@@ -2,7 +2,7 @@
 
 The pages are the pages of the Copywriting Master Map, Batch 1 first (the Figma files are designs that pages use, not pages). Every Batch 1 page has a row below.
 
-A new agent takes the first row marked "unclaimed" that has a design, in the order listed, without asking Anthony: write your session start in the Agent column, take the next free window number, change the status to "claimed", push, and then tell Anthony which page you took. If the push fails because another agent took it first, pull and take the next one. Rows with no design yet are not taken until the design study names their design. Pull before every commit.
+A new agent takes the first row marked "unclaimed" that has a design, in the order listed, without asking Anthony: write your session start in the Agent column, take the next free window number, change the status to "claimed", push, and then tell Anthony which page you took. If the push fails because another agent took it first, pull and take the next one. Rows with no design are taken too, on Anthony's ruling of December 3, 2026 (D-120): the page's Content Population document lists its sections and messaging, and the photos are chosen against the copy; the design is not a requirement. Pull before every commit.
 
 | Page | Agent (session start) | Window | Collection | Portal | Status | Catalog |
 |---|---|---|---|---|---|---|
@@ -16,8 +16,8 @@ A new agent takes the first row marked "unclaimed" that has a design, in the ord
 | Uncommon Elementary Schools | image agent, December 3, 2026 (night) | 9230 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Home 2 (Grade) | [uncommon-elementary-schools.md](uncommon-elementary-schools.md) (not yet written) |
 | Uncommon Middle Schools | image agent, December 3, 2026 (night, after Careers) | 9231 | not yet created | not yet created | claimed; design: Home 2 (Grade) | [uncommon-middle-schools.md](uncommon-middle-schools.md) (not yet written) |
 | Uncommon High Schools | image agent, December 3, 2026 (night, after Middle Schools) | 9232 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Home 2 (Grade) | [uncommon-high-schools.md](uncommon-high-schools.md) (not yet written) |
-| Enroll Now | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
-| Mission | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
-| Why Uncommon | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
-| Student Experience | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
-| Working at Uncommon | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
+| Enroll Now | image agent, December 3, 2026 (evening, after Anthony's ruling D-120) | 9233 | not yet created | not yet created | claimed, awaiting Anthony's go; no design; seven sections from the Content Population document (Apply Hero; Enrollment Steps; Grade/Region Selection; What You'll Need; Key Dates/Deadlines; Enrollment FAQs; Need Help); Lindsey's Draft 1 due December 4, picks rechecked against it when it lands | [enroll-now.md](enroll-now.md) (not yet written) |
+| Mission | unclaimed | | | | unclaimed; no design; sections from the Content Population document (D-120) | |
+| Why Uncommon | unclaimed | | | | unclaimed; no design; sections from the Content Population document (D-120) | |
+| Student Experience | unclaimed | | | | unclaimed; no design; sections from the Content Population document (D-120) | |
+| Working at Uncommon | unclaimed | | | | unclaimed; no design; sections from the Content Population document (D-120) | |
