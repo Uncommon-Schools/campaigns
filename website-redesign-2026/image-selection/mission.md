@@ -32,13 +32,81 @@ Status of each section: proposed (awaiting Anthony's prune), approved, in portal
 
 ---
 
-## 1. Hero (searching)
+## 1. Hero (proposed December 3, 2026)
 
 **What the copy says.** "Potential Knows No ZIP Code. Where children grow up should never determine how far they can go. At Uncommon, we build public schools where exceptional teaching and personal support give students the opportunity to achieve more than they ever thought possible." Buttons: Enroll, Find a School.
 
 **What the slot is.** One landscape photo across the full width of the screen, under a dark tint, with the headline and two buttons on the left (the About Uncommon hero's shape).
 
 **What the photo has to do.** Show children whose faces say "how far they can go" has not been decided for them: students, singly or several at once, looking at the camera, glad and sure of themselves, in a real school. Landscape only (rule 13). A range of ages and all five regions across the options, since the Mission page speaks for the whole network.
+
+**How the set was built.** The five Enrollment Final Selects collections were read first (185 photos on contact sheets), then four Smart Image Searches ("group of smiling students standing together outside in their city neighborhood looking at the camera", "diverse elementary school students smiling at the camera in a bright classroom", "confident high school student smiling at the camera with classmates behind", "students cheering with arms raised in a classroom"; 300 results read). 35 candidates were read at full size with their records. Eight are proposed: three outdoors in the city, which is the headline's "ZIP Code" made visible, and five in classrooms. Elementary, middle and high school; all five regions. Two strong Final Selects frames were set aside because the About Uncommon hero already proposes them (_retouched_20251113_CAM_CPCES_7-11_1357 and RETOUCHED_20251218_NWK_VES_1529); the two pages sit side by side under About.
+
+### Option 1: 20251001_NWK_DTMS_7-11_0856
+
+![Option 1](mission/20251001_NWK_DTMS_7-11_0856.jpg)
+
+- MediaValet ID: 95f063d9-ad41-4bea-9fd2-0b2c330a5663
+- Shot October 1, 2025. North Star Academy Downtown Middle School, Newark, middle school. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: four middle schoolers arm in arm on a Newark sidewalk, the North Star sign and the city behind them, every face to the camera and easy. The one frame in the library that puts "Potential Knows No ZIP Code" on an actual street, in the city where Uncommon began.
+
+### Option 2: 20261104_7-11_RPJCES-ROC_1408
+
+![Option 2](mission/20261104_7-11_RPJCES-ROC_1408.jpg)
+
+- MediaValet ID: 41001a30-b7bb-42b6-a3a9-c08ba52e730f
+- Shot November 4, 2026. Rochester Prep St. Jacob Campus Elementary School, Rochester, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: six girls in a row in the schoolyard, houses of the neighborhood behind them, all laughing at the camera. The youngest of the outdoor options and the most joyous; the hero's "where children grow up" is literally in the frame.
+
+### Option 3: 20261027_7-11_VMS-NWK_0295
+
+![Option 3](mission/20261027_7-11_VMS-NWK_0295.jpg)
+
+- MediaValet ID: 6331a17c-ed95-4cd7-8b14-7af726b0b4e2
+- Shot October 27, 2026. North Star Academy Vailsburg Middle School, Newark, middle school. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: five students under autumn trees on their block, arms over shoulders, smiling at the camera. Quieter than Option 1, with the same message, and the only hero option in the green North Star uniform.
+
+### Option 4: RETOUCHED_20251120_BK_UCES_411-2
+
+![Option 4](mission/RETOUCHED_20251120_BK_UCES_411-2.jpg)
+
+- MediaValet ID: 38e20205-d60a-4503-863c-dd963f83bd3d
+- Shot November 20, 2025, NYC Final Selects (retouched; school and region not in the record, NYC and the elementary school from the file name). 4743 x 3162, landscape. Release status Approved, Approved for External Use: Yes.
+- Why: six boys on a gym bench, basketballs raised, every one grinning at the camera. The most energetic frame in the set, and it answers "achieve more than they ever thought possible" with children already reaching. The Homepage's Explore section also proposes it for NYC.
+
+### Option 5: RETOUCHED_20251021_ROC_RPHS_7-11_0150
+
+![Option 5](mission/RETOUCHED_20251021_ROC_RPHS_7-11_0150.jpg)
+
+- MediaValet ID: 09a5e122-71c3-4101-8271-bd5cb8a3e1c0
+- Shot October 21, 2025, Rochester Final Selects (retouched; Rochester Prep High School from the file name). 4742 x 3163, landscape. Release status blank.
+- Why: three high schoolers, arms crossed, in front of a wall of college pennants, calm and sure. The pennants carry "how far they can go" without a word; the one hero option that already points at college. Also proposed on the Homepage (Rochester), Find a School and Our Results.
+
+### Option 6: 20261007_7-4_RPHS_BOSTON_1592
+
+![Option 6](mission/20261007_7-4_RPHS_BOSTON_1592.jpg)
+
+- MediaValet ID: b71f64dc-7790-483b-92a1-fb823a1febb4
+- Shot October 7, 2026. Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: three Roxbury Prep students with hands straight up at the whiteboard, smiling at the camera. Boston's hero frame; the raised hands read as "the opportunity to achieve" being taken.
+
+### Option 7: 20261116_7-11_CAM_CPCES_0899
+
+![Option 7](mission/20261116_7-11_CAM_CPCES_0899.jpg)
+
+- MediaValet ID: eda29e59-b107-47e5-8ef1-b3367690efd1
+- Shot November 16, 2026. Camden Prep Copewood Elementary, Camden, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: one small boy at his desk with both arms thrown up, classmates' hands rising around him, his eyes on the camera. Camden's hero frame, and the one with a single child the reader can fix on under the headline.
+
+### Option 8: RETOUCHED_20251217_NWK_LES_0199
+
+![Option 8](mission/RETOUCHED_20251217_NWK_LES_0199.jpg)
+
+- MediaValet ID: 948c3130-92d7-4f2d-979d-317d8dd94cdc
+- Shot December 17, 2025, Newark Final Selects (retouched; school and region not in the record, Newark from the file name). 4742 x 3163, landscape. Release status Approved, Approved for External Use: Yes.
+- Why: a Newark elementary boy mid-grin at his desk, pencil in hand, classmates around him. The closest face in the set; for a hero where the headline sits beside one child.
+
+**Also read at full size, not proposed:** 20251007_BK_UKMS_7-2_0226 and 20251021_BROOKLYN_UPC_307-2 (one student in each looks away, rule 9); 20261027_NYC_UEGM_0179 and 20261026_7-11_FES_NWK_1313 (backs and turned heads); 20251008_BK_UOHM_7-11_0675 (portrait, rule 13); 20261103_NWK-LPHS_0488 (a masked student in the background); the Boston and Camden classroom frames from the Final Selects (20251119_BOS_RPDC_7-1130_0559 and 0616, 20251118_BOS_RPHS_7-12_0329, _retouched_20260312_CAMDEN_CPHS_1690), which are better suited to the belief cards and are held for them; _retouched_20251113_CAM_CPCES_7-11_0927, held for A Culture of Belonging.
 
 ## 2. Our Mission (searching)
 
