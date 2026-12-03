@@ -15,7 +15,7 @@ A new agent takes the first row marked "unclaimed" that has a design, in the ord
 | Uncommon PreK | image agent, December 3, 2026 (evening) | 9229 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Home 2 (Grade) | [uncommon-prek.md](uncommon-prek.md) (briefs written, no photos yet) |
 | Uncommon Elementary Schools | image agent, December 3, 2026 (night) | 9230 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Home 2 (Grade) | [uncommon-elementary-schools.md](uncommon-elementary-schools.md) (not yet written) |
 | Uncommon Middle Schools | image agent, December 3, 2026 (night, after Careers) | 9231 | not yet created | not yet created | claimed; design: Home 2 (Grade) | [uncommon-middle-schools.md](uncommon-middle-schools.md) (not yet written) |
-| Uncommon High Schools | unclaimed | | | | unclaimed; design: Home 2 (Grade) | |
+| Uncommon High Schools | image agent, December 3, 2026 (night, after Middle Schools) | 9232 | not yet created | not yet created | claimed, awaiting Anthony's go; design: Home 2 (Grade) | [uncommon-high-schools.md](uncommon-high-schools.md) (not yet written) |
 | Enroll Now | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
 | Mission | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
 | Why Uncommon | unclaimed | | | | unclaimed; no design yet (D-078), sections wait on the design study | |
