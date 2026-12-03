@@ -6,9 +6,9 @@ How the options were chosen: the rules and method in `GUIDE.md`. Read first: Lin
 
 Shoot dates come from the file names (the first eight digits, year month day) unless the record says otherwise. The files named 9Z0A... carry no date; their records put them in the category "2026 Graduation", and the one with a school recorded is Lincoln Park High School, Newark. Retouched copies carry no school, region or date in their records; those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Support Uncommon" (created December 3, 2026; every option below is in it). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
+Working collection in MediaValet: "Website Redesign - Support Uncommon" (created December 3, 2026; every option below is in it). Portal: "Website Redesign - Support Uncommon", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-SupportUncommon, duplicated from the Homepage portal on December 3, 2026 (same settings: downloads on, access key required, the Homepage's key carried over), four sections, one per photo slot, published December 3 with all 29 options (D-122).
 
-Status: catalog sent December 3, 2026, awaiting Anthony's prune. Four sections, 29 options.
+Status: published December 3, 2026, all four sections in the portal, awaiting Anthony's prune in the portal or the collection. Four sections, 29 options.
 
 ## The page's photo blocks
 
