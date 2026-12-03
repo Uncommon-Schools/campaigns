@@ -240,6 +240,82 @@ A note on the design's own placeholders: the We Build Schools block shows a scho
 
 ---
 
+## Great Teaching 02: A Culture of Belonging (proposed December 3, 2026)
+
+**What the copy says.** "The strongest school communities are built on genuine relationships. At Uncommon, our teachers take the time to understand their students and create classrooms where they feel valued. That sense of belonging gives students the confidence to take risks and embrace new challenges."
+
+**What the slot is.** The second portrait card in the Great Teaching stack. The design's placeholder is two students at a mural.
+
+**What the photo has to do.** Show the relationship, not the lesson: a teacher and a student close together, warmth on both faces, ideally both looking at the camera. The joyous version wins. Landscape photos crop to the card, so the pair has to sit together.
+
+**Searches run (Smart Image Search):** "teacher kneeling beside a student's desk talking warmly"; "teacher and student laughing together in a classroom"; "teacher hugging a smiling student in a school hallway"; "high school students in a college counseling session". About 200 thumbnails looked at; 43 records read; 34 judged at full size.
+
+### Option 1: 20261116_7-11_CAM_CPCES_0453
+
+![Option 1](about-uncommon/20261116_7-11_CAM_CPCES_0453.jpg)
+
+- MediaValet ID: ec880c4f-4ea1-4f60-9e63-d1cf010b1a55
+- Shot November 16, 2026. Camden Prep Copewood Elementary, Camden, elementary. 4742 x 3163, landscape. Release: blank.
+- Why: a teacher crouched in the hallway with her arms around a young student, both grinning straight at the camera. The copy's "feel valued" in one frame; crops to the card on the pair.
+
+### Option 2: 20261008_7-11_RPC_BOSTON_0473
+
+![Option 2](about-uncommon/20261008_7-11_RPC_BOSTON_0473.jpg)
+
+- MediaValet ID: 9f347100-c16f-4fd2-a429-89089de38ae7
+- Shot October 8, 2026. Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release: blank.
+- Why: a teacher with his arm around a middle schooler at the lockers, both smiling at the camera. Middle school and a male teacher, for range across the three cards.
+
+### Option 3: 20261029_7-11_UBWE_NYC_0542
+
+![Option 3](about-uncommon/20261029_7-11_UBWE_NYC_0542.jpg)
+
+- MediaValet ID: cd2923b6-fcfb-44bc-89a5-83bed705c683
+- Shot October 29, 2026. Uncommon Bed-Stuy West Elementary, NYC, elementary. 4742 x 3163, landscape. Release: blank.
+- Why: a teacher leaning in at a student's desk, both laughing, the student's name card on the desk. "Teachers take the time to understand their students" as a moment.
+
+### Option 4: 20261102_NWK-LES_0534
+
+![Option 4](about-uncommon/20261102_NWK-LES_0534.jpg)
+
+- MediaValet ID: 5ba7737d-4765-4d40-8e4a-50ef11da5bed
+- Shot November 2, 2026. Liberty Elementary, North Star Academy, Newark, elementary. 4743 x 3162, landscape. Release: blank.
+- Why: a teacher sitting beside a young student over a worksheet, both smiling at each other. Quiet and close; Newark.
+
+### Option 5: 20261110_7-11_RPSJCES-ROC_0685
+
+![Option 5](about-uncommon/20261110_7-11_RPSJCES-ROC_0685.jpg)
+
+- MediaValet ID: a168b8e9-d6ce-4ded-a9b3-652ba9dc9c68
+- Shot November 10, 2026. Rochester Prep St. Jacob Campus Elementary, Rochester, elementary. 4742 x 3163, landscape. Release: blank.
+- Why: a teacher in a headscarf and school jacket at eye level with a young student, who looks up at her mid-sentence. Rochester; a different face of the staff.
+
+### Option 6: 20260310_BROOKLYN_UBNM-194
+
+![Option 6](about-uncommon/20260310_BROOKLYN_UBNM-194.jpg)
+
+- MediaValet ID: 49f67b73-b0e6-4942-a684-dca00befdac9
+- Shot March 10, 2026. Uncommon Brownsville North Middle School, NYC, middle school. 4743 x 3162, landscape. Release: Not Yet Reported.
+- Why: a teacher laughing with a middle schooler at his desk, heads close. Relationship over instruction, at the age where that matters most.
+
+### Option 7: 20261007_7-4_RPHS_BOSTON_0948
+
+![Option 7](about-uncommon/20261007_7-4_RPHS_BOSTON_0948.jpg)
+
+- MediaValet ID: b797b719-fbdd-4f13-b2a4-dff5a3069b6b
+- Shot October 7, 2026. Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release: Not Yet Reported.
+- Why: a counselor and a high school student side by side on a couch, talking over a book, both smiling. The oldest students, and the one option set outside a classroom.
+
+### Option 8: 20261105_7-11_RPACES-ROC_0706
+
+![Option 8](about-uncommon/20261105_7-11_RPACES-ROC_0706.jpg)
+
+- MediaValet ID: 45e860c7-56b2-4321-ba8e-b18298b90490
+- Shot November 5, 2026. Rochester Prep Andrews Campus Elementary, Rochester, elementary. 4742 x 3163, landscape. Release: blank.
+- Why: a teacher seated at a small desk, smiling at a young student who leans in to talk. Warm, unposed, the student clearly at ease.
+
+---
+
 ## Great Teaching 03: Preparing for What's Next (proposed December 3, 2026)
 
 **What the copy says.** "We prepare students for more than the next exam or the next grade. From their earliest years through college, we help them build the skills to pursue their ambitions, with support that continues as they take their next steps beyond our classrooms."
