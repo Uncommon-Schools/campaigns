@@ -6,9 +6,9 @@ How the options were chosen: the rules and method in `GUIDE.md`. Read first: Lin
 
 Shoot dates come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies in the Enrollment Final Selects collections carry no school, region or date in their records; those come from the file name, and the original's record is named where it was found.
 
-Working collection in MediaValet: "Website Redesign - Careers" (created December 3, 2026; every option below is in it, 75 photos). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
+Working collection in MediaValet: "Website Redesign - Careers" (created December 3, 2026; every option below is in it, 75 photos). Portal: "Website Redesign - Careers", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-Careers, duplicated from the Homepage portal (same settings: downloads on, access key required, the Homepage's key copied over), ten sections named for the ten photo slots below.
 
-Status: proposed, December 3, 2026. All ten sections proposed; the collection holds every option. Next: Anthony prunes the collection, then on his go the portal is created and filled.
+Status: in portal, published December 3, 2026, on Anthony's "build the portal", before any prune: every option below is in its section (75 photos, ten sections, none in two sections), read back against this plan before publishing. A prune, if Anthony wants one, is now done in the portal section by section (trash icon on a card) or in the collection and then the portal.
 
 ## The page's photo blocks
 
