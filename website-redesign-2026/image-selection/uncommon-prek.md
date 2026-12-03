@@ -10,7 +10,7 @@ Working collection in MediaValet: "Website Redesign - Uncommon PreK". Portal: "W
 
 **What the design has and where the photos go.** Lindsey's copy has eight blocks. Five take a photo. Block 1, the Hero, is a tall photo card to the right of the headline (about 550 by 665 at desktop width; a landscape photo is cropped to it, a portrait fits as is). Block 2, the Feature banner, is one wide landscape photo with a white text box over its lower left. Block 3, Find a Pre-K School, is a card per school with a landscape photo across the top; the design shows building fronts, which Anthony's rule 8 replaces with people, so each of the four schools gets its own section: Uncommon Bed-Stuy Pre-K, Uncommon Crown Heights Pre-K, Uncommon Excellence Pre-K, Camden Prep Pre-K. Block 5, A Day in Pre-K, is a wide video card whose poster frame is a landscape photo with the text box over its left. Block 8, Enroll in Pre-K, is a full-width landscape banner under a dark tint with the headline on the left. Blocks 4 (What Students Learn), 6 (Pre-K Results) and 7 (FAQs) have no photo.
 
-Status of each section: Hero, Feature banner, Bed-Stuy, Crown Heights, Excellence, A Day in Pre-K and Enroll in Pre-K proposed and going into the collection; Camden Prep Pre-K still being searched.
+Status of each section: Hero, Feature banner, Bed-Stuy, Crown Heights, Excellence, A Day in Pre-K and Enroll in Pre-K proposed, all 44 in the collection; Camden Prep Pre-K still being searched.
 
 ---
 ## Hero
