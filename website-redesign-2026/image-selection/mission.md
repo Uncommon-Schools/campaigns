@@ -168,7 +168,7 @@ Status of each section: proposed (awaiting Anthony's prune), approved, in portal
 
 **Also read at full size, not proposed:** 20250612_1-UCC-Graduation-IGNOTZ_1513 and 20240610_BROOKLYN_UCC_Grad-IGNOTZ_1602 (the graduate's face is hidden in the hug, rule 9); 20240610_BROOKLYN_UCC_Grad-IGNOTZ_1478 (held for section 7); 20261007_7-4_RPHS_BOSTON_3003 (a second frame of Option 4); 20261008_7-11_RPC_BOSTON_1099, 20261005_RPDC_7-3_BOSTON_0654 and 20261110_7-11_RPSJCES-ROC_1037 (the sweatshirt does not read as a college, or the record calls the school a middle or elementary school); 20240614_BROOKLYN_RPHS_AlumniPortraits-IGNOTZ_0217 and 20261109_7-1_RPHS_ROC_0573 (About Uncommon's picks).
 
-## 3. What We Believe 01: Academic Excellence (searching)
+## 3. What We Believe 01: Academic Excellence (proposed December 3, 2026)
 
 **What the copy says.** "Great Schools Begin With Great Teaching ... Through challenging instruction and teachers who continually sharpen their craft, we help students develop the knowledge and confidence to achieve at the highest levels." Button: Our Results.
 
@@ -176,13 +176,133 @@ Status of each section: proposed (awaiting Anthony's prune), approved, in portal
 
 **What the photo has to do.** Show instruction: a teacher teaching, a student stretching for the answer. Serious is allowed (rule 10), but the joyous version wins where it exists. Landscape photos crop to the card, so the teacher and student have to sit close together.
 
-## 4. What We Believe 02: A Culture of Belonging (searching)
+**How the set was built.** Smart Image Searches "teacher at the whiteboard with students raising their hands" and "teacher kneeling beside a student's desk helping with work" (100 results read), the "students cheering with arms raised" search, and the Final Selects classroom frames; 35 candidates read at full size. Seven proposed: two with the teacher at the board, one with the teacher at the desk, four of students answering. Most teacher-at-the-desk frames in the library show the teacher's face but the child's head bowed over the work; they are listed below as read and not proposed, because rule 10 asks for the joyous version where one exists.
+
+### Option 1: 20261105_7-11_RPACES-ROC_1100
+
+![Option 1](mission/20261105_7-11_RPACES-ROC_1100.jpg)
+
+- MediaValet ID: 746e9247-e0d0-488e-b9f8-0c2f6912129a
+- Shot November 5, 2026. Rochester Prep Andrews Campus Elementary School, Rochester, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: a teacher at the whiteboard with both fists up and a huge grin, a forest of small hands raised in front of her. "Teachers who continually sharpen their craft" as energy in the room, and the one teacher-at-the-board frame where the teacher is plainly joyful.
+
+### Option 2: 20261105_7-11_RPACES-ROC_0605
+
+![Option 2](mission/20261105_7-11_RPACES-ROC_0605.jpg)
+
+- MediaValet ID: e4f36e71-6b19-458e-ab3b-778bdc7b7da6
+- Shot November 5, 2026. Rochester Prep Andrews Campus Elementary School, Rochester, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: a teacher pointing to the sentence she has written on the board, smiling at a raised hand in the front row. The quieter version of Option 1 from the same school; the lesson is legible on the board.
+
+### Option 3: 20251010_BK_UKES_7-1230_1235
+
+![Option 3](mission/20251010_BK_UKES_7-1230_1235.jpg)
+
+- MediaValet ID: 5fad77b8-4d5c-433e-9500-5cc4873063f4
+- Shot October 10, 2025. Uncommon Kings Elementary School, NYC, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: a teacher sitting at a child's height beside his desk, smiling as he gives her a thumbs up over his work. The one desk-side frame where both faces are up and glad; "challenging instruction" with the child winning.
+
+### Option 4: 20261116_7-11_CAM_CPCES_0802
+
+![Option 4](mission/20261116_7-11_CAM_CPCES_0802.jpg)
+
+- MediaValet ID: 2ae99085-cac8-427a-9cc6-7d39a0b352de
+- Shot November 16, 2026. Camden Prep Copewood Elementary, Camden, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: a class of hands in the air, the front boy's eyes on the teacher with a small smile. Camden; the student side of instruction.
+
+### Option 5: _retouched_20251113_CAM_CPCES_7-11_1301
+
+![Option 5](mission/_retouched_20251113_CAM_CPCES_7-11_1301.jpg)
+
+- MediaValet ID: 1862fd6e-f66d-4bfd-8977-8f3b2d871227
+- Shot November 13, 2025, Camden Final Selects (retouched; Camden Prep Copewood Elementary from the file name). 4742 x 3163, landscape. Release status Approved.
+- Why: one girl with a blue bow, glasses and a hand straight up, beaming at the camera. The single-child version of "stretching for the answer"; retouched quality; already approved for release.
+
+### Option 6: 20251119_BOS_RPDC_7-1130_0559
+
+![Option 6](mission/20251119_BOS_RPDC_7-1130_0559.jpg)
+
+- MediaValet ID: 7bc3f488-b92b-4dcf-be62-6b1b75eeab26
+- Shot November 19, 2025, Boston Final Selects (Roxbury Prep Dorchester Campus from the file name; no school or region in the record). 4742 x 3163, landscape. Release status blank.
+- Why: two Roxbury Prep middle schoolers at their desks, pencils on the page, both looking up at the camera with easy smiles. Boston; academic work with no strain on either face.
+
+### Option 7: 20251118_BOS_RPHS_7-12_0329
+
+![Option 7](mission/20251118_BOS_RPHS_7-12_0329.jpg)
+
+- MediaValet ID: b313f2d3-c617-425d-9382-e4e6fd7ac1bc
+- Shot November 18, 2025, Boston Final Selects (Roxbury Prep High School from the file name; no school or region in the record). 4742 x 3163, landscape. Release status blank.
+- Why: a high schooler in glasses laughing across the desk at a classmate holding up their work. The oldest students in this card's set; "achieve at the highest levels" as two students pushing each other.
+
+**Also read at full size, not proposed:** 20261027_12-4-VES-NWK_1958 and 1772, 20261027_7-11_VMS-NWK_1162 (teacher at the board but the students are backs to the camera, rule 9); 20251203_BK_UBNE_1133, 20261026_7-11_FES_NWK_0989, 20251014_BK_UEGE_7-11_1462, 20261104_7-11_RPJCES-ROC_1028 and 1026, 20261026_NYC_UWES_0522 and 0504, 20261102_NWK-LES_0784, 20241023_BROOKLYN_UOHM_552, 20261015_UBSE_0655, 20261104_NYC_UCES_0745, 20261027_NYC_UEGM_0520 (teacher helping at the desk; the child's face is down or hidden); 20261006_7-2_UCHS-BROOKLY_0287 (the student looks away from the camera); 20251216_NWK_FES_0277, 20261026_7-11_FES_NWK_1313 and 0481, 20261027_NYC_UEGM_0179 (faces turned); 20261116_7-11_CAM_CPCES_0710 (a second frame of Option 4); 20251119_BOS_RPDC_7-1130_0616 (a wider frame of Option 6); _retouched_20260312_CAMDEN_CPHS_1690 and _retouched_20251113_CAM_CPCES_7-11_0911 (held as swaps); RETOUCHED_20251022_ROC_RPSJC-MS_12-4_0923 (release status Rejected, rule 17); _retouched_2025113_BROOKLYN_ULC_0450-2 and _retouched_20251001_BK_UCC_7-11_0461 (older students, already covered by Option 7); 20251007_BROOKLYN_UBEM_399-2, 20261008_7-11_RPC_BOSTON_0137 and NYC_UBEM_IGNOTZ_20240923_00437 (About Uncommon's picks).
+
+## 4. What We Believe 02: A Culture of Belonging (proposed December 3, 2026)
 
 **What the copy says.** "The strongest school communities are built on genuine relationships. At Uncommon, our teachers take the time to understand their students and create classrooms where they feel valued. That sense of belonging gives students the confidence to take risks and embrace new challenges." Button: Student Experience.
 
 **What the slot is.** The second card in the stack.
 
 **What the photo has to do.** Show the relationship, not the lesson: a teacher and a student, or students together, close, warmth on every face, ideally looking at the camera. Landscape photos crop to the card, so the pair has to sit together.
+
+**How the set was built.** Smart Image Searches "teacher and student smiling together with an arm around the shoulder" and "students laughing together with friends in the hallway" (100 results read) plus the Final Selects; 34 candidates read at full size. Seven proposed: five teacher-and-student pairs and two groups of students. All five regions.
+
+### Option 1: 20251010_BK_UKES_7-1230_0819
+
+![Option 1](mission/20251010_BK_UKES_7-1230_0819.jpg)
+
+- MediaValet ID: db42aae9-a1d7-4e8b-8a6d-ce351d2aba40
+- Shot October 10, 2025. Uncommon Kings Elementary School, NYC, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: a teacher hugging a small girl from behind in the classroom, both grinning at the camera. The copy's "teachers take the time to understand their students" in one gesture.
+
+### Option 2: 20261015_UBSE_0939
+
+![Option 2](mission/20261015_UBSE_0939.jpg)
+
+- MediaValet ID: f784bd48-c82c-4bd8-b435-9a274f41304d
+- Shot October 15, 2026. Uncommon Brownsville South Elementary School, NYC, elementary. 4743 x 3162, landscape. Record: Professional Photography; release status blank.
+- Why: a teacher's arms wrapped around a boy's shoulders in the hallway, cheek to cheek, both laughing at the camera. The closest and warmest of the pairs; crops to a card with nothing lost.
+
+### Option 3: 20261007_7-1_UBEM-BROOKLYN_0632
+
+![Option 3](mission/20261007_7-1_UBEM-BROOKLYN_0632.jpg)
+
+- MediaValet ID: 92aa5ed0-7f6d-4fe5-9274-a821f6871b14
+- Shot October 7, 2026. Uncommon Excellence Boys Middle School, NYC, middle school. 4242 x 2828, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: a teacher and a middle school boy side by side in the hallway, her hand on his shoulder, both smiling at the camera. The middle-grade pair; calmer than Options 1 and 2.
+
+### Option 4: 20261020_UEBE_UEPK_0572
+
+![Option 4](mission/20261020_UEBE_UEPK_0572.jpg)
+
+- MediaValet ID: d2ed3a29-7887-4f43-a505-dad35df0cfce
+- Shot October 20, 2026. Uncommon Excellence Boys Elementary School and Uncommon Excellence Pre-K, NYC (the record names both), elementary. 4743 x 3162, landscape. Release status blank.
+- Why: a teacher and a boy in a cheek-to-cheek hug in the cafeteria, classmates at lunch behind them. "Classrooms where they feel valued" with the school going on around it.
+
+### Option 5: 20261116_7-11_CAM_CPCES_0431
+
+![Option 5](mission/20261116_7-11_CAM_CPCES_0431.jpg)
+
+- MediaValet ID: 30397984-2928-4d3e-89df-b880e18193c5
+- Shot November 16, 2026. Camden Prep Copewood Elementary, Camden, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: a teacher with her arm around a girl in pigtails in a bright hallway, both smiling at the camera. Camden's pair.
+
+### Option 6: BOS_RPC_20240917_7-11_IGNOTZ_0489
+
+![Option 6](mission/BOS_RPC_20240917_7-11_IGNOTZ_0489.jpg)
+
+- MediaValet ID: fc8f75bd-0378-4531-82c1-71c1e527fd45
+- Shot September 17, 2024. Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: a teacher and a middle school girl shoulder to shoulder under a Texas pennant, both laughing. Boston's pair; 2024, the oldest photo proposed on this page, kept because the Boston pool has no 2025 or 2026 pair this warm.
+
+### Option 7: 20261102_7-11_RPCCMS-ROC_0191
+
+![Option 7](mission/20261102_7-11_RPCCMS-ROC_0191.jpg)
+
+- MediaValet ID: a2959f0f-8657-4cdb-a5f2-203867197b1a
+- Shot November 2, 2026. Rochester Prep middle school (RPCCMS in the record), Rochester, middle school. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: two women, a teacher and an older student by their dress, hands on hips in the hallway under the college pennants, both smiling at the camera. Rochester's pair; the record does not say which is which, so it is seventh.
+
+**Also read at full size, not proposed:** 20250930_BK_UBSM_7-11_0973, 20251203_BK_UBNE_0976, 20261020_UEBE_UEPK_0587, 20261116_7-11_CAM_CPCES_1500, 20261102_NWK-LES_0529, 20261007_7-1_UBEM-BROOKLYN_0601, NYC_UBSE_IGNOTZ_20241007_00574, NEWARK_VES_20241028_IGNOTZ_1079, 20251113_CAM_CPCMS_12-4-00548, BROOKLYN_LPOHEA_20240312_1691 (portrait, rule 13); 20261028_7-11_IPES_NWK_0548 and 0545, 20261026_7-11_FES_NWK_1776, 20261021_UBPK_0243 (two adults, no student); NYC_UBWM_IGNOTZ_20241007_00359 (the student does not smile); 20261116_7-11_CAM_CPCES_0419 (a second frame of Option 5); 20251215_NWK_CHMS_1091 (one student's eyes are closed mid-laugh); 20261103_NWK-LPHS_0821 (backs to the camera); 20260527_UCC_SSD_0085 (signing day, held for section 7's pool); 20261022_UBWE_0551 (a staff group); _retouched_20251113_CAM_CPCES_7-11_0927 (teacher with three children, Camden; a strong frame held as a swap for Option 5, since Camden already has one); RETOUCHED_20251106_NWK_LPES_7-11_1830, _retouched_20251021_BROOKLYN_UPC_319-2, RETOUCHED_20251120_BK_UCES_047-2, _retouched_20251113_CAM_CPCES_7-11_1531 (student groups, all good; held because the pairs answer the copy more directly, and 1830 is proposed in Our Story); _retouched_20251021_BROOKLYN_UPC_193-2 (one student, no relationship in frame).
 
 ## 5. What We Believe 03: Preparing for What's Next (proposed December 3, 2026)
 
@@ -236,13 +356,73 @@ Status of each section: proposed (awaiting Anthony's prune), approved, in portal
 
 **Also read at full size, not proposed:** WP_1_DSC04665 (a senior raising a Rutgers pennant on the signing day stage; no school, region or date in the record); 20260527_SSD_ULC_JoshStrauss_2203 and 2192, 20250528_ULC-SSD-BROOKLYN-IGNOTZ_0806 (auditorium crowds; 2203 and 0806 are held for section 7); 20260527_SSD_ULC_LOWRES_00020 (a low resolution copy); ssd_rochesterprep_2026-05-22-287 (the student is seen from the side); 20260527_SSD_ULC_JoshStrauss_2275 and 20240529_BROOKLYN_UCC-SSD_IGNOTZ_0490 (About Uncommon's picks); the middle school lab frames named above.
 
-## 6. Our Story (searching)
+## 6. Our Story (proposed December 3, 2026)
 
 **What the copy says.** "It Began With 72 Students. In 1997, Norman Atkins and Jamey Verrilli opened a school in Newark ... North Star Academy demonstrated what a community-centered, college-preparatory education could make possible ... Today, approximately 21,000 students attend Uncommon's 53 schools and four Pre-K sites across Boston, Camden, Newark, New York City and Rochester ... Nearly 30 Years Of Conviction."
 
 **What the slot is.** One tall photo beside the history text, about four wide by five high (the About Uncommon design's origin block). Portrait photos fit as they are; landscape photos crop to it, so the subject has to hold the center.
 
 **What the photo has to do.** Put the origin story in a face: North Star Academy students today, in Newark, with the confidence the copy describes. The library holds no photograph of 1997 that an agent can verify, so the picture is the school as it is now. Where the North Star name is visible on a shirt or banner, that is a plus, not a requirement.
+
+**How the set was built.** A plain search for "North Star Academy students" (26 results, mostly award plaques, banners and building signs, none usable) and a Smart Image Search "Newark students in school uniform smiling together" with the Region filter set to Newark (50 results), plus the Newark Final Selects; 24 candidates read at full size. Seven proposed, all North Star Academy schools in Newark, across the elementary, middle and high school campuses. Three show the North Star name on the uniform or a banner.
+
+### Option 1: 20251216_NWK_FES_1173
+
+![Option 1](mission/20251216_NWK_FES_1173.jpg)
+
+- MediaValet ID: 1362eae4-bfa6-4488-b07a-c2cf245e73a0
+- Shot December 16, 2025. North Star Academy Fairmount Elementary School, Newark, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: a boy and a girl striking a pose in front of a "NORTH STAR, An Uncommon School" banner, both grinning at the camera. The school's name and two of its students in one frame; "It Began With 72 Students" answered by two of today's.
+
+### Option 2: 20251218_NWK_VES_1029
+
+![Option 2](mission/20251218_NWK_VES_1029.jpg)
+
+- MediaValet ID: 26372dd1-2fb3-4e2d-a59f-56417b12baa9
+- Shot December 18, 2025. North Star Academy Vailsburg Elementary School, Newark, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: two girls arm in arm, hands on hips, laughing at the camera under a wall of college pennants, "NORTH STAR" on the polo. The pennants carry "college-preparatory" from the copy; crops to the tall slot with the pair centered.
+
+### Option 3: 20261027_7-11_VMS-NWK_0369
+
+![Option 3](mission/20261027_7-11_VMS-NWK_0369.jpg)
+
+- MediaValet ID: ff4c390b-4bb1-4fa7-8ec9-540da95cc5f1
+- Shot October 27, 2026. North Star Academy Vailsburg Middle School, Newark, middle school. 4742 x 3163, landscape. Record: Professional Photography; release status blank.
+- Why: two middle schoolers under autumn trees on their Newark block, arms crossed, calm and sure. "Community-centered" with the neighborhood in the frame; the most recent Newark shoot.
+
+### Option 4: RETOUCHED_20251218_NWK_VES_0784
+
+![Option 4](mission/RETOUCHED_20251218_NWK_VES_0784.jpg)
+
+- MediaValet ID: 2a97b842-4775-4074-b90e-cbb694bd76d6
+- Shot December 18, 2025, Newark Final Selects (retouched; Vailsburg Elementary from the file name). 4742 x 3163, landscape. Release status blank.
+- Why: a boy at a laptop grinning at the camera, "NORTH STAR" on his polo, the class working behind him. The school at work today, with its name on the child.
+
+### Option 5: _retouched_20251002_NWK_WPHS_7-11_0293
+
+![Option 5](mission/_retouched_20251002_NWK_WPHS_7-11_0293.jpg)
+
+- MediaValet ID: e7565600-e739-4377-adc9-4f13ee188ebb
+- Shot October 2, 2025, Newark Final Selects (retouched; Washington Park High School from the file name). 4742 x 3163, landscape. Release status blank.
+- Why: a high school girl leaning on a brick column outside the school, arms crossed, smiling at the camera. The high school end of North Star; brick and daylight suit a tall crop.
+
+### Option 6: 20251218_NWK_VES_0992
+
+![Option 6](mission/20251218_NWK_VES_0992.jpg)
+
+- MediaValet ID: b40ef4e6-b8f4-4dfc-bcd0-c16cf261ad56
+- Shot December 18, 2025. North Star Academy Vailsburg Elementary School, Newark, elementary. 4742 x 3163, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: four children mid-laugh in a row under the pennants, "NORTH STAR" on every polo. The group version of Option 2.
+
+### Option 7: _B2A4711
+
+![Option 7](mission/_B2A4711.jpg)
+
+- MediaValet ID: a5396c6b-3a63-46ac-a977-27bd881aa031
+- Shoot date not in the record or the file name (uploaded July 20, 2026; the banner reads 2026). North Star Academy Lincoln Park High School senior signing day, Newark, high school. 6000 x 4000, landscape. Record: Professional Photography; release status Not Yet Reported.
+- Why: a senior at the microphone holding up an Essex County College shirt under the "NORTH STAR, An Uncommon School, Senior Signing Day 2026" banner. The origin school's name above a student choosing college: the whole paragraph in one frame. **Flag:** the date is read from the banner, not the record.
+
+**Also read at full size, not proposed:** 20261027_12-4-VES-NWK_1241 and 1816, 20261026_7-11_FES_NWK_0172, 20261026_12-4_CMS_NWK_0176 (portrait, rule 13, or a child looks away); 20261027_7-11_VMS-NWK_0874, 20251216_NWK_FES_0599, 20251218_NWK_VES_0984, RETOUCHED_20251218_NWK_VES_1024, RETOUCHED_20251106_NWK_LPES_7-11_1668, RETOUCHED_20251217_NWK_LES_0337, _retouched_20251002_NWK_WPHS_7-11_0152, 20250929_NWK_LPHS_12-4_0634 (good frames, near duplicates of the options or held as swaps); RETOUCHED_20251106_NWK_LPES_7-11_1830 (four children under "WORK HARD. CHANGE", strong; held because the Homepage and Find a School already propose it); RETOUCHED_20251106_NWK_LPES_7-11_0676 (children seated on the floor, faces turned); 20251215_NWK_CHMS_1091 and 20251216_NWK_FES_0277 (eyes closed or faces turned); 20251001_NWK_DTMS_7-11_0856 (in the Hero).
 
 ## 7. High Expectations. Proven Results. (proposed December 3, 2026)
 
