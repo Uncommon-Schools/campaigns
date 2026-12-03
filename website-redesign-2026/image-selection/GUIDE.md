@@ -34,7 +34,7 @@ Record and touch nothing:
 ## 2. The method, page by page
 
 1. Claim the page in `STATUS.md` (section 4) and push before anything else.
-2. Read: the page's Content Population document, Draft 1 box (the link is the page name in the Copywriting Master Map); the page's design in the agency Figma file (links in `HANDOFF.md` section 4; the prototype opens in the headless browser, the Figma connection cannot open it); the Design Guidelines deck in `deck/homepage-design-guidelines/`. Note which design blocks take a photo; those are the portal's sections.
+2. Read: the page's Content Population document, Draft 1 box (the link is the page name in the Copywriting Master Map). One exception: for the Homepage, Lindsey's copy is in "Homepage Content Population B: Website Redesign", https://docs.google.com/document/d/1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg/edit, not in the document the map links to; the December 2 to 3 Homepage work used the wrong one; the page's design in the agency Figma file (links in `HANDOFF.md` section 4; the prototype opens in the headless browser, the Figma connection cannot open it); the Design Guidelines deck in `deck/homepage-design-guidelines/`. Note which design blocks take a photo; those are the portal's sections.
 3. Write a one-paragraph brief per section: what the copy claims, what the slot is, what the photo must do. These go in the catalog.
 4. Search (rules 1 to 5), harvest thumbnails, read the contact sheets, shortlist, read records and full-size previews (rule 14), choose (rules 6 to 13).
 5. Write the catalog `image-selection/<page>.md` in the Homepage catalog's form, with previews in `image-selection/<page>/`. Commit and push.
