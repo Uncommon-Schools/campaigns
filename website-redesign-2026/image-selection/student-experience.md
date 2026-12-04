@@ -2,7 +2,7 @@
 
 Catalog of the photos proposed for each photo section of the Student Experience page (uncommonschools.org/about/student-experience/), for Anthony's approval. Every photo is in Uncommon's MediaValet library (uncommonschools.mediavalet.com). Nothing in the library is changed; this page records what was chosen and why so any photo can be found or swapped later. The photo's permanent MediaValet ID is the key that survives a file rename.
 
-**The copy.** Lindsey's Draft 1 in "Student Experience Content Population: Website Redesign", https://docs.google.com/document/d/1adNNpzERWajEjm0loRzldBpv_jWXG8v3BHIcQKhdnS0/edit, read December 3, 2026, and read again by the second agent at takeover, who confirmed the eight sections and their wording (Draft 1 comments are due December 4; if the copy changes, the picks are rechecked against it). Eight sections, from Spinutech's Mural board: Hero/Intro; Experience Overview (three points); Academics (four grade bands); Culture & Community (six cards); Extracurriculars (three tabs: Athletics, Arts, Clubs); Student Support (four cards); A Day in the Life media; Find a School CTA.
+**The copy.** Lindsey's Draft 1 in "Student Experience Content Population: Website Redesign", https://docs.google.com/document/d/1adNNpzERWajEjm0loRzldBpv_jWXG8v3BHIcQKhdnS0/edit, read December 3, 2026 (Draft 1 comments are due December 4; if the copy changes, the picks are rechecked against it). Eight sections, from Spinutech's Mural board: Hero/Intro; Experience Overview (three points); Academics (four grade bands); Culture & Community (six cards); Extracurriculars (three tabs: Athletics, Arts, Clubs); Student Support (four cards); A Day in the Life media; Find a School CTA.
 
 **No design.** The page has no Figma design (D-078), and by Anthony's ruling of December 3 (D-120) that does not hold up the photos: the sections come from the copy document, the photos are chosen against the copy, and the portal's sections are the document's sections. Where a block has cards or tabs, each card or tab is its own portal section so the right photo lands with the right copy. Where the slot's shape is not known, landscape is preferred, since a landscape photo fits any slot and a portrait one does not (rule 13).
 
@@ -14,7 +14,7 @@ Working collection in MediaValet: "Website Redesign - Student Experience" (creat
 
 **Overlap with the other pages.** No photo already proposed in any of the thirteen other page catalogs (Homepage, Find a School, Careers, About Uncommon, Support Uncommon, Our Results, Uncommon PreK, Uncommon Elementary Schools, Uncommon Middle Schools, Uncommon High Schools, Enroll Now, Mission, Why Uncommon) is proposed here, so no two pages show the same picture. That is a choice for Anthony to keep or drop; it matters most for the four grade bands, which Why Uncommon also carries.
 
-Status: December 3, 2026, night. Taken over by the Our Results image agent on Anthony's "take student experience" (D-126); the first agent had written this plan, created the collection (empty) and run the searches, and had proposed nothing yet. Searching and choosing now, section by section; the portal is built before Anthony prunes, as on the other pages. Twenty-one sections.
+Status: catalog sent December 3, 2026, awaiting Anthony's prune. Twenty-one sections.
 
 ## The page's photo sections
 
@@ -43,3 +43,277 @@ Status: December 3, 2026, night. Taken over by the Our Results image agent on An
 | Explore Uncommon Schools | 8 CTA | One landscape photo across the full width, under a dark tint, headline and button on the left |
 
 No photo: none of the eight sections is text-only; the activity labels under each Extracurriculars tab are words, not pictures.
+
+---
+
+## Hero (proposed December 4, 2026)
+
+**What the copy says.** "Discover What You're Capable Of. At Uncommon, students discover just how much they're capable of when they're surrounded by people who believe in them. Every school day brings new opportunities to challenge themselves, explore their interests and develop a sense of who they want to become." Buttons: Enroll, Find a School.
+
+**What the slot is.** One landscape photo across the full width, under a dark tint, with the headline and two buttons on the left.
+
+**What the photo has to do.** A student in the moment of discovering what they can do: pride, wonder or a shared laugh, face to the camera or lit up, in a real school setting. Landscape only; across the options, more than one region and grade level.
+
+**Where the options came from.** Smart Image Search, landscape only: "student beaming with pride after succeeding at a challenge in class"; "group of diverse students laughing together in a bright school hallway looking at the camera"; "student looking up with wonder and confidence in a classroom"; "students cheering and celebrating together at school". About 400 results read as thumbnails; 19 records read; 18 judged at full size. Photos already proposed on another page's catalog were left out.
+
+### Option 1: 20261028_7-11_IPES_NWK_0074
+
+![Option 1](student-experience/20261028_7-11_IPES_NWK_0074.jpg)
+
+- MediaValet ID: 9f695c09-16fc-47b2-9a01-9347d273f140
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A small boy at his desk with both fists up and a grin, backpack still on. The copy's first line, discovering what you are capable of, on the youngest face in the set; wide room on the left for the headline.
+
+### Option 2: 20261007_7-1_UBEM-BROOKLYN_0594
+
+![Option 2](student-experience/20261007_7-1_UBEM-BROOKLYN_0594.jpg)
+
+- MediaValet ID: 6a5cbc1e-9296-4f23-8d77-e11fe3047332
+- Shot October 7, 2026. UBEM - Uncommon Bed-Stuy East Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported.
+- Why: A middle schooler at her desk, thumbs up, beaming straight at the camera with the class behind her. Confidence in a real classroom, this October.
+
+### Option 3: 20261027_7-11_VMS-NWK_0063
+
+![Option 3](student-experience/20261027_7-11_VMS-NWK_0063.jpg)
+
+- MediaValet ID: e63fd7b6-8bbf-43b5-a422-4012929a766e
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Newark middle schooler in the hallway, two thumbs up, open smile. Clean background and the one hallway option, so the hero can sit outside a classroom.
+
+### Option 4: 20261105_NYC_UEBM_0516
+
+![Option 4](student-experience/20261105_NYC_UEBM_0516.jpg)
+
+- MediaValet ID: 8c60385b-7bc0-4b01-934e-dc8896326842
+- Shot November 5, 2026. UEBM - Uncommon Excellence Boys Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: A boy at his desk flashing a peace sign with a wide, easy grin. Relaxed and proud; Excellence Boys Middle, NYC.
+
+### Option 5: 20261117_12-4_CPMMS-CAM_0801
+
+![Option 5](student-experience/20261117_12-4_CPMMS-CAM_0801.jpg)
+
+- MediaValet ID: 1e0efc18-680b-4e13-a2ab-a3f8e9639698
+- Shot November 17, 2026. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep middle schooler at her desk, peace sign and smile, a book open in front of her. Camden, and the newest shoot in the set.
+
+### Option 6: 20261027_NYC_UEGM_0276
+
+![Option 6](student-experience/20261027_NYC_UEGM_0276.jpg)
+
+- MediaValet ID: 3392841f-b911-4fc4-a59a-74b7c1466058
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: An Excellence Girls student at her desk, peace sign, glasses, grin, notebooks stacked beside her. Study and joy together.
+
+### Option 7: 20261029_7-11_UBWE_NYC_0708
+
+![Option 7](student-experience/20261029_7-11_UBWE_NYC_0708.jpg)
+
+- MediaValet ID: a1ee6555-30ce-4504-9184-352e39eed6fe
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: An elementary girl with both arms thrown up and her mouth open in delight at her desk. The moment of "I got it" that the copy is about.
+
+### Option 8: 20261104_7-11_RPJCES-ROC_0338
+
+![Option 8](student-experience/20261104_7-11_RPJCES-ROC_0338.jpg)
+
+- MediaValet ID: 259537f3-5a2d-4669-b97b-c653040ca195
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep elementary student with both hands raised, mid-answer, fierce and happy. Rochester, and the one option that is clearly in the middle of a lesson.
+
+### Option 9: 20261006_7-11_UBNE_BROOKLYN_0110
+
+![Option 9](student-experience/20261006_7-11_UBNE_BROOKLYN_0110.jpg)
+
+- MediaValet ID: e64d43b9-0a68-4796-91a5-285257f7946e
+- Shot October 6, 2026. UBNE - Uncommon Brownsville North Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A Brownsville North boy laughing out loud at his desk, classmates soft behind him. Pure joy in a classroom; crops tight to the face at hero size.
+
+### Option 10: 20251216_NWK_FES_0269
+
+![Option 10](student-experience/20251216_NWK_FES_0269.jpg)
+
+- MediaValet ID: b3a955c1-9c74-4807-81aa-76cd1e6812af
+- Shot December 16, 2025. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Fairmount girl in a flower crown, arms flung wide, singing out in an assembly with her class behind her. The one group scene, and the page's "people who believe in them" visible around her.
+
+## A School Day With Purpose (proposed December 4, 2026)
+
+**What the copy says.** "A School Day With Purpose. An Uncommon education is about more than mastering what's on the curriculum." Three points: "Challenged To Reach Higher" (mastering something once thought beyond them), "Known And Celebrated" (teachers recognise what makes each child unique), "Encouraged To Explore" (new interests, self-expression, talents beyond the classroom).
+
+**What the slot is.** A statement block with three points; one or three photos beside them. Shape unknown; landscape preferred.
+
+**What the photo has to do.** Cover the three points across the options: a student working hard at something difficult, a teacher celebrating a child, a student making or exploring something new.
+
+**Where the options came from.** Smart Image Search: "student concentrating hard on a difficult problem then smiling"; "teacher celebrating a student's success with applause or a certificate"; "student painting or making art in an art class smiling". About 150 results read as thumbnails; 8 records read and judged at full size. The three points of the copy are each covered: reaching higher (Options 1, 2, 8), known and celebrated (3, 4, 6), encouraged to explore (5, 7).
+
+### Option 1: 20261027_12-4-VES-NWK_2250
+
+![Option 1](student-experience/20261027_12-4-VES-NWK_2250.jpg)
+
+- MediaValet ID: 0c29726b-52b9-4a5c-a37a-5c673e3fdcfc
+- Shot October 27, 2026. NSA VES - Vailsburg Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Vailsburg Elementary girl in glasses at her worksheet, grinning up at the camera. Work in front of her, pride on her face: "Challenged To Reach Higher".
+
+### Option 2: 20261028_7-11_IPES_NWK_1047
+
+![Option 2](student-experience/20261028_7-11_IPES_NWK_1047.jpg)
+
+- MediaValet ID: 5321fa3e-ad4f-4f45-984e-e4ccf8679919
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A boy at his desk with math cubes and a worksheet, chin in his hands, smiling. Mastery with ease; the second "reach higher" option.
+
+### Option 3: 20251110_NWK_WPES_7-11_0338
+
+![Option 3](student-experience/20251110_NWK_WPES_7-11_0338.jpg)
+
+- MediaValet ID: fe37e07d-b3af-4dad-894b-6647b96697ec
+- Shot November 10, 2025. NSA WPES - West Side Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A teacher leading her class in applause, a boy beside her clapping along. "Known And Celebrated" as it happens in a classroom.
+
+### Option 4: 20261104_7-11_RPJCES-ROC_0031
+
+![Option 4](student-experience/20261104_7-11_RPJCES-ROC_0031.jpg)
+
+- MediaValet ID: c8ba27a8-58a9-4584-b4ca-f5bea401ee42
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep teacher at the board with both thumbs up and a huge smile. The teacher who recognises each child, in one frame; Rochester.
+
+### Option 5: 20261104_NYC_UCES_0313
+
+![Option 5](student-experience/20261104_NYC_UCES_0313.jpg)
+
+- MediaValet ID: 5869eeb8-7a38-4c77-b38a-42864452e3df
+- Shot November 4, 2026. UCES - Uncommon Canarsie Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Canarsie Elementary student in a painting apron, brush in hand, smiling at the camera over her work. "Encouraged To Explore" through art.
+
+### Option 6: 20261005_RPDC_7-3_BOSTON_1219
+
+![Option 6](student-experience/20261005_RPDC_7-3_BOSTON_1219.jpg)
+
+- MediaValet ID: fc3f5708-c6f1-4dad-a008-785764931602
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Roxbury Prep middle schooler at her table giving a thumbs up and a wide smile, classmates working around her. Boston, and an older student for the range.
+
+### Option 7: 20261027_NYC_UEGM_0519
+
+![Option 7](student-experience/20261027_NYC_UEGM_0519.jpg)
+
+- MediaValet ID: 027b8b69-f9bd-492c-9234-ba94bd2c7253
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 3162 x 4743, portrait. Release status: blank.
+- Why: An Excellence Girls student holding up her own painting of a mango, proud and shy at once. Self-expression made visible. Portrait; fits an upright slot beside the three points.
+
+### Option 8: 20261006_7-2_UCHS-BROOKLY_0309
+
+![Option 8](student-experience/20261006_7-2_UCHS-BROOKLY_0309.jpg)
+
+- MediaValet ID: bb11a588-617d-454a-ad62-d06d7207eaf3
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported.
+- Why: A high school student with pencil to chin, looking up with a half smile as he thinks. The quiet version of reaching higher, and the high school end of the range.
+
+## Academics: Pre-K (proposed December 4, 2026)
+
+**What the copy says.** "Pre-K. Children discover the joy of learning through purposeful play, creative exploration and early literacy and mathematics experiences."
+
+**What the slot is.** One of four grade tiles under "Every Year Opens New Possibilities", each with a photo above its text.
+
+**What the photo has to do.** Pre-K children exploring, making or playing with purpose, faces delighted. Different photos from the Why Uncommon grade tiles.
+
+**Where the options came from.** Smart Image Search: "pre-k children exploring with magnifying glasses or sensory play"; "pre-k child proudly showing a drawing or craft". About 150 results read as thumbnails; 7 records read and judged at full size; one dropped because the children's faces are turned down to the rug. None of these is in the Why Uncommon or Uncommon PreK catalogs.
+
+### Option 1: 20251112_BK_UBPK_7-2_0244-2
+
+![Option 1](student-experience/20251112_BK_UBPK_7-2_0244-2.jpg)
+
+- MediaValet ID: 644d7850-17e1-4114-b76a-00a6b9ff9e78
+- Shot November 12, 2025. School and region not in the record (a retouched copy); the file name gives them. -, -. Release status: blank.
+- Why: Two Bed-Stuy Pre-K girls at a table with clay and a watering can, both beaming at the camera. Purposeful play with two happy faces; a retouched select from the 2025 enrollment shoot.
+
+### Option 2: 20261014_UCPK_NYC_0365
+
+![Option 2](student-experience/20261014_UCPK_NYC_0365.jpg)
+
+- MediaValet ID: 696f94d1-6c36-49e0-9c38-0725fb81786a
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: Two Crown Heights Pre-K children at the dramatic play kitchen, handing each other toy food. The copy's "purposeful play" exactly, and the newest Pre-K shoot.
+
+### Option 3: 20251009_BK_UCPK_7-1230_1266
+
+![Option 3](student-experience/20251009_BK_UCPK_7-1230_1266.jpg)
+
+- MediaValet ID: 83bc10a9-e501-4263-904c-d5f13e2f3bff
+- Shot October 9, 2025. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Crown Heights Pre-K girl with a marker and craft paper, a classmate cutting beside her. Creative exploration at the table.
+
+### Option 4: 20261021_UBPK_0258
+
+![Option 4](student-experience/20261021_UBPK_0258.jpg)
+
+- MediaValet ID: 1b5841f9-267c-4b09-98bf-64f16655ea30
+- Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, -, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: A child holding a green bell bracelet over her eyes like goggles, grinning. The joy of the copy's "joy of learning", up close.
+
+### Option 5: 20261021_UBPK_0056
+
+![Option 5](student-experience/20261021_UBPK_0056.jpg)
+
+- MediaValet ID: aeac2576-8851-4a49-8647-9a1ecc58640a
+- Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, -, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: A Bed-Stuy Pre-K girl with navy bows writing on a whiteboard, looking up with a soft smile. Early literacy, the copy's third phrase.
+
+### Option 6: 20261021_UBPK_0062
+
+![Option 6](student-experience/20261021_UBPK_0062.jpg)
+
+- MediaValet ID: 805ce93a-f572-4c94-b178-223f3b1302f1
+- Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, -, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: A Pre-K girl holding up her finished worksheet sleeve with a gap-toothed grin, the yellow chairs of the room behind her. Pride in work done.
+
+## Academics: Elementary School (proposed December 4, 2026)
+
+**What the copy says.** "Elementary School. Students build strong academic foundations and discover how much they can accomplish through curiosity and perseverance."
+
+**What the slot is.** The second grade tile.
+
+**What the photo has to do.** Elementary students absorbed in reading or eager to answer, visibly curious.
+
+**Where the options came from.** Smart Image Search: "elementary student reading a chapter book at their desk with delight"; "elementary students raising hands eagerly in a bright classroom". About 200 results read as thumbnails; 7 records read, of which two turned out to be middle school photos and were moved to that section; 5 judged at full size. Three more candidates are being read and may be added.
+
+### Option 1: 20251016_BROOKLYN_UBSE_725-2
+
+![Option 1](student-experience/20251016_BROOKLYN_UBSE_725-2.jpg)
+
+- MediaValet ID: 0fa0d745-c1dc-436e-959e-c06058355455
+- Shot October 16, 2025. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A Brownsville South girl reading aloud from a picture book, mouth open mid-word, a classmate reading beside her. Curiosity and perseverance in the act of reading; a retouched 2025 select.
+
+### Option 2: NYC_UEBEA_IGNOTZ_20241007_00170
+
+![Option 2](student-experience/NYC_UEBEA_IGNOTZ_20241007_00170.jpg)
+
+- MediaValet ID: 526f846c-1300-4d5a-8a02-595c597a0b22
+- Shot October 7, 2024. UEBE - Uncommon Excellence Boys Elementary School, NYC, elementary school. 4242 x 2828, landscape. Release status: Not Yet Reported.
+- Why: An Excellence Boys student with his finger on the page, grinning at the camera, the class at work behind him. The strongest face in the elementary set; 2024, the oldest year allowed.
+
+### Option 3: 20261104_7-11_RPJCES-ROC_1063
+
+![Option 3](student-experience/20261104_7-11_RPJCES-ROC_1063.jpg)
+
+- MediaValet ID: 1fe50fb1-d81f-4a29-948e-e7de60b738f6
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep girl reading at her desk with a quiet smile, bright bins behind her. Absorbed and content; Rochester.
+
+### Option 4: 20251022_ROC_RPSJC–ES_7-11-116
+
+![Option 4](student-experience/20251022_ROC_RPSJC_ES_7-11-116.jpg)
+
+- MediaValet ID: 4df7ba0b-69f9-494b-821e-91986dd8815b
+- Shot October 22, 2025. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Rochester Prep St. Jacob elementary students at work, from the October 2025 shoot. Second Rochester option for the tile.
+
+### Option 5: 20261029_7-11_UBWE_NYC_0476
+
+![Option 5](student-experience/20261029_7-11_UBWE_NYC_0476.jpg)
+
+- MediaValet ID: 8898446c-828e-413c-a5c5-8a8988f1bcdb
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 3163 x 4742, portrait. Release status: blank.
+- Why: A Bed-Stuy West girl deep in a paperback at her desk. Portrait, so it fits an upright tile without a crop; the one option where the book, not the camera, has her attention.
