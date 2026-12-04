@@ -187,3 +187,96 @@ No photo: block 4 (What Students Learn), block 6 (High School Results) and block
 - Why: Two Camden Prep students and their teacher around laptops and papers, smiling as they talk it through, March 2026. Rigor with support, the faces in the centre and right.
 
 ---
+
+
+## A Day in High School (proposed December 3, 2026)
+
+**What the copy says.** "This Is Where Ambition Takes Shape. There's an unmistakable energy in a school where students know their goals matter. At Uncommon, they find teachers who take their ambitions seriously and a community that challenges them to make every day count." Button Explore the Student Experience.
+
+**What the slot is.** A wide video card: a photo as the poster frame, a white text box over its lower left, a play button at the lower right.
+
+**What the photo has to do.** Energy of a school day for teenagers: a lively class discussion, a lab bench, the hallway between classes, a team or a stage. Wide landscape, faces in the upper and right parts of the frame, clear of the text box.
+
+**Searches run (Smart Image Search, landscape):** "high school students raising hands in an energetic class discussion"; "high school students doing a science experiment in a lab"; "high school students playing basketball or performing on stage"; "high school students walking and laughing in the hallway between classes", each narrowed with the filter School Level: High School; plus the Enrollment Final Selects. About 190 results read on contact sheets, 65 of them from 2024 to 2026; 22 candidates' records read and judged at full size.
+
+### Option 1: 20261007_7-4_RPHS_BOSTON_1592
+
+![Option 1](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_1592.jpg)
+
+- MediaValet ID: b71f64dc-7790-483b-92a1-fb823a1febb4
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Roxbury Prep students with hands straight up and wide grins in class, Boston, October 2026. The "unmistakable energy" of the copy in one frame; the faces sit in the upper half, clear of the text box below.
+
+### Option 2: 20261007_7-4_RPHS_BOSTON_2743
+
+![Option 2](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_2743.jpg)
+
+- MediaValet ID: cdca7133-4e17-4bd7-8fb8-9f7e671f70e3
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Roxbury Prep students at a lab bench with a microscope, smiling at the camera, October 2026. A real school-day scene with the faces in the upper centre and right.
+
+### Option 3: 20251021_ROC_RPHS_7-11_0366
+
+![Option 3](uncommon-high-schools/20251021_ROC_RPHS_7-11_0366.jpg)
+
+- MediaValet ID: 09a88aa8-f162-4594-9699-d829d3a3747e
+- Shot October 21, 2025. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Rochester Prep students grinning with basketballs in the gym, October 2025. The day beyond the classroom, with the pair in the right half of the frame.
+
+### Option 4: 20261013_UPCHS_NYC_1077
+
+![Option 4](uncommon-high-schools/20261013_UPCHS_NYC_1077.jpg)
+
+- MediaValet ID: 3ce8c950-71d1-42ad-b364-ec48994a4864
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A crowd of Uncommon Prep students leaning in over a steaming pot in the lab, October 2026. Curiosity and energy, faces across the upper half.
+
+### Option 5: 20261006_7-2_UCHS-BROOKLY_0102
+
+![Option 5](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0102.jpg)
+
+- MediaValet ID: f5fa2b2c-2acf-4160-81c9-62843f1755f0
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: An Uncommon Charter High School student smiling at her desk with a classmate's hand raised behind her, October 2026. A lesson with life in it; her face sits centre right.
+
+### Option 6: 20261013_UPCHS_NYC_0123
+
+![Option 6](uncommon-high-schools/20261013_UPCHS_NYC_0123.jpg)
+
+- MediaValet ID: 5e866e21-79bb-4fd2-a21d-322c246810f7
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: An Uncommon Prep student mid-point, laughing as she makes her argument in class, October 2026. Students whose goals matter, speaking up; face in the centre of the upper half.
+
+### Option 7: 20251021_ROC_RPHS_7-11_0476
+
+![Option 7](uncommon-high-schools/20251021_ROC_RPHS_7-11_0476.jpg)
+
+- MediaValet ID: 81388340-8a91-4470-b06c-df27463789de
+- Shot October 21, 2025. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A Rochester Prep student applauding and laughing in class, October 2025. The community that "challenges them to make every day count"; face upper centre.
+
+### Option 8: 20261013_UCC_0478
+
+![Option 8](uncommon-high-schools/20261013_UCC_0478.jpg)
+
+- MediaValet ID: fd088162-61b4-432c-a46e-c8fa6e71924b
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Uncommon Collegiate students pouring through the hallway between classes, laughing, October 2026. The rhythm of the day; faces across the upper and right parts of the frame.
+
+### Option 9: 20261006_7-2_UCHS-BROOKLY_0358
+
+![Option 9](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0358.jpg)
+
+- MediaValet ID: afcff86a-8b93-4c3e-86cf-53f41e334216
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Charter High School students walking the hallway, one flashing a peace sign and grinning, October 2026. Faces in the centre right.
+
+### Option 10: 20260312_CAMDEN_CPHS_1717
+
+![Option 10](uncommon-high-schools/20260312_CAMDEN_CPHS_1717.jpg)
+
+- MediaValet ID: 245192ee-b455-41dc-861d-7a10337eb775
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A Camden Prep class with a hand up and students turned toward the discussion, March 2026. Adds Camden to the section; faces across the upper half.
+
+---
