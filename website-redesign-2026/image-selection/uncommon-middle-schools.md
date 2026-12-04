@@ -199,3 +199,193 @@ No photo: block 4 (What Students Learn), block 6 (Middle School Results) and blo
 **Also considered, not proposed:** 20261027_7-11_VMS-NWK_0917 and 20250929_NWK_CMS_7-11_0926 (hands up, faces centred where the text box would sit); 20261008_7-11_RPC_BOSTON_0824 (a boy's hand up with the teacher cut off at the neck in the foreground); 20251001_NWK_DTMS_7-11_0444 (a girl speaking into a microphone, the class serious); 20261117_12-4_CPMMS-CAM_0525 (three students and a teacher at a table, good but quiet); 20261027_NYC_UEGM_0398, 20250925_BROOKLYN_UEBMS_146, BK_UCMS_20250924_7-11_1221, 20250929_NWK_CMS_7-11_0399, NYC_UEBM_20241118-IGNOTZ_146 and 188 (hands up seen from behind); the teacher-at-the-board frames (20261027_7-11_VMS-NWK_0510, 20261008_7-11_RPC_BOSTON_0670, 20261007_7-1_UBEM-BROOKLYN_0309, 20251117_BOS_RPC_7-11_0838, 20250930_BK_UBSM_7-11_0604, 20251022_ROC_RPSJC-MS_12-4_0427, NYC_UBNM_20241030_IGNOTZ_0927 and 0879, 20261106_7-11_RPBCMS-ROC_0428) and the students-at-the-whiteboard frames (BOS_RPC_20240917_7-11_IGNOTZ_0500 and 0498, 20251217_NWK_LPMS_1320, 20251119_BOS_RPDC_7-1130_0406), where the students face away; 20261008_7-11_RPC_BOSTON_0795 and 20261026_12-4_CMS_NWK_0529 (teacher bent over a student who looks worn out). No Boston frame made the cut here; Boston is in the Hero, the school cards and the Enroll banner.
 
 ---
+
+
+## A Day in Middle School (proposed December 3, 2026)
+
+**What the copy says.** "Finding Their Voice. Making Their Mark. Middle school is full of moments that shape who students become. At Uncommon, they're encouraged to ask tougher questions and take on greater responsibility, supported by teachers who challenge them to bring their best to every day." Button Explore the Student Experience.
+
+**What the slot is.** A wide video card: a photo as the poster frame, a white text box over its left half and a play button on the right.
+
+**What the photo has to do.** A day-in-the-life scene: hallway between classes, a lab bench, a desk mid-work, a team or an instrument. Wide landscape, faces in the right half, clear of the text box.
+
+**Searches run (Smart Image Search, landscape):** "middle school students walking together in the hallway laughing between classes"; "middle school students doing a science experiment together"; "middle school students reading and writing at their desks, focused and happy"; "middle school students playing sports or music after school"; all narrowed to School Level: Middle School. About 350 results looked at as thumbnails; 56 records read; the leading candidates judged at full size.
+
+### Option 1: 20261027_7-11_VMS-NWK_1098
+
+![Option 1](uncommon-middle-schools/20261027_7-11_VMS-NWK_1098.jpg)
+
+- MediaValet ID: fdf73624-2216-46ef-a12e-93e681a4c486
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Science lab: a boy in goggles grinning across the bench at his lab partner, cups and a tray between them. The faces sit centre-right, clear of the text box. Vailsburg Middle, Newark, this October.
+
+### Option 2: 20261027_NYC_UEGM_0657
+
+![Option 2](uncommon-middle-schools/20261027_NYC_UEGM_0657.jpg)
+
+- MediaValet ID: aca3a69a-7c5b-4fc6-bd99-b49ce379d088
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, middle school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Four girls in goggles at a lab bench, one pouring from a graduated cylinder into a flask, all smiling. A real experiment, faces across the right two thirds. Excellence Girls Middle, NYC, this October.
+
+### Option 3: 20261027_NYC_UEGM_0503
+
+![Option 3](uncommon-middle-schools/20261027_NYC_UEGM_0503.jpg)
+
+- MediaValet ID: 3a86aa59-4530-4aea-a8b8-e8a7a3679923
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, middle school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Three girls in goggles and blue gloves flashing peace signs over their lab worksheet. Playful and in the middle of the work. Excellence Girls Middle, NYC, this October.
+
+### Option 4: 20261027_7-11_VMS-NWK_1125
+
+![Option 4](uncommon-middle-schools/20261027_7-11_VMS-NWK_1125.jpg)
+
+- MediaValet ID: 51a60c65-35bf-4b8b-8006-9eadf9636b0c
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl in goggles smiling at the camera, her lab group around her, blue cups on the bench. Vailsburg Middle, Newark, this October.
+
+### Option 5: 20261005_RPDC_7-3_BOSTON_2033
+
+![Option 5](uncommon-middle-schools/20261005_RPDC_7-3_BOSTON_2033.jpg)
+
+- MediaValet ID: c85ad3e3-99e0-482d-98c1-b196ff83e811
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A girl smiling up from an open book, her desk partner reading beside her, the room at work. The reading half of the day, with a Boston school in frame. Roxbury Prep Dorchester, this October.
+
+### Option 6: 20251215_NWK_CHMS_1122
+
+![Option 6](uncommon-middle-schools/20251215_NWK_CHMS_1122.jpg)
+
+- MediaValet ID: 6f6df268-854b-4f2b-876e-dc53dd64189e
+- Shot December 15, 2025. NSA CHMS - Clinton Hill Middle, Newark, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A line of students coming down the hallway, four girls at the front smiling at the camera, binders in hand. Between classes. Clinton Hill Middle, Newark, December 2025.
+
+### Option 7: 20261007_7-1_UBEM-BROOKLYN_0293
+
+![Option 7](uncommon-middle-schools/20261007_7-1_UBEM-BROOKLYN_0293.jpg)
+
+- MediaValet ID: f1381996-8630-4970-a403-10d43b3f3dcb
+- Shot October 7, 2026. UBEM - Uncommon Bed-Stuy East Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two boys walking the decorated hallway, arms around each other, one pointing ahead and laughing. The faces sit in the right half. Bed-Stuy East Middle, NYC, this October.
+
+### Option 8: 20250925_BROOKLYN_UEBMS_143
+
+![Option 8](uncommon-middle-schools/20250925_BROOKLYN_UEBMS_143.jpg)
+
+- MediaValet ID: 0a58d21a-83db-48da-9ec1-90321c928d2c
+- Shot September 25, 2025. UEBM - Uncommon Excellence Boys Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A boy beaming as he walks the hallway with his bag across his chest, classmates behind. Centre frame, so the text box would sit over the lockers at left. Excellence Boys Middle, NYC, September 2025.
+
+### Option 9: 20261005_RPDC_7-3_BOSTON_2251
+
+![Option 9](uncommon-middle-schools/20261005_RPDC_7-3_BOSTON_2251.jpg)
+
+- MediaValet ID: 9b8dc679-11d8-4b3d-b257-3da28f2ff6d1
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Dodgeball on the playground: a boy winding up to throw, two classmates flinching and grinning behind him, a teacher in the game. The after-school half of the day. Roxbury Prep Dorchester, Boston, this October.
+
+### Option 10: 20261007_7-1_UBEM-BROOKLYN_0696
+
+![Option 10](uncommon-middle-schools/20261007_7-1_UBEM-BROOKLYN_0696.jpg)
+
+- MediaValet ID: fb95535c-6144-4cd5-a985-5deb98e6ab0e
+- Shot October 7, 2026. UBEM - Uncommon Bed-Stuy East Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A girl in a hijab lunging for a basketball in the gym, a boy holding it up, classmates laughing. Movement for the video card. Bed-Stuy East Middle, NYC, this October.
+
+**Also considered, not proposed:** 20261027_7-11_VMS-NWK_1107, 1124, 1113, 1085 and 20261027_NYC_UEGM_0497, 0494, 0495 (other frames of the two lab sessions); 20251001_NWK_DTMS_7-11_1104, BK_UCMS_20250924_7-11_1552, 20261007_7-1_UBEM-BROOKLYN_0458, 20261110_12-4_RPSJCMS-ROC_0666 (lab work with faces down); 20251215_NWK_CHMS_1089 and 1091 (three staff laughing in a hallway, strong but adults, held for Careers-type use); 20250930_BK_UBSM_7-11_0746, 20261027_NYC_UEGM_0126, 0044, 0768, NYC_UKMS_20240930_7-11_IGNOTZ_0526, 20261008_7-11_RPC_BOSTON_0132 (staff in hallways, no students); 20241023_BROOKLYN_UOHM_044, 047 and 384, NYC_UBWM_IGNOTZ_20241007_00180, BK_UBWM_20250911_7-11_1148, 20261007_7-1_UBEM-BROOKLYN_0294, 20261026_12-4_CMS_NWK_0052, 20251001_NWK_DTMS_7-11_1201 (hallway and stair scenes, 2024 or faces turned); 20261110_12-4_RPSJCMS-ROC_0781, 20251001_NWK_DTMS_7-11_1080, 20261027_7-11_VMS-NWK_1248, 20251218_NWK_VMS_0954 (reading and writing, serious faces); 20261027_NYC_UEGM_0342, 20261005_RPDC_7-3_BOSTON_2282, 20251007_BROOKLYN_UBEM_050-2, 20261117_12-4_CPMMS-CAM_0429, 20251008_BK_UWMS_7-11_1151 (gym and drums, faces in profile or blurred); 20251119_BOS_RPDC_7-1130_1116, 20261005_RPDC_7-3_BOSTON_1164 and 1659, 20261117_12-4_CPMMS-CAM_0263, ROC_RPSJCMS_20240910_12-4_IGNOTZ_0197 (good moments, held for range).
+
+---
+
+
+## Enroll in Middle School (proposed December 3, 2026)
+
+**What the copy says.** "Their Next Chapter Starts With a Bigger Challenge. Your child is ready for more. More independence. More responsibility. More opportunities to discover what they're capable of. At Uncommon, we're ready to challenge them and help them rise to what's next." Button Enroll.
+
+**What the slot is.** A full-width banner photo under a dark tint, headline and button on the left.
+
+**What the photo has to do.** Energy that survives a dark tint: students cheering, arriving, celebrating, with the main faces right of centre so the headline never sits on a face. Wide landscape.
+
+**Searches run (Smart Image Search, landscape):** "middle school students cheering and celebrating together"; "middle school students arriving at school in the morning smiling"; all narrowed to School Level: Middle School. About 150 results looked at as thumbnails; 38 records read; the leading candidates judged at full size.
+
+### Option 1: NYC_UBWM_IGNOTZ_20241007_00215
+
+![Option 1](uncommon-middle-schools/NYC_UBWM_IGNOTZ_20241007_00215.jpg)
+
+- MediaValet ID: 114b4527-debe-4fbc-8ee2-7bff09ea0df9
+- Shot October 7, 2024. UBWM - Uncommon Bed-Stuy West Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A whole class with arms thrown up, a teacher in the middle with hers highest, every face lit. The most energy in the library for this age; survives a tint. Bed-Stuy West Middle, NYC, October 2024.
+
+### Option 2: 20251001_NWK_DTMS_7-11_0366
+
+![Option 2](uncommon-middle-schools/20251001_NWK_DTMS_7-11_0366.jpg)
+
+- MediaValet ID: f3f423e7-0e6c-4123-a836-196e96e408f5
+- Shot October 1, 2025. NSA DTMS - Downtown Middle School, Newark, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A girl in glasses with both arms up mid-cheer, classmates dancing behind her, the room bright. Her face sits right of centre. Downtown Middle, Newark, October 2025.
+
+### Option 3: 20251022_ROC_RPSJC-MS_12-4_0915
+
+![Option 3](uncommon-middle-schools/20251022_ROC_RPSJC-MS_12-4_0915.jpg)
+
+- MediaValet ID: a10f57c9-32ae-49ae-b94f-c5752805fbc9
+- Shot October 22, 2025. RPSJC-MS - Rochester Prep St. Jacob Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Four students with arms straight up at their desks, the boy in front grinning. Reads as a class celebrating. Rochester Prep St. Jacob Campus Middle, October 2025.
+
+### Option 4: CAM_CPCMS_20241029_IGNOTZ_0935
+
+![Option 4](uncommon-middle-schools/CAM_CPCMS_20241029_IGNOTZ_0935.jpg)
+
+- MediaValet ID: 8d63b88f-2d3f-4157-8b54-17ec687df26d
+- Shot October 29, 2024. CPCMS - Camden Prep Copewood Middle, Camden, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A girl with both arms up in a hallway, classmates' hands up behind her. Centre-right, open wall at left for the headline. Camden Prep Copewood Middle, October 2024.
+
+### Option 5: 20260122_BK_UBNM_0478
+
+![Option 5](uncommon-middle-schools/20260122_BK_UBNM_0478.jpg)
+
+- MediaValet ID: 132208f1-1a82-48e8-88a9-ba3c415a5173
+- Shot January 22, 2026. UBNM - Uncommon Brownsville North Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Four girls on a desk under an Awesome Things board, thumbs up and mid-shout. Warm and loud; the faces sit centre-right. From the NYC Enrollment Final Selects. Brownsville North Middle, NYC, January 2026.
+
+### Option 6: NYC_UEGM_20241002_7-11_IGNOTZ_0902
+
+![Option 6](uncommon-middle-schools/NYC_UEGM_20241002_7-11_IGNOTZ_0902.jpg)
+
+- MediaValet ID: ba11fa61-aba9-4eeb-bd54-5fc708355aba
+- Shot October 2, 2024. UEGM - Uncommon Excellence Girls Middle School, NYC, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A dozen girls in a gym mid-dance, fists up, laughing. A crowd under a tint. Excellence Girls Middle, NYC, October 2024.
+
+### Option 7: NEWARK_VMS_20241028_IGNOTZ_0270
+
+![Option 7](uncommon-middle-schools/NEWARK_VMS_20241028_IGNOTZ_0270.jpg)
+
+- MediaValet ID: ad4b1041-1d66-4ec2-973c-e5eb41e99555
+- Shot October 28, 2024. NSA VMS - Vailsburg Middle, Newark, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A line of students in green fleeces in the gym, swaying and grinning together. Vailsburg Middle, Newark, October 2024.
+
+### Option 8: 20251007_BK_UKMS_7-2_1635
+
+![Option 8](uncommon-middle-schools/20251007_BK_UKMS_7-2_1635.jpg)
+
+- MediaValet ID: 2bd9aeed-7daf-4dbf-91f6-fd4f3e67aaef
+- Shot October 7, 2025. UKMS - Uncommon Kings Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A boy laughing with his eyes shut, friends around him in a hallway corner. Pure joy, faces centre-right. Kings Middle, NYC, October 2025.
+
+### Option 9: 20261027_7-11_VMS-NWK_0112
+
+![Option 9](uncommon-middle-schools/20261027_7-11_VMS-NWK_0112.jpg)
+
+- MediaValet ID: 2c523703-e314-4d95-8d2c-59438b60c33f
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Arrival on a fall morning: a girl with pink-tipped braids smiling at the camera, classmates and folders behind her, red leaves above. The 'next chapter' as a first day. Vailsburg Middle, Newark, this October.
+
+### Option 10: 20261005_RPDC_7-3_BOSTON_0112
+
+![Option 10](uncommon-middle-schools/20261005_RPDC_7-3_BOSTON_0112.jpg)
+
+- MediaValet ID: afca1e81-e42d-4007-957b-816a100f4173
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two students coming through the school gate in the morning, the girl in glasses smiling at the camera. Arrival at a Boston school; faces centre-right. Roxbury Prep Dorchester, this October.
+
+**Also considered, not proposed:** NWK_CHMS_2024125 (a girl dancing with fists up, a strong frame, but the record gives no shoot date beyond the 2024 in the name); 20251022_ROC_RPSJC-MS_12-4_0912 (second frame of option 3); 20241023_BROOKLYN_UOHM_051 (boy with hands up and tongue out); 20261026_12-4_CMS_NWK_0613 (three students on a stage, posed); 20261005_RPDC_7-3_BOSTON_0332, CAM_CPCMS_20241029_IGNOTZ_0861 and 0895, 20250929_NWK_CMS_7-11_0201 and 0202, 20261027_7-11_VMS-NWK_0092, 0117, 0118 and 0142, 20261102_7-11_RPCCMS-ROC_0210, NEWARK_VMS_20241028_IGNOTZ_0099, 20241023_BROOKLYN_UOHM_029, 20251007_BK_UKMS_7-2_0226, NYC_UKMS_20240930_7-11_IGNOTZ_0179, NYC_UBWM_IGNOTZ_20241007_00440, 00437 and 00028, NYC_UBNM_20241030_IGNOTZ_0173 and 0188, BK_UCMS_20250924_7-11_0174 and 0425, 20250925_BROOKLYN_UEBMS_143, 20261008_7-11_RPC_BOSTON_0047, 20251008_BK_UWMS_7-11_1448 (arrival and celebration frames that were quieter, older, or had faces turned).
+
+---
