@@ -1,6 +1,6 @@
 # Page sections playbook
 
-How a code agent gives a page document its section list when the page has no design, and how it answers Lindsey's content flags afterwards. Written 2026-12-03 from the session that did Batch 1 (D-114, D-115, D-116). Anthony's rule: this is the method for every page document with no design.
+How a code agent gives a page document its section list when the page has no design, and how it answers Lindsey's content flags afterwards. Written 2026-12-03 from the session that did Batch 1 (D-129, D-130, D-131). Anthony's rule: this is the method for every page document with no design.
 
 ## Starter message (Anthony pastes this to open a session)
 
@@ -54,7 +54,7 @@ Nothing goes into a document before his yes. Do not describe other cards on the 
 
 ## 6. Lindsey's content flags
 
-After sections go in, Lindsey writes to them and leaves a comment reading "Content flag: Intended component and copy requirements need confirmation." (sometimes with a specific question) on sections he cannot picture. The task, set by Anthony on 2026-12-03 (D-115): one recommended component per flagged section, from the ten existing Figma designs.
+After sections go in, Lindsey writes to them and leaves a comment reading "Content flag: Intended component and copy requirements need confirmation." (sometimes with a specific question) on sections he cannot picture. The task, set by Anthony on 2026-12-03 (D-130): one recommended component per flagged section, from the ten existing Figma designs.
 
 1. Read the document with comments included. Each comment carries the quoted word; match it to the section line it sits on (he flags the sections he left empty, which confirms the match).
 2. For each flag choose one block from `references/figma-design-block-lists.md` that carries that kind of content. One recommendation, never options (rule 8).
@@ -69,7 +69,7 @@ After sections go in, Lindsey writes to them and leaves a comment reading "Conte
 ## 7. Records
 
 - `log.md`: one row per document when its sections go in (what replaced what, the source, the edit method, read back) and one row per document when its flags are answered.
-- `decisions.md`: only when Anthony decides something new (a rule, a change of method). The method itself is D-114 and D-115; this file is D-116.
+- `decisions.md`: only when Anthony decides something new (a rule, a change of method). The method itself is D-129 and D-130; this file is D-131.
 - The map's Sections tab: Source, Sections added, Flags answered, Notes, filled as each page is done.
 - `HANDOFF.md` at session end, as the instructions require.
 - Commit and push the record files the moment they change; pull first, because other agents work in the same folder.
