@@ -6,7 +6,7 @@ How the options are chosen: the rules and method in `GUIDE.md`. Read first: Lind
 
 Working collection in MediaValet: "Website Redesign - Uncommon Elementary Schools" (exists; the Hero options below are being added). Portal: not yet created.
 
-Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (7, in the collection); A Day in Elementary School and Enroll in Elementary School in progress.
+Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (7, in the collection); A Day in Elementary School proposed (7, in the collection); Enroll in Elementary School in progress.
 
 ## The page's photo blocks
 
@@ -181,7 +181,77 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 
 **What the photo has to do.** Catch the moment of a breakthrough: a child's pride at getting something right, a teacher reacting to it, a hand shooting up, a child showing their work. A teacher in frame proves "our teachers make those moments possible". Landscape, subject right of centre or in the upper half.
 
-## A Day in Elementary School (brief)
+## A Day in Elementary School (proposed December 3, 2026)
+
+**What the copy says.** "Where Every Day Is a Chance to Grow. There's a special kind of excitement in a classroom where children are discovering what they can accomplish. From tackling a challenging lesson to sharing a proud moment with their teacher, every day brings new opportunities to learn and grow." Button: Explore the Student Experience. The stakeholders asked for day-in-the-life content that lets a family picture their child's day.
+
+**What the slot is.** The full-width video card, poster frame under a white text card on the left and a play button on the right. The design's placeholder is three elementary students arm in arm in a hallway, grinning.
+
+**What the photo has to do.** Show a slice of the school day a parent can picture: morning meeting on the carpet, a small reading group, a lesson with hands up, lunch with friends. Energy and joy; several children; a teacher where the scene has one. Landscape, the faces right of centre or in the upper half.
+
+**Searches run (Smart Image Search, landscape):** "elementary students sitting on the carpet for morning meeting with their teacher"; "small group reading lesson with young students and teacher at a table"; "elementary students laughing together at lunch or recess"; "young students working together on a hands-on activity in class"; plus the four Enrollment Final Selects collections. About 450 results looked at as thumbnails; 34 records read; 27 judged at full size. The options run through a day: morning meeting, reading lesson, hands up, lunch.
+
+### Option 1: 20261102_NWK-LES_0448
+
+![Option 1](uncommon-elementary-schools/20261102_NWK-LES_0448.jpg)
+
+- MediaValet ID: bee4a9a4-d4f5-4558-8fc0-b94f71effdba
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A whole class cross-legged on the bright carpet for morning meeting, every face up and most of them smiling at the camera, the classroom's colour all around. The widest view of a school morning in the set, and the children fill the right two thirds, clear of the text card.
+
+### Option 2: 20261022_UBWE_0106
+
+![Option 2](uncommon-elementary-schools/20261022_UBWE_0106.jpg)
+
+- MediaValet ID: 84d4fe53-9d1c-450a-b0da-c6129f3ecd4e
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Girls with their backpacks on the gym floor for the morning assembly, the one in front grinning at the camera with her chin on her hand. The first minutes of the day, backpacks still on. Subject right of centre.
+
+### Option 3: 20251014_BK_UWES_7-11-411
+
+![Option 3](uncommon-elementary-schools/20251014_BK_UWES_7-11-411.jpg)
+
+- MediaValet ID: 6120034a-980f-4d67-8904-1f28e506626e
+- Shot October 14, 2025. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported. Record: Professional Photography.
+- Why: Six children on the reading carpet, all turned to the camera and grinning, the "How We Treat Our Books" chart behind them. A small class moment, a range of faces, and the children sit right of centre.
+
+### Option 4: 20261029_7-11_UBWE_NYC_0447
+
+![Option 4](uncommon-elementary-schools/20261029_7-11_UBWE_NYC_0447.jpg)
+
+- MediaValet ID: 8488ca12-cbf2-4641-9a58-728382784457
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A teacher leans over two students and points to the page, all three smiling at the book. "Tackling a challenging lesson" with the teacher in it, the three faces grouped right of centre.
+
+### Option 5: 20261104_7-11_RPJCES-ROC_1297
+
+![Option 5](uncommon-elementary-schools/20261104_7-11_RPJCES-ROC_1297.jpg)
+
+- MediaValet ID: 8fd38cc3-a587-44d0-92e2-c404342aefae
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl with her hand straight up and a wide smile, hands up all around her, the classroom bright behind. The lesson in full swing. Rochester, for the range of regions; she sits right of centre.
+
+### Option 6: 20261026_7-11_FES_NWK_0398
+
+![Option 6](uncommon-elementary-schools/20261026_7-11_FES_NWK_0398.jpg)
+
+- MediaValet ID: a822bf8c-0995-454f-921d-ad715c3e17bf
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Three children at the lunch table, the boy in the middle mid-laugh, the boy in glasses next to him grinning. Lunch with friends, the part of the day children talk about at home. Faces across the right half.
+
+### Option 7: 20261102_NWK-LES_0748
+
+![Option 7](uncommon-elementary-schools/20261102_NWK-LES_0748.jpg)
+
+- MediaValet ID: d58ac2ec-81ca-4d48-b24b-29a8c4ad917e
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A small reading group at the kidney table, the teacher laughing with the picture book open, the boy on the left beaming at the camera. "Sharing a proud moment with their teacher" in one frame. The teacher sits right of centre.
+
+**Also looked at, not proposed.** 20261117_7-11_CPMES-CAM_0806 (Camden, two children at a Connect Four board: added here if it holds up at full size, to give the section a Camden entry). 20261104_NYC_UCES_0696 (Canarsie, a reading group smiling at the book: the teacher's back is to the camera). 20261116_7-11_CAM_CPCES_0946 and _0994, 20261029_NWK-WPES_0466 (teachers reading to a class: the children's backs are to the camera). 20251217_NWK_LES_0290 and _0281 (Liberty, a reading group with hands up: good, weaker than Option 7 from the same school). 20261028_7-11_IPES_NWK_0199 and _0205 (Independence Park, children with backpacks grinning: held for Enroll). 20261022_UBWE_0102, 20261028_7-11_IPES_NWK_0318, 20251014_BROOKLYN_UCHE_316-2 (carpet scenes where no child looks up). 20261102_NWK-LES_0112 and 20261029_NWK-WPES_0113 (lunch, thumbs up: faces turned). RETOUCHED_20251022_ROC_RPSJC–ES_7-11-360 (a boy grinning at a laptop; a single child, less of a day). The 2024 Ignotz gym assemblies at Bed-Stuy West and Brownsville South (serious faces).
+
+---
+
+## A Day in Elementary School (brief, kept for the record)
 
 **What the copy says.** "Where Every Day Is a Chance to Grow. There's a special kind of excitement in a classroom where children are discovering what they can accomplish. From tackling a challenging lesson to sharing a proud moment with their teacher, every day brings new opportunities to learn and grow." Button: Explore the Student Experience. The stakeholders asked for day-in-the-life content that lets a family picture their child's day.
 
