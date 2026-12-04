@@ -8,7 +8,7 @@ Shoot dates come from the file names (the first eight digits, year month day) un
 
 Working collection in MediaValet: "Website Redesign - Our Results" (created December 3, 2026). Portal: "Website Redesign - Our Results", made December 3 by duplicating "Website Redesign - Homepage" on Anthony's "build the portal" (D-121), four sections: Hero; Student Quote; College Persistence; Explore Uncommon Schools.
 
-Status: December 3, 2026. All four sections proposed and published in the portal "Website Redesign - Our Results", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-OurResults (Hero 10, Student Quote 10, College Persistence 13, Explore Uncommon Schools 10; every section read back against this catalog and matched, no photo in two sections). Anthony prunes inside the portal (D-121). Still running: a MediaValet name search for Rreyonna Hurst, the student quoted in the carousel; if it finds her, her photo is proposed for her card.
+Status: December 3, 2026. All four sections proposed and published in the portal "Website Redesign - Our Results", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-OurResults (Hero 10, Student Quote 10, College Persistence 13, Explore Uncommon Schools 10; every section read back against this catalog and matched, no photo in two sections). Anthony prunes inside the portal (D-121). The name search for Rreyonna Hurst, the student quoted in the carousel, found no photo of her in the library; her card uses a Rochester Prep high school student unless a photo is supplied.
 
 ## The page's photo blocks
 
@@ -231,6 +231,8 @@ Not proposed after judging at full size: the second frame of the Roxbury stairca
 - Shot May 28, 2025. UCC - Uncommon Collegiate Charter High School, NYC, high school. 3871 x 2582, landscape. Release status: Not Yet Reported.
 - Why: A packed signing-day hall with seniors on their feet, arms up, laughing. Wide enough to crop freely for the video poster; the crowd reads as a whole class headed to college.
 
+Also in the library, found by the later name searches and not yet judged: alumni portrait sessions from June 2024 (Rochester Prep, files 20240607_ROCHESTER_RPHS-alumni_DK-IGNOTZ; Newark, 20240617_NEWARK_AlumniPortraits-IGNOTZ) and May to June 2025 (named alumni Sammy, Ernest, RJ, Collen, Brianna; Newark, Roy). They are a pool for swaps if Anthony wants an alumni face from Rochester or Newark here.
+
 Not proposed from the same pool: 20260529_SSD_RPHS-BOSTON_0147 (a senior speaking at the podium; the person beside him looks down, so the frame does not read as joyous), the wide pennant crowds from the ULC signing day (faces too small for a poster), and the studio portrait of Francesca reading a picture book (0178; the book does not fit the copy).
 
 ## Explore Uncommon Schools (proposed December 3, 2026)
@@ -331,7 +333,7 @@ No Boston option in this section yet: the Boston Enrollment Final Selects hold m
 
 **What the slot is.** One roughly square photo of the speaker on the left of each quote card. Any orientation; a landscape crops to the square.
 
-**What the photo has to do.** Put a face to the quote: a Rochester Prep high school student first, happy, looking at the reader. The library holds no photo filed under Rreyonna Hurst's name among the records read so far (a name search is still running; if it finds her, she replaces these for her own card). Until then the options are Rochester Prep high school students for her card, and high school students from the other four regions for the extra testimonials the carousel will need.
+**What the photo has to do.** Put a face to the quote: a Rochester Prep high school student first, happy, looking at the reader. The library holds no photo filed under Rreyonna Hurst's name: a MediaValet search for her name returns nothing, while the same search for Francesca Perry returns her 52 portraits, so the absence is real, not a search fault. The 2024 and 2025 alumni portrait sessions in the library (Rochester Prep, Newark, and named alumni Sammy, Ernest, RJ, Collen, Brianna, Roy) do not include her either. Until then the options are Rochester Prep high school students for her card, and high school students from the other four regions for the extra testimonials the carousel will need.
 
 **Where the options came from.** The Rochester, NYC, Camden, Newark and Boston Enrollment Final Selects, and the Rochester Prep signing day of May 2026. Records and full-size previews read; each judged at full size. No Rejected photo among them. Retouched copies carry no school or region in their records; the school code and date come from the file name.
 
