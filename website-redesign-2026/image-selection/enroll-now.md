@@ -8,7 +8,7 @@ Shoot dates come from the file names (the first eight digits, year month day) un
 
 Working collection in MediaValet: "Website Redesign - Enroll Now" (created December 3, 2026; every option below is in it). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
 
-Status: searching, December 3, 2026.
+Status: catalog sent December 3, 2026, awaiting Anthony's prune. Seven sections, 64 options.
 
 ## The page's photo blocks
 
@@ -350,5 +350,297 @@ Proposed portal sections, one per heading: Apply Hero; Enrollment Steps; Grade/R
 - Why: High School. Three Camden Prep High School students in the locker hallway, papers in hand, smiling at the camera. A second High School card.
 
 **Also considered, not proposed:** Held back so no photo repeats: the Camden parent-and-child portraits 20261116_7-11_CAM_CPCES_0410, 0422, 0457 and 0480 (Need Help or Key Dates), the Pre-K carpet scenes 20261021_UBPK_0101 and 20251009_BK_UCPK_7-1230_0738 (records still to read), 20261022_UBWE_0641, 20261029_7-11_UBWE_NYC_0631, 20261008_7-11_RPC_BOSTON_0473, 0525 and 0766, 20261015_UBSE_0939, 20261020_UEBE_UEPK_0572, 20261026_12-4_CMS_NWK_0558, 20261007_7-1_UBEM-BROOKLYN_0522, RETOUCHED_20251218_NWK_VES_1529, NWK_WPES_2024146 and NYC_UBWM_IGNOTZ_20241007_00108.
+
+---
+
+
+## What You'll Need (proposed December 3, 2026)
+
+**What the copy says.** Section 4, "What You'll Need": the documents and information a family needs to apply. The FAQs say there is no cost, no test and no selection criteria, so the list is short and the tone is reassuring.
+
+**What the slot is.** A checklist block with one photo. No design; landscape assumed.
+
+**What the photo has to do.** Show a parent handling the paperwork with help and without stress: a parent and a staff member over a form or a laptop, both at ease, or a parent holding papers and smiling.
+
+**Searches run (Smart Image Search, landscape):** "parent and staff member reviewing paperwork together and smiling"; "parent using a laptop with help from a school staff member"; "mother holding documents smiling at a school registration desk". 250 search results read on contact sheets; 12 candidates' records read, all judged at full size. Excluded: 20261027_7-11_VMS-NWK_0733 and 20251204_NWK_LPHS_0890 (heads down over the paperwork, no smile), 20261027_NYC_UEGM_0786 and 0787 (serious), and the 2013 to 2023 shoots that make up most of the results.
+
+### Option 1: 20261014_UCPK_NYC_0260
+
+![Option 1](enroll-now/20261014_UCPK_NYC_0260.jpg)
+
+- MediaValet ID: 80774c83-e552-439d-b7d5-64173af698ec
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: In the Uncommon Crown Heights Pre-K Family Information Center a parent and a staff member sit at a laptop and turn to the camera, the staff member giving a thumbs up. The room is literally where families bring their documents; both are at ease.
+
+### Option 2: 20261014_UCPK_NYC_0255
+
+![Option 2](enroll-now/20261014_UCPK_NYC_0255.jpg)
+
+- MediaValet ID: 7ebb55cd-b69b-44a1-a278-2db14de72488
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: The same Crown Heights Pre-K pair looking at the laptop together, both smiling. The moment of going through what is needed, side by side.
+
+### Option 3: 20241209_UBNE_BROOKLYN-IGNOTZ_0429
+
+![Option 3](enroll-now/20241209_UBNE_BROOKLYN-IGNOTZ_0429.jpg)
+
+- MediaValet ID: 36531453-7343-4fdc-9ca6-164f070e51b5
+- Shot December 9, 2024. UBNE - Uncommon Brownsville North Elementary School, NYC, elementary school. 3872 x 2581, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: At Bed-Stuy North Elementary a woman in white sits at a laptop beside a small girl and gives the camera a thumbs up. Paperwork with a child in the room and no stress in it.
+
+### Option 4: 20241209_UBNE_BROOKLYN-IGNOTZ_1160
+
+![Option 4](enroll-now/20241209_UBNE_BROOKLYN-IGNOTZ_1160.jpg)
+
+- MediaValet ID: 46adde29-53ea-4f97-8ffd-c47a4eaae135
+- Shot December 9, 2024. UBNE - Uncommon Brownsville North Elementary School, NYC, elementary school. 3872 x 2581, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Bed-Stuy North Elementary staff at a classroom table with papers in hand, both laughing at the camera. The people who help with the forms, looking like they enjoy it.
+
+### Option 5: NYC_UBWE_IGNOTZ_20241015_00489
+
+![Option 5](enroll-now/NYC_UBWE_IGNOTZ_20241015_00489.jpg)
+
+- MediaValet ID: 7c5104db-498b-4d86-bbec-719286a4984a
+- Shot October 15, 2024. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: In the Bed-Stuy West Elementary office a man and a woman share a laptop across a table, both laughing. Going through a checklist together, relaxed.
+
+### Option 6: 20261102_NWK-LES_0786
+
+![Option 6](enroll-now/20261102_NWK-LES_0786.jpg)
+
+- MediaValet ID: b2f91c63-ab04-46dd-b8c5-9c5a9ad778da
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A Liberty Elementary teacher in Newark holds up a sheet and smiles at the camera while her students work. A paper in hand and a friendly face; reassurance for the checklist block.
+
+**Also considered, not proposed:** The laptop pairs are the only 2024 to 2026 photos in the library of adults over documents; three of the six are from the 2024 shoots because 2025 and 2026 hold only three.
+
+---
+
+
+## Key Dates/Deadlines (proposed December 3, 2026)
+
+**What the copy says.** Section 5, "Key Dates/Deadlines": when to apply. From the FAQs: Rochester's deadline is April 1; the other regions' dates are still to be confirmed by Courtney; applying early does not improve the odds, applying before the deadline is what matters.
+
+**What the slot is.** A dates block, most likely a list or a calendar with one photo. No design; landscape assumed.
+
+**What the photo has to do.** Show what the date leads to: the first day of school, children arriving with backpacks, a welcome at the door, a family at an enrollment event. Excitement and arrival, not waiting.
+
+**Searches run (Smart Image Search, landscape):** "excited children on the first day of school with backpacks"; "families celebrating at a school enrollment lottery event"; "students lined up outside school in the morning smiling with teacher". 250 search results read on contact sheets; 20 candidates' records read, all judged at full size. Excluded: 20261029_NWK-WPES_0073 and 0113 (faces turned away), 20261027_7-11_VMS-NWK_0117 and 0092 (students in profile), 20261116_7-11_CAM_CPCES_0335 and 0343 (mouths open mid-word, not a smile), 20251216_NWK_FES_0241 (only one child smiles), and the 2013 to 2023 shoots. No photo in the library shows a lottery or an enrollment event in 2024 to 2026; the first-day arrival stands in for the date.
+
+### Option 1: 20261015_UBSE_0025
+
+![Option 1](enroll-now/20261015_UBSE_0025.jpg)
+
+- MediaValet ID: b2725be5-a9cc-412c-9b35-22fbd361e34f
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two Brownsville South Elementary girls run down the Brooklyn sidewalk toward school, backpacks on, arms out, laughing. The day the date leads to: arrival, at full speed.
+
+### Option 2: 20261105_7-11_RPACES-ROC_0126
+
+![Option 2](enroll-now/20261105_7-11_RPACES-ROC_0126.jpg)
+
+- MediaValet ID: 6e00e65a-61c9-43d0-8053-4c5e7d91bbf5
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two Rochester Prep elementary girls walk in from the bus hand in hand, jackets half on, both beaming at the camera. First-morning energy, Rochester.
+
+### Option 3: 20261028_7-11_IPES_NWK_0028
+
+![Option 3](enroll-now/20261028_7-11_IPES_NWK_0028.jpg)
+
+- MediaValet ID: bca27e60-b37a-48c2-8bcc-6b97bbd0dbf8
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Outside Independence Park Elementary in Newark a staff member crouches with three small children in backpacks, all four grinning at the camera. The welcome at the gate on day one.
+
+### Option 4: 20251216_NWK_FES_0233
+
+![Option 4](enroll-now/20251216_NWK_FES_0233.jpg)
+
+- MediaValet ID: 837d769c-64f5-4f25-8f04-5ef0a0f3a19e
+- Shot December 16, 2025. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Fairmount Elementary children in Newark sit in a row with bright new backpacks, the girl in front smiling straight at the camera. New backpacks, first days.
+
+### Option 5: 20261022_UBWE_0679
+
+![Option 5](enroll-now/20261022_UBWE_0679.jpg)
+
+- MediaValet ID: bb07d3de-b133-41e3-9092-57139ac2fbd9
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two Bed-Stuy West Elementary children walk down the hallway with their folders, one waving at the camera, both smiling. Arrival inside the building.
+
+### Option 6: 20261026_NYC_UWES_0690
+
+![Option 6](enroll-now/20261026_NYC_UWES_0690.jpg)
+
+- MediaValet ID: 0e078ace-e6f2-4dbc-a744-cd4befa118c0
+- Shot October 26, 2026. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Three Williamsburg Elementary students with backpacks in the hallway, one flashing a peace sign, all smiling at the camera. Older elementary, same first-day feeling.
+
+### Option 7: 20261026_7-11_FES_NWK_0398
+
+![Option 7](enroll-now/20261026_7-11_FES_NWK_0398.jpg)
+
+- MediaValet ID: a822bf8c-0995-454f-921d-ad715c3e17bf
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Fairmount Elementary children in Newark shout with joy at their cafeteria table, backpacks still on. The loudest happiness in the pool; a date to look forward to.
+
+**Also considered, not proposed:** 20261028_7-11_IPES_NWK_0199 and 0184, 20261102_NWK-LES_0146, 20261116_7-11_CAM_CPCES_0085, 20261106_7-11_RPBCMS-ROC_0921 (held; one child in focus, the rest blurred).
+
+---
+
+
+## Enrollment FAQs (proposed December 3, 2026)
+
+**What the copy says.** Section 6, "Enrollment FAQs": the questions in the document (how to apply, cost, deadline, lottery, early applications, admission tests, siblings, missing the deadline, residency, grades accepting applications, notification).
+
+**What the slot is.** An accordion of questions, most likely with one photo beside or above it. No design; landscape assumed.
+
+**What the photo has to do.** Show a question being answered: a parent talking with a school leader or teacher, an open house conversation, a staff member listening. Both faces visible, both at ease.
+
+**Searches run (Smart Image Search, landscape):** "parent asking a question to a school leader at an open house"; "teacher and parent in a friendly conversation in a classroom"; "principal talking with a family in the school hallway". 250 search results read on contact sheets; 14 candidates' records read, all judged at full size. Excluded: 20260908_Uncommon-IPES_0262 and 20261116_7-11_CAM_CPCES_0312 (profiles, backs), 20261029_NWK-WPES_0106 (no smile), 20261102_NWK-LES_0126 (teacher to class, not a conversation), 20261026_NYC_UWES_0490 (pointing away), NYC_UBEM_IGNOTZ_20240923_00085 (the child does not smile), and the 2013 to 2023 shoots, which hold most of the library's open-house photos.
+
+### Option 1: 20251014_BROOKLYN_UCHE_149-2
+
+![Option 1](enroll-now/20251014_BROOKLYN_UCHE_149-2.jpg)
+
+- MediaValet ID: 28a8c914-6e30-44c9-a3c9-cca0c4344d36
+- Shot October 14, 2025. UCHE - Uncommon Crown Heights Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: In the Crown Heights Elementary gym a staff member in white crouches to talk with a seated parent, both smiling, children all around. A question being answered, face to face, in the setting of a family event.
+
+### Option 2: 20261007_7-4_RPHS_BOSTON_0225
+
+![Option 2](enroll-now/20261007_7-4_RPHS_BOSTON_0225.jpg)
+
+- MediaValet ID: 74ed7f71-8fdb-425a-bfae-93dd251569d7
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: At Roxbury Prep High School in Boston a staff member in a lanyard smiles mid-conversation with two adults. The answer to a question, Boston.
+
+### Option 3: 20261105_7-11_RPACES-ROC_0839
+
+![Option 3](enroll-now/20261105_7-11_RPACES-ROC_0839.jpg)
+
+- MediaValet ID: be8b27fc-10f7-4eac-9179-b7c5b51d3619
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A Rochester Prep elementary girl and her teacher talk across a laptop, both smiling. The easy back and forth the FAQs block stands for.
+
+### Option 4: 20261104_7-11_RPJCES-ROC_1169
+
+![Option 4](enroll-now/20261104_7-11_RPJCES-ROC_1169.jpg)
+
+- MediaValet ID: 24f0d507-c638-48b0-afb6-c1b6361073d5
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A Rochester Prep teacher at a laptop answers a small boy with her whole face, mouth open mid-sentence, delighted. A question answered.
+
+### Option 5: 20260908_Uncommon-IPES_0220
+
+![Option 5](enroll-now/20260908_Uncommon-IPES_0220.jpg)
+
+- MediaValet ID: 0b19385c-8909-4402-9069-215eac2d6a45
+- Shot September 8, 2026. school not recorded, Newark, elementary school. 5196 x 3464, landscape. Release status: blank. Record: Professional Photography.
+- Why: At Independence Park Elementary in Newark a staff member with a name tag leans down to talk with children at a table, laughing. Someone with the answers, approachable.
+
+### Option 6: 20261116_7-11_CAM_CPCES_0305
+
+![Option 6](enroll-now/20261116_7-11_CAM_CPCES_0305.jpg)
+
+- MediaValet ID: 18207d80-a320-46ba-827f-eda645fb3cb4
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: In the Camden Prep Copewood Elementary cafeteria a woman with clasped hands listens to a student across the table, smiling. Listening before answering, Camden.
+
+### Option 7: NYC_UBWM_IGNOTZ_20241007_00446
+
+![Option 7](enroll-now/NYC_UBWM_IGNOTZ_20241007_00446.jpg)
+
+- MediaValet ID: ac2040df-0719-45b9-ae22-de2d42769fcd
+- Shot October 7, 2024. UBWM - Uncommon Bed-Stuy West Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Outside Bed-Stuy West Middle a teacher stands with four girls on the sidewalk, all smiling at the camera. A general-purpose warm frame for the FAQs block if the design wants faces rather than a conversation.
+
+**Also considered, not proposed:** The library's parent conversations are almost all from 2016 to 2023 open houses; the 2024 to 2026 options are staff with students and staff with staff, with one parent conversation (the Crown Heights gym).
+
+---
+
+
+## Need Help? (proposed December 3, 2026)
+
+**What the copy says.** Section 7, "Need Help?": the closing block that points a family to a person. No copy yet; the FAQs' open items (dates, sibling preference, residency) are exactly what a family would call about.
+
+**What the slot is.** A closing banner or contact block, most likely a photo with a Contact Us button. No design; landscape assumed.
+
+**What the photo has to do.** Show the person who picks up: a friendly staff member greeting a family, a front-office welcome, a teacher at the classroom door, someone on the phone smiling. Warm and direct to camera where possible.
+
+**Searches run (Smart Image Search, landscape):** "friendly school receptionist greeting a family at the front desk"; "school staff member on the phone smiling at the front office"; "teacher greeting a student with a high five at the classroom door"; "enrollment coordinator welcoming parents with a smile". 300 search results read on contact sheets; 24 candidates' records read, all judged at full size. Excluded: 20261005_RPDC_7-3_BOSTON_2352 (looking down), 20261020_UEBE_UEPK_1007 and 20261105_NYC_UEBM_0001 (held, weaker smiles), 20261028_7-11_IPES_NWK_0086, 0034 and 0655 (child's back to the camera), 20261105_7-11_RPACES-ROC_0169 and 0183 (child's back), 20260908_Uncommon-IPES_0297 (profile), 20261022_UBWE_0032 and 0048, 20261104_NYC_UCES_0006 (backs), 20261013_UPCHS_NYC_0628 and 20261117_12-4_CPMMS-CAM_0419 (held, near duplicates of the proposed phone photos), 20261117_7-11_CPMES-CAM_1040 (door frame cuts the face), and the 2013 to 2023 shoots.
+
+### Option 1: 20261104_NYC_UCES_0539
+
+![Option 1](enroll-now/20261104_NYC_UCES_0539.jpg)
+
+- MediaValet ID: eec1770a-63db-4b61-b021-c5d193c9836a
+- Shot November 4, 2026. UCES - Uncommon Canarsie Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A Crown Heights Elementary front-office staff member sits behind a Welcome sign and an 'everyone is welcome here' card, smiling straight at the camera. The person who picks up, with the word Welcome in frame.
+
+### Option 2: 20251112_CAM_CPMMS_1164
+
+![Option 2](enroll-now/20251112_CAM_CPMMS_1164.jpg)
+
+- MediaValet ID: 43c86915-4855-4147-9d32-8fd319c3a6c0
+- Shot November 12, 2025. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: The Camden Prep Mt Ephraim front-office staff member smiles at the camera through the office window. The face at the window when a family walks in.
+
+### Option 3: 20261117_12-4_CPMMS-CAM_0408
+
+![Option 3](enroll-now/20261117_12-4_CPMMS-CAM_0408.jpg)
+
+- MediaValet ID: cdfb0ac1-3058-4bd8-a01b-766fa29f16e5
+- Shot November 17, 2026. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: The same Camden front office: a staff member on the phone, smiling at the camera, 'We Are The Change That We Seek' on the wall behind. The call being answered.
+
+### Option 4: 20261013_UPCHS_NYC_0684
+
+![Option 4](enroll-now/20261013_UPCHS_NYC_0684.jpg)
+
+- MediaValet ID: b726dcf2-2384-48f7-a9f2-2dbd3115b9da
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: In the Uncommon Preparatory Charter High School office a staff member on the phone smiles at the camera. Need help: call, and this is who answers.
+
+### Option 5: 20251118_BOS_RPHS_7-12_0997
+
+![Option 5](enroll-now/20251118_BOS_RPHS_7-12_0997.jpg)
+
+- MediaValet ID: b8cae91d-f8bc-4771-8559-8a41dff16bbb
+- Shot November 18, 2025. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Roxbury Prep High School office staff smile at the camera through the front-office window, Boston. Two people ready to help.
+
+### Option 6: 20261026_7-11_FES_NWK_1781
+
+![Option 6](enroll-now/20261026_7-11_FES_NWK_1781.jpg)
+
+- MediaValet ID: 31aa55e0-a5ec-4c98-a768-45229e119528
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A Fairmount Elementary office staff member in Newark smiles at the camera through the reception glass. The front desk, friendly.
+
+### Option 7: 20261105_7-11_RPACES-ROC_0166
+
+![Option 7](enroll-now/20261105_7-11_RPACES-ROC_0166.jpg)
+
+- MediaValet ID: ccefddd8-4204-46bd-85d1-1c894dce4653
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: At the Rochester Prep door a staff member high-fives a small girl in a pink backpack, both smiling. Help that meets you at the door.
+
+### Option 8: 20261028_7-11_IPES_NWK_0093
+
+![Option 8](enroll-now/20261028_7-11_IPES_NWK_0093.jpg)
+
+- MediaValet ID: e18ada76-db71-4a1e-bc18-b1ea1e045faa
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: At the Independence Park Elementary door in Newark a woman high-fives a small boy who grins at the camera. The welcome at the threshold.
+
+### Option 9: 20261028_7-11_IPES_NWK_0919
+
+![Option 9](enroll-now/20261028_7-11_IPES_NWK_0919.jpg)
+
+- MediaValet ID: bfb9bbca-1f4e-4a7f-a1f7-0cf7d6b5fc1f
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: The Independence Park Elementary front desk: a young staff member smiles at the camera from behind the sign-in screen. The desk a family reaches first.
+
+**Also considered, not proposed:** Across the page: every region appears in at least two sections; Pre-K through high school all appear; no photo is in two sections.
 
 ---
