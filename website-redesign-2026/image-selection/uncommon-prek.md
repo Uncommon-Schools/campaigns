@@ -6,11 +6,11 @@ How the options were chosen: Lindsey's Draft 1 copy for the page (the document "
 
 Shoot dates come from the file names (the eight digits, year month day) unless the record says otherwise.
 
-Working collection in MediaValet: "Website Redesign - Uncommon PreK". Portal: "Website Redesign - Uncommon PreK", to be created on Anthony's go, with one section per photo block below.
+Working collection in MediaValet: "Website Redesign - Uncommon PreK". Portal: "Website Redesign - Uncommon PreK", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-UncommonPreK, published December 3, 2026, one section per photo block below.
 
 **What the design has and where the photos go.** Lindsey's copy has eight blocks. Five take a photo. Block 1, the Hero, is a tall photo card to the right of the headline (about 550 by 665 at desktop width; a landscape photo is cropped to it, a portrait fits as is). Block 2, the Feature banner, is one wide landscape photo with a white text box over its lower left. Block 3, Find a Pre-K School, is a card per school with a landscape photo across the top; the design shows building fronts, which Anthony's rule 8 replaces with people, so each of the four schools gets its own section: Uncommon Bed-Stuy Pre-K, Uncommon Crown Heights Pre-K, Uncommon Excellence Pre-K, Camden Prep Pre-K. Block 5, A Day in Pre-K, is a wide video card whose poster frame is a landscape photo with the text box over its left. Block 8, Enroll in Pre-K, is a full-width landscape banner under a dark tint with the headline on the left. Blocks 4 (What Students Learn), 6 (Pre-K Results) and 7 (FAQs) have no photo.
 
-Status of each section: all eight proposed and in the collection (49 photos); the Camden Prep Pre-K card holds Mt. Ephraim Elementary children because the library has no Camden Pre-K photo.
+Status of each section: all eight in the portal "Website Redesign - Uncommon PreK", published December 3, 2026 (49 photos, every section read back against this catalog before publishing); Anthony prunes inside the portal. The Camden Prep Pre-K card holds Mt. Ephraim Elementary children because the library has no Camden Pre-K photo; Anthony decides whether it stays.
 
 ---
 ## Hero
