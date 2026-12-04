@@ -280,3 +280,88 @@ No photo: block 4 (What Students Learn), block 6 (High School Results) and block
 - Why: A Camden Prep class with a hand up and students turned toward the discussion, March 2026. Adds Camden to the section; faces across the upper half.
 
 ---
+
+
+## Enroll in High School (proposed December 3, 2026)
+
+**What the copy says.** "The Future Is Theirs to Shape. The next four years can change everything. At Uncommon, students find an education that matches their drive and a community that believes in where they can go. Their future is waiting. Let's help them make it extraordinary." Button Enroll.
+
+**What the slot is.** A full-width banner photo under a dark tint, headline and button on the left.
+
+**What the photo has to do.** The future in view: graduates cheering, caps in the air, seniors celebrating, students arriving with energy. Must survive a dark tint, with the main faces right of centre so the headline never sits on a face. Wide landscape.
+
+**Searches run (Smart Image Search, landscape):** "high school graduates throwing their caps in the air cheering"; "high school students cheering and celebrating together"; "high school seniors holding college acceptance letters smiling", each narrowed with the filter School Level: High School; plus the Enrollment Final Selects. About 200 results read on contact sheets, 75 of them from 2024 to 2026; 20 candidates' records read and judged at full size. Dropped: frames of graduates seen from behind, and a staged shot of students holding blank sheets of paper.
+
+### Option 1: 20260609_CPHS-Grad-CAMDEN_1019
+
+![Option 1](uncommon-high-schools/20260609_CPHS-Grad-CAMDEN_1019.jpg)
+
+- MediaValet ID: 33a57c4b-3cab-458c-8f5e-2fca2627a4d1
+- Shot June 9, 2026. CPHS - Camden Prep High School, Camden, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Camden Prep's class of 2026 in the gym, arms up and caps flying at the end of graduation, June 2026. A wide, bright frame of the future arriving that holds up under a dark tint; the crowd runs across the right two thirds.
+
+### Option 2: 20260527_SSD_UCHS_0134
+
+![Option 2](uncommon-high-schools/20260527_SSD_UCHS_0134.jpg)
+
+- MediaValet ID: d109cce7-fc19-45cb-b447-d3f866c28db0
+- Shot May 27, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Uncommon Charter High School students cheering and applauding from their seats at Senior Signing Day, May 2026. Faces lit and turned to the camera, the energy the Enroll banner needs, strongest at the right.
+
+### Option 3: 20260527_SSD_UCHS_0128
+
+![Option 3](uncommon-high-schools/20260527_SSD_UCHS_0128.jpg)
+
+- MediaValet ID: dbe8e4d4-2dd3-4654-a3a2-83665f878aa9
+- Shot May 27, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two students shouting with joy under blue and yellow balloons at Uncommon Charter High School's Senior Signing Day, May 2026. Two clear faces right of centre, with room on the left for the headline.
+
+### Option 4: 20260608_UCC-Graduation_0435
+
+![Option 4](uncommon-high-schools/20260608_UCC-Graduation_0435.jpg)
+
+- MediaValet ID: 7bcf6be3-0c9f-428d-8a5b-b8f86ee57546
+- Shot June 8, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Four Uncommon Collegiate graduates holding up their diplomas on the Brooklyn street outside the ceremony, June 2026. "The future is theirs to shape", in hand; faces across the centre and right.
+
+### Option 5: 20260608_ULC-Graduation_0484
+
+![Option 5](uncommon-high-schools/20260608_ULC-Graduation_0484.jpg)
+
+- MediaValet ID: 2b02b87c-8390-4739-be7c-c0126226f3ce
+- Shot June 8, 2026. ULC - Uncommon Leadership Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Four Uncommon Leadership graduates with diplomas raised in the theatre, June 2026. Celebration with the faces grouped right of centre.
+
+### Option 6: 20260608_UCHS-Graduation_0399
+
+![Option 6](uncommon-high-schools/20260608_UCHS-Graduation_0399.jpg)
+
+- MediaValet ID: 847ca2d8-e6e8-4d46-a741-a490a1ffbc06
+- Shot June 8, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: An Uncommon Charter High School graduate with her diploma between two friends outside the ceremony, June 2026. Warm and direct; the three faces sit centre right.
+
+### Option 7: 20250612_4-ULC-Graduation-IGNOTZ_2088
+
+![Option 7](uncommon-high-schools/20250612_4-ULC-Graduation-IGNOTZ_2088.jpg)
+
+- MediaValet ID: b358eb0f-6c20-4720-894d-2dd1643e2c97
+- Shot June 12, 2025. ULC - Uncommon Leadership Charter High School, NYC, high school. 4246 x 2825, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: An Uncommon Leadership graduate on stage, both arms up and grinning at the hall, June 2025. One figure, one feeling; crops with the figure right of centre.
+
+### Option 8: 20250612_1-UCC-Graduation-IGNOTZ_1133
+
+![Option 8](uncommon-high-schools/20250612_1-UCC-Graduation-IGNOTZ_1133.jpg)
+
+- MediaValet ID: c058948e-b35d-4954-aa32-d5ebb4ad4499
+- Shot June 12, 2025. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Uncommon Collegiate graduates cheering on stage at the end of the ceremony, June 2025. Many faces, all up; the group fills the right half.
+
+### Option 9: 20250612_1-UCC-Graduation-IGNOTZ_1141
+
+![Option 9](uncommon-high-schools/20250612_1-UCC-Graduation-IGNOTZ_1141.jpg)
+
+- MediaValet ID: 35baf6f0-41f4-4851-a479-f799110a209e
+- Shot June 12, 2025. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Uncommon Collegiate graduates waving caps under the "To and Through" banner, June 2025. The college promise over their heads; faces centre and right.
+
+---
