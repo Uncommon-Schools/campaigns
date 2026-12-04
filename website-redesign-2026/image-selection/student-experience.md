@@ -453,7 +453,7 @@ Not proposed after judging at full size: 20261117_12-4_CPMMS-CAM_0083 and 202611
 - MediaValet ID: b797b719-fbdd-4f13-b2a4-dff5a3069b6b
 - Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
 - Why: A Roxbury Prep High student on a couch with her counselor, a college brochure in her hands, both smiling. The copy's "personalized college guidance" in one frame.
-- Also proposed on: About Uncommon.
+- Also proposed on: About Uncommon, Working at Uncommon.
 
 ### Option 6: 20251021_BROOKLYN_UPC_251-2
 
@@ -1213,7 +1213,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: c0f4cc47-b48b-464d-b450-b18a5b0f6ee1
 - Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: A Camden Prep teacher high-fiving a girl across her desk, both smiling. One-to-one support that ends in a win; Camden.
-- Also proposed on: Uncommon Elementary Schools, Why Uncommon.
+- Also proposed on: Uncommon Elementary Schools, Why Uncommon, Working at Uncommon.
 
 ### Option 2: 20261102_NWK-LES_0538
 
@@ -1374,6 +1374,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: 6830a5af-9a34-4451-98b3-aeb636e20b74
 - Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: A Camden Prep boy at a table beside a staff member in a red hoodie, a parent across from them. "Work closely with families", in one frame; Camden.
+- Also proposed on: Working at Uncommon.
 
 ### Option 5: 20261104_7-11_RPJCES-ROC_0750
 
@@ -1399,7 +1400,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 
 **What the photo has to do.** Candid, unposed moments across a day: arrival, lunch, recess, friends in the hallway, a field trip, dismissal. Faces visible and happy.
 
-**Where the options came from.** Smart Image Search: "students eating lunch together laughing in the cafeteria"; "students playing at recess on the playground"; "friends walking together after school with backpacks laughing". About 250 results read as thumbnails; 13 records read and judged at full size; one dropped because the students are small in the frame. Six more candidates (friends walking out of school) are being read and may be added.
+**Where the options came from.** Smart Image Search: "students eating lunch together laughing in the cafeteria"; "students playing at recess on the playground"; "friends walking together after school with backpacks laughing". About 250 results read as thumbnails; 13 records read and judged at full size; one dropped because the students are small in the frame.
 
 ### Option 1: 20261028_7-11_IPES_NWK_0205
 
@@ -1497,3 +1498,147 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: d8bdd6fa-3201-419d-a1a9-049ab3b9e4e2
 - Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 3162 x 4743, portrait. Release status: blank.
 - Why: A Crown Heights Pre-K girl laughing in a blue playhouse while a classmate reaches in. Portrait; the youngest moment of the day.
+
+### Option 13: 20261105_7-11_RPACES-ROC_0126
+
+![Option 13](student-experience/20261105_7-11_RPACES-ROC_0126.jpg)
+
+- MediaValet ID: 6e00e65a-61c9-43d0-8053-4c5e7d91bbf5
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: Two Rochester Prep girls in puffer coats walking out at dismissal, one smiling at the camera, buses behind. The end of the day; Rochester.
+- Also proposed on: Enroll Now.
+
+### Option 14: 20261106_7-11_RPBCMS-ROC_0916
+
+![Option 14](student-experience/20261106_7-11_RPBCMS-ROC_0916.jpg)
+
+- MediaValet ID: df86f10c-c0d6-40f9-8b64-f5b2753d6c4c
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Three Rochester Prep middle schoolers leaving school, the one in the middle throwing a peace sign. Friends at dismissal.
+
+### Option 15: 20261105_7-11_RPACES-ROC_0108
+
+![Option 15](student-experience/20261105_7-11_RPACES-ROC_0108.jpg)
+
+- MediaValet ID: abbbd0a4-3354-46eb-b048-148e8680be79
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A small girl and boy with backpacks walking to the bus, both beaming. The youngest dismissal moment.
+
+### Option 16: 20251113_CAM_CPCMS_12-4-01115
+
+![Option 16](student-experience/20251113_CAM_CPCMS_12-4-01115.jpg)
+
+- MediaValet ID: b5d0a9d3-6f71-42c5-8902-fb505ffb2e4d
+- Shot November 13, 2025. School and region not in the record (a retouched copy); the file name gives them. -, -. Release status: blank.
+- Why: Three Camden Prep middle schoolers with their binders, arm in arm at the door, all grinning. Friends; Camden.
+- Also proposed on: Uncommon Middle Schools.
+
+### Option 17: 20251021_ROC_RPHS_7-11_0060
+
+![Option 17](student-experience/20251021_ROC_RPHS_7-11_0060.jpg)
+
+- MediaValet ID: bf8ffc3b-7f6e-41bc-8a09-85da15258613
+- Shot October 21, 2025. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Rochester Prep High students walking out together along the sidewalk, laughing. The high school end of the day.
+
+### Option 18: 20251007_BK_UKMS_7-2_0155
+
+![Option 18](student-experience/20251007_BK_UKMS_7-2_0155.jpg)
+
+- MediaValet ID: 297d3c77-61a5-4168-9d7f-d008f7be4385
+- Shot October 7, 2025. UKMS - Uncommon Kings Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Two Kings Middle girls with backpacks at the gate, one smiling at the camera. NYC dismissal.
+
+## Explore Uncommon Schools (proposed December 4, 2026)
+
+**What the copy says.** "See What's Possible For Your Child. Behind every Uncommon achievement is a student who was given the chance to succeed. Find a school in your community and discover how we can help your child write their own success story." Button: Find a School.
+
+**What the slot is.** One landscape photo across the full width, under a dark tint, headline and button on the left.
+
+**What the photo has to do.** One child a parent can picture as their own, open face, in a real school setting, or a parent and child arriving together. Landscape only.
+
+**Where the options came from.** Smart Image Search, landscape only: "happy child in school uniform smiling at the camera in a classroom"; "student and parent walking into school together in the morning". About 80 results read as thumbnails; 13 records read and judged at full size; three dropped because they repeat the morning-greeting scene already in Culture 01. The 2026 enrollment shoots include a posed desk portrait at nearly every elementary school, which is exactly this slot.
+
+### Option 1: 20261022_UBWE_0169
+
+![Option 1](student-experience/20261022_UBWE_0169.jpg)
+
+- MediaValet ID: b2f2d7bb-a0ab-4284-abd4-d009954d59fb
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Bed-Stuy West boy with a big grin and his arms folded on the desk, the classroom soft behind him. The child a parent pictures as their own; wide room on the left for the headline.
+- Also proposed on: Homepage.
+
+### Option 2: 20261105_NYC_UEBM_0252
+
+![Option 2](student-experience/20261105_NYC_UEBM_0252.jpg)
+
+- MediaValet ID: a1e18a41-cddd-48e3-9af4-9792b4d184cb
+- Shot November 5, 2026. UEBM - Uncommon Excellence Boys Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: An Excellence Boys middle schooler, hands clasped, smiling straight at the camera. An older "your child".
+- Also proposed on: Homepage.
+
+### Option 3: 20261006_7-11_UBNE_BROOKLYN_0197
+
+![Option 3](student-experience/20261006_7-11_UBNE_BROOKLYN_0197.jpg)
+
+- MediaValet ID: e42f077f-7255-4acd-bf14-a404485d858d
+- Shot October 6, 2026. UBNE - Uncommon Brownsville North Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A Brownsville North boy at his desk, chin up, beaming. Open and direct.
+
+### Option 4: 20261015_UBSE_0171
+
+![Option 4](student-experience/20261015_UBSE_0171.jpg)
+
+- MediaValet ID: eb02a39f-c4ce-469e-b52b-bf8fbcca6e50
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Brownsville South girl, hands folded, soft smile. The calm option.
+
+### Option 5: 20261022_UBWE_0156
+
+![Option 5](student-experience/20261022_UBWE_0156.jpg)
+
+- MediaValet ID: dbb99a2d-6446-4c88-b66e-e0b77d0c055e
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A small boy with his chin on his hands against a bright patterned rug. The youngest face in the set.
+
+### Option 6: 20251016_BROOKLYN_UBSE_296-2
+
+![Option 6](student-experience/20251016_BROOKLYN_UBSE_296-2.jpg)
+
+- MediaValet ID: 7da27ed6-6fc9-419f-8bbf-a34f43af5c81
+- Shot October 16, 2025. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A boy at a blue table, hands clasped, wide smile. A retouched 2025 select.
+
+### Option 7: 20261022_UBWE_0251
+
+![Option 7](student-experience/20261022_UBWE_0251.jpg)
+
+- MediaValet ID: 9305592f-889f-4838-9ac6-bf072e7b7f00
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A girl with a braid flashing a peace sign and a gap-toothed grin. The playful one.
+
+### Option 8: NYC_UEBEA_IGNOTZ_20241007_00260
+
+![Option 8](student-experience/NYC_UEBEA_IGNOTZ_20241007_00260.jpg)
+
+- MediaValet ID: 3fe79a9f-0262-4ce9-aa13-fb16629290bc
+- Shot October 7, 2024. UEBE - Uncommon Excellence Boys Elementary School, NYC, elementary school. 4242 x 2828, landscape. Release status: Not Yet Reported.
+- Why: An Excellence Boys student scrunching his face in a huge grin at his desk. 2024, the oldest year allowed; kept for the smile.
+- Also proposed on: Why Uncommon.
+
+### Option 9: 20251014_BK_UEGE_7-11_0060
+
+![Option 9](student-experience/20251014_BK_UEGE_7-11_0060.jpg)
+
+- MediaValet ID: 347fb2c5-567b-45ac-be3a-6d47ed31789f
+- Shot October 14, 2025. UEGE - Uncommon Excellence Girls Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A mother and her daughter walking to the school door, the girl in a red coat smiling. The copy's "find a school in your community" as an arrival.
+- Also proposed on: Enroll Now.
+
+### Option 10: NYC_UWES_20241120-IGNOTZ_0224
+
+![Option 10](student-experience/NYC_UWES_20241120-IGNOTZ_0224.jpg)
+
+- MediaValet ID: e1e10e73-8223-4591-8995-4313b85cb7e3
+- Shot November 20, 2024. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4241 x 2829, landscape. Release status: Not Yet Reported.
+- Why: A parent with her arm round her daughter on the sidewalk outside school, both smiling. A second arrival; 2024.
