@@ -8,7 +8,7 @@ Shoot dates come from the file names (the first eight digits, year month day) un
 
 Working collection in MediaValet: "Website Redesign - Uncommon High Schools" (created December 3, 2026; each section's picks are added the moment the section is settled). Portal: "Website Redesign - Uncommon High Schools", to be created on Anthony's go, with one section per photo block below.
 
-Status: collection complete, December 3, 2026, night: 81 photos in the working collection across 13 sections (Hero 9; Feature banner 8; nine school cards, 5 each; A Day in High School 10; Enroll in High School 9); no photo in two sections; awaiting Anthony's prune. Portal not yet created.
+Status: published December 3, 2026, night, unpruned (D-124): portal "Website Redesign - Uncommon High Schools", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-UncommonHighSchools, all 81 photos in 13 sections (Hero 9; Feature banner 8; nine school cards, 5 each; A Day in High School 10; Enroll in High School 9), every section read back against this catalog before Publish; no photo in two sections. The portal keeps the Homepage portal's settings, including the access key. Anthony prunes in the portal or the collection.
 
 ## The page's photo blocks
 
