@@ -189,6 +189,483 @@ No photo: block 4 (What Students Learn), block 6 (High School Results) and block
 ---
 
 
+## Roxbury Prep High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of Roxbury Prep High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: RXPHS - Roxbury Prep High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20261007_7-4_RPHS_BOSTON_1578
+
+![Option 1](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_1578.jpg)
+
+- MediaValet ID: 8d71453e-6a4e-4cf8-97dc-c708234b7d97
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A Roxbury Prep student at her desk turning to the camera with a smile, classmates behind, October 2026. Reads clearly at card size.
+
+### Option 2: 20261007_7-4_RPHS_BOSTON_1534
+
+![Option 2](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_1534.jpg)
+
+- MediaValet ID: 1d2d9573-7f75-4026-a88b-4bf64ced9e1c
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Roxbury Prep students arm in arm at the lockers, grinning, October 2026.
+
+### Option 3: 20261007_7-4_RPHS_BOSTON_1544
+
+![Option 3](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_1544.jpg)
+
+- MediaValet ID: b3812c0e-a615-49e8-bd2b-9f3337586bb2
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A group of Roxbury Prep students leaning on the lockers and smiling at the camera, October 2026.
+
+### Option 4: 20261007_7-4_RPHS_BOSTON_0720
+
+![Option 4](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_0720.jpg)
+
+- MediaValet ID: fb2e0506-cc08-48ed-90f9-bf1c0b802ff8
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Roxbury Prep students with peace signs in the hallway, October 2026. Energy and faces that read small.
+
+### Option 5: 20261007_7-4_RPHS_BOSTON_1582
+
+![Option 5](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_1582.jpg)
+
+- MediaValet ID: 9df11dc3-6b67-4341-a9d2-1b021765785b
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Roxbury Prep students at their desks smiling at the camera, October 2026. A classroom card option.
+
+---
+
+
+## Camden Prep High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of Camden Prep High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: CPHS - Camden Prep High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20260312_CAMDEN_CPHS_1609
+
+![Option 1](uncommon-high-schools/20260312_CAMDEN_CPHS_1609.jpg)
+
+- MediaValet ID: ba853b0f-ac06-42bb-a3f4-e57ea797c5c3
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Camden Prep students at their desks smiling at the camera, March 2026.
+
+### Option 2: 20260312_CAMDEN_CPHS_1628
+
+![Option 2](uncommon-high-schools/20260312_CAMDEN_CPHS_1628.jpg)
+
+- MediaValet ID: 502d5a5b-0cfd-43b9-9131-e40abf73a8ce
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A group of Camden Prep students walking the hallway toward the camera, March 2026.
+
+### Option 3: 20260312_CAMDEN_CPHS_0138
+
+![Option 3](uncommon-high-schools/20260312_CAMDEN_CPHS_0138.jpg)
+
+- MediaValet ID: 7bb48b31-ae8a-4df9-afd6-d750a38f945a
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Camden Prep students in Class of 2026 sweatshirts, arms around each other in the hallway, March 2026.
+
+### Option 4: 20260312_CAMDEN_CPHS_0184
+
+![Option 4](uncommon-high-schools/20260312_CAMDEN_CPHS_0184.jpg)
+
+- MediaValet ID: ba53256c-45a1-4173-9a84-f39599a82dcd
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Camden Prep students posing under the school's own sign in the hallway, March 2026. The name on the wall matches the card.
+
+### Option 5: 20260312_CAMDEN_CPHS_1664
+
+![Option 5](uncommon-high-schools/20260312_CAMDEN_CPHS_1664.jpg)
+
+- MediaValet ID: cb159d05-9401-42c9-b061-0b490184e525
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Camden Prep students at a desk laughing together, March 2026.
+
+---
+
+
+## North Star Academy Lincoln Park High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of North Star Academy Lincoln Park High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: NSA LPHS - Lincoln Park High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20261103_NWK-LPHS_0069
+
+![Option 1](uncommon-high-schools/20261103_NWK-LPHS_0069.jpg)
+
+- MediaValet ID: dd0824a3-010b-44de-b025-31826658bf83
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two Lincoln Park High School students in the gym, smiling at the camera, November 2026.
+
+### Option 2: 20261103_NWK-LPHS_0488
+
+![Option 2](uncommon-high-schools/20261103_NWK-LPHS_0488.jpg)
+
+- MediaValet ID: fc17a286-232a-46ed-b4a3-4ad5513d3714
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A Lincoln Park High School student smiling at her desk, November 2026.
+
+### Option 3: 20261103_NWK-LPHS_0338
+
+![Option 3](uncommon-high-schools/20261103_NWK-LPHS_0338.jpg)
+
+- MediaValet ID: 60fd1c95-8f7b-423b-a510-f5607bad3d65
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Lincoln Park High School students giving thumbs up at the lockers, November 2026.
+
+### Option 4: 20261103_NWK-LPHS_0061
+
+![Option 4](uncommon-high-schools/20261103_NWK-LPHS_0061.jpg)
+
+- MediaValet ID: a45e9552-2d2a-4c24-8055-ee1b4b96dcb5
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two Lincoln Park High School students at a cafeteria table, grinning, November 2026.
+
+### Option 5: 20251204_NWK_LPHS_1217
+
+![Option 5](uncommon-high-schools/20251204_NWK_LPHS_1217.jpg)
+
+- MediaValet ID: c89a80ba-1623-4363-abea-bd5361f2e60b
+- Shot December 4, 2025. NSA LPHS - Lincoln Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Lincoln Park High School students in the hallway, December 2025.
+
+---
+
+
+## North Star Academy Washington Park High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of North Star Academy Washington Park High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: NSA WPHS - Washington Park High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20251002_NWK_WPHS_7-11_0405
+
+![Option 1](uncommon-high-schools/20251002_NWK_WPHS_7-11_0405.jpg)
+
+- MediaValet ID: 01982792-7575-4699-a83c-d10b25f8cc7d
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Four Washington Park High School students in the gym, arms around each other, October 2025. From the Newark Enrollment Final Selects.
+
+### Option 2: 20251002_NWK_WPHS_7-11_0254
+
+![Option 2](uncommon-high-schools/20251002_NWK_WPHS_7-11_0254.jpg)
+
+- MediaValet ID: d7a1ac6a-f3b9-4d3d-9e5a-c09aaa3579e7
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Three Washington Park High School students, arms crossed and smiling, under the North Star sign, October 2025.
+
+### Option 3: 20251002_NWK_WPHS_7-11_0931
+
+![Option 3](uncommon-high-schools/20251002_NWK_WPHS_7-11_0931.jpg)
+
+- MediaValet ID: 4714ebb4-9d86-442f-ad13-0b0d1f6933a9
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: A Washington Park High School student giving a thumbs up at his laptop, October 2025.
+
+### Option 4: 20251002_NWK_WPHS_7-11_0215
+
+![Option 4](uncommon-high-schools/20251002_NWK_WPHS_7-11_0215.jpg)
+
+- MediaValet ID: b1d77b3f-df4b-4466-8fd1-805b055ede73
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Washington Park High School students around a cafeteria table flashing peace signs, October 2025.
+
+### Option 5: 20251002_NWK_WPHS_7-11_1088
+
+![Option 5](uncommon-high-schools/20251002_NWK_WPHS_7-11_1088.jpg)
+
+- MediaValet ID: 5a4ff670-2535-4656-ade9-642187d51e2c
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Two Washington Park High School students smiling in the hallway, October 2025.
+
+---
+
+
+## Uncommon Charter High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of Uncommon Charter High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: UCHS - Uncommon Charter High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20261006_7-2_UCHS-BROOKLY_0265
+
+![Option 1](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0265.jpg)
+
+- MediaValet ID: 718acf45-be4d-43cc-afcc-e52b8127e66b
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Charter High School students at the red lockers, smiling, October 2026.
+
+### Option 2: 20261006_7-2_UCHS-BROOKLY_0168
+
+![Option 2](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0168.jpg)
+
+- MediaValet ID: 30c26f98-6e19-4bbe-8a90-33321a06ee26
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Charter High School students at their desks, one with a peace sign, October 2026.
+
+### Option 3: 20261006_7-2_UCHS-BROOKLY_0393
+
+![Option 3](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0393.jpg)
+
+- MediaValet ID: 13e457e6-95f7-4967-80e0-955ac13465f9
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Charter High School students at a desk, one giving a peace sign, October 2026.
+
+### Option 4: 20261006_7-2_UCHS-BROOKLY_0267
+
+![Option 4](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0267.jpg)
+
+- MediaValet ID: c50c6aa2-38ea-40ce-b4da-924e52223676
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Charter High School students walking the red-locker hallway, October 2026.
+
+### Option 5: 20261006_7-2_UCHS-BROOKLY_0162
+
+![Option 5](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0162.jpg)
+
+- MediaValet ID: bcf89793-afd0-4df1-bf05-bc99c3e1e2af
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Charter High School students at a desk smiling at the camera, October 2026.
+
+---
+
+
+## Uncommon Collegiate Charter High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of Uncommon Collegiate Charter High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: UCC - Uncommon Collegiate Charter High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20261013_UCC_0490
+
+![Option 1](uncommon-high-schools/20261013_UCC_0490.jpg)
+
+- MediaValet ID: 12e5b3c1-0ceb-4650-8986-3eb4ff682256
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Uncommon Collegiate students in the hallway, thumbs up, October 2026.
+
+### Option 2: 20261013_UCC_0349
+
+![Option 2](uncommon-high-schools/20261013_UCC_0349.jpg)
+
+- MediaValet ID: b4858bed-2bec-48e6-8af4-a0575fa1facf
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Uncommon Collegiate students with peace signs in class, October 2026.
+
+### Option 3: 20261013_UCC_0091
+
+![Option 3](uncommon-high-schools/20261013_UCC_0091.jpg)
+
+- MediaValet ID: ab945fc1-0063-4b25-a741-c08de32ea720
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Collegiate students in the hallway, one with a thumbs up, October 2026.
+
+### Option 4: 20261013_UCC_0352
+
+![Option 4](uncommon-high-schools/20261013_UCC_0352.jpg)
+
+- MediaValet ID: 9e3b5a18-da66-43a7-8439-d545a51bf7f7
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Collegiate students at the blue lockers, grinning, October 2026.
+
+### Option 5: 20261013_UCC_0286
+
+![Option 5](uncommon-high-schools/20261013_UCC_0286.jpg)
+
+- MediaValet ID: 2bfa3a51-8330-4aaa-a4d7-fc3a3bfada9f
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Collegiate students giving thumbs up at the lockers, October 2026.
+
+---
+
+
+## Uncommon Leadership Charter High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of Uncommon Leadership Charter High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: ULC - Uncommon Leadership Charter High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20260527_SSD_ULC_JoshStrauss_0090
+
+![Option 1](uncommon-high-schools/20260527_SSD_ULC_JoshStrauss_0090.jpg)
+
+- MediaValet ID: bd704659-dc7f-4362-929d-142e61eec8a6
+- Shot May 27, 2026. ULC - Uncommon Leadership Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Uncommon Leadership seniors with college shirts and flags on Senior Signing Day, May 2026. The library holds few recent Uncommon Leadership photos; this is the liveliest.
+
+### Option 2: NYC_ULCHS_20241008_7-11_IGNOTZ_0585
+
+![Option 2](uncommon-high-schools/NYC_ULCHS_20241008_7-11_IGNOTZ_0585.jpg)
+
+- MediaValet ID: 647572a3-b6ac-4f6c-8de2-aab65bef5dd2
+- Shot October 8, 2024. ULC - Uncommon Leadership Charter High School, NYC, high school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Uncommon Leadership students at the lockers smiling at the camera, October 2024. Offered because the school has little from 2025 or 2026.
+
+### Option 3: NYC_ULCHS_20241008_7-11_IGNOTZ_0583
+
+![Option 3](uncommon-high-schools/NYC_ULCHS_20241008_7-11_IGNOTZ_0583.jpg)
+
+- MediaValet ID: 6a6fde8e-25a5-4a92-b3e3-934188556273
+- Shot October 8, 2024. ULC - Uncommon Leadership Charter High School, NYC, high school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Three Uncommon Leadership students in the hallway, thumbs up, October 2024. Same shoot as the option above.
+
+### Option 4: 20260527_SSD_ULC_JoshStrauss_2329
+
+![Option 4](uncommon-high-schools/20260527_SSD_ULC_JoshStrauss_2329.jpg)
+
+- MediaValet ID: 187db24c-8d94-4b15-806a-e2f6314e0c33
+- Shot May 27, 2026. ULC - Uncommon Leadership Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Uncommon Leadership seniors outside on Senior Signing Day, May 2026.
+
+### Option 5: 20260527_SSD_ULC_JoshStrauss_2342
+
+![Option 5](uncommon-high-schools/20260527_SSD_ULC_JoshStrauss_2342.jpg)
+
+- MediaValet ID: 3534e401-d043-4388-9c41-760596ec3118
+- Shot May 27, 2026. ULC - Uncommon Leadership Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Uncommon Leadership seniors on the steps on Senior Signing Day, May 2026.
+
+---
+
+
+## Uncommon Preparatory Charter High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of Uncommon Preparatory Charter High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: UPC - Uncommon Prep Charter High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20261013_UPCHS_NYC_0077
+
+![Option 1](uncommon-high-schools/20261013_UPCHS_NYC_0077.jpg)
+
+- MediaValet ID: d6f4d298-8051-4ee4-b66f-81af431850f6
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A group of Uncommon Prep students walking the hallway toward the camera, October 2026.
+
+### Option 2: 20261013_UPCHS_NYC_0917
+
+![Option 2](uncommon-high-schools/20261013_UPCHS_NYC_0917.jpg)
+
+- MediaValet ID: de670b68-3c6e-44db-bc55-733ee3caf5f4
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Three Uncommon Prep students in the hallway smiling at the camera, October 2026.
+
+### Option 3: 20261013_UPCHS_NYC_0437
+
+![Option 3](uncommon-high-schools/20261013_UPCHS_NYC_0437.jpg)
+
+- MediaValet ID: d22cab24-f0b4-4c8c-a1be-62749f6d3e5e
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: An Uncommon Prep student at her desk smiling at the camera, October 2026.
+
+### Option 4: 20251021_BROOKLYN_UPC_396-2
+
+![Option 4](uncommon-high-schools/20251021_BROOKLYN_UPC_396-2.jpg)
+
+- MediaValet ID: 26af853f-a3e6-4aee-9cd0-5e036625ff52
+- Shot October 21, 2025. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Prep students giving thumbs up in the hallway, October 2025.
+
+### Option 5: 20251021_BROOKLYN_UPC_188-2
+
+![Option 5](uncommon-high-schools/20251021_BROOKLYN_UPC_188-2.jpg)
+
+- MediaValet ID: 8ed9b29f-542d-4e57-b882-bd49251759b7
+- Shot October 21, 2025. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Four Uncommon Prep students at the blue lockers, smiling, October 2025.
+
+---
+
+
+## Rochester Prep High School (proposed December 3, 2026)
+
+**What the copy says.** "Find a High School Near You. Explore our nine free public high schools across five regions and find the right place for your child to pursue their ambitions." Regional tabs Boston, Camden, Newark, New York City, Rochester; a card per school with name and address, View School and Schedule a Tour.
+
+**What the slot is.** A landscape photo across the top of each school card; the design shows building fronts, which Anthony's rule 8 replaces with people.
+
+**What the photo has to do.** Students of Rochester Prep High School, happy and facing the camera, in a scene that reads at card size.
+
+**Searches run (Smart Image Search, landscape):** "high school students smiling at the camera", narrowed with the filter School Name: RPHS - Rochester Prep High School. The first 50 results read on a contact sheet, 2024 to 2026 first; the five picks' records read and previews judged at full size. Photos already proposed in another section of this page were not reused.
+
+### Option 1: 20251021_ROC_RPHS_7-11_0230
+
+![Option 1](uncommon-high-schools/20251021_ROC_RPHS_7-11_0230.jpg)
+
+- MediaValet ID: d83537c8-442d-4a9b-8c14-26750a7f7350
+- Shot October 21, 2025. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Rochester Prep students outside the school entrance, October 2025. From the Rochester Enrollment Final Selects.
+
+### Option 2: 20261109_7-1_RPHS_ROC_0779
+
+![Option 2](uncommon-high-schools/20261109_7-1_RPHS_ROC_0779.jpg)
+
+- MediaValet ID: dde57462-bf72-4406-bfca-8875e3392b12
+- Shot November 9, 2026. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two Rochester Prep students at laptops smiling at the camera, November 2026.
+
+### Option 3: 20261109_7-1_RPHS_ROC_0526
+
+![Option 3](uncommon-high-schools/20261109_7-1_RPHS_ROC_0526.jpg)
+
+- MediaValet ID: 7e789124-49a0-49f6-a0f3-11451d8ad165
+- Shot November 9, 2026. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A group of Rochester Prep students outside the school, November 2026.
+
+### Option 4: 20251021_ROC_RPHS_7-11_0152
+
+![Option 4](uncommon-high-schools/20251021_ROC_RPHS_7-11_0152.jpg)
+
+- MediaValet ID: ba2b5b3d-8803-459b-af74-53fa8911f59e
+- Shot October 21, 2025. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Rochester Prep students in front of the college pennant wall, thumbs up, October 2025.
+
+### Option 5: 20261109_7-1_RPHS_ROC_0839
+
+![Option 5](uncommon-high-schools/20261109_7-1_RPHS_ROC_0839.jpg)
+
+- MediaValet ID: 903a57ab-d49b-408e-b9b6-a72e3b916f93
+- Shot November 9, 2026. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Three Rochester Prep students in front of the school mural, November 2026.
+
+---
+
+
 ## A Day in High School (proposed December 3, 2026)
 
 **What the copy says.** "This Is Where Ambition Takes Shape. There's an unmistakable energy in a school where students know their goals matter. At Uncommon, they find teachers who take their ambitions seriously and a community that challenges them to make every day count." Button Explore the Student Experience.
