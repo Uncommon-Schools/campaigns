@@ -6,7 +6,7 @@ How the options are chosen: the rules and method in `GUIDE.md`. Read first: Lind
 
 Working collection in MediaValet: "Website Redesign - Uncommon Elementary Schools" (exists; the Hero options below are being added). Portal: not yet created.
 
-Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (7, in the collection); A Day in Elementary School proposed (7, in the collection); Enroll in Elementary School in progress.
+Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (7, in the collection); A Day in Elementary School proposed (8, in the collection); Enroll in Elementary School in progress.
 
 ## The page's photo blocks
 
@@ -189,7 +189,7 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 
 **What the photo has to do.** Show a slice of the school day a parent can picture: morning meeting on the carpet, a small reading group, a lesson with hands up, lunch with friends. Energy and joy; several children; a teacher where the scene has one. Landscape, the faces right of centre or in the upper half.
 
-**Searches run (Smart Image Search, landscape):** "elementary students sitting on the carpet for morning meeting with their teacher"; "small group reading lesson with young students and teacher at a table"; "elementary students laughing together at lunch or recess"; "young students working together on a hands-on activity in class"; plus the four Enrollment Final Selects collections. About 450 results looked at as thumbnails; 34 records read; 27 judged at full size. The options run through a day: morning meeting, reading lesson, hands up, lunch.
+**Searches run (Smart Image Search, landscape):** "elementary students sitting on the carpet for morning meeting with their teacher"; "small group reading lesson with young students and teacher at a table"; "elementary students laughing together at lunch or recess"; "young students working together on a hands-on activity in class"; plus the four Enrollment Final Selects collections. About 450 results looked at as thumbnails; 43 records read; 36 judged at full size. The options run through a day: morning meeting, reading lesson, hands up, lunch.
 
 ### Option 1: 20261102_NWK-LES_0448
 
@@ -247,7 +247,15 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 - Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
 - Why: A small reading group at the kidney table, the teacher laughing with the picture book open, the boy on the left beaming at the camera. "Sharing a proud moment with their teacher" in one frame. The teacher sits right of centre.
 
-**Also looked at, not proposed.** 20261117_7-11_CPMES-CAM_0806 (Camden, two children at a Connect Four board: added here if it holds up at full size, to give the section a Camden entry). 20261104_NYC_UCES_0696 (Canarsie, a reading group smiling at the book: the teacher's back is to the camera). 20261116_7-11_CAM_CPCES_0946 and _0994, 20261029_NWK-WPES_0466 (teachers reading to a class: the children's backs are to the camera). 20251217_NWK_LES_0290 and _0281 (Liberty, a reading group with hands up: good, weaker than Option 7 from the same school). 20261028_7-11_IPES_NWK_0199 and _0205 (Independence Park, children with backpacks grinning: held for Enroll). 20261022_UBWE_0102, 20261028_7-11_IPES_NWK_0318, 20251014_BROOKLYN_UCHE_316-2 (carpet scenes where no child looks up). 20261102_NWK-LES_0112 and 20261029_NWK-WPES_0113 (lunch, thumbs up: faces turned). RETOUCHED_20251022_ROC_RPSJC–ES_7-11-360 (a boy grinning at a laptop; a single child, less of a day). The 2024 Ignotz gym assemblies at Bed-Stuy West and Brownsville South (serious faces).
+### Option 8: 20261116_7-11_CAM_CPCES_0899
+
+![Option 8](uncommon-elementary-schools/20261116_7-11_CAM_CPCES_0899.jpg)
+
+- MediaValet ID: eda29e59-b107-47e5-8ef1-b3367690efd1
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A boy at his desk with a shy smile at the camera while arms shoot up all around him, the lesson's energy framed by his classmates' hands. The Camden entry for the section; he sits centre right.
+
+**Also looked at, not proposed.** 20261117_7-11_CPMES-CAM_0806 (Camden, two children at a Connect Four board: both look down, neither smiles). 20261027_12-4-VES-NWK_2193 and 20261029_7-11_UBWE_NYC_0708 (Vailsburg and Bed-Stuy West, a girl with her hand up: good, close to Options 5 and 8). 20261105_7-11_RPACES-ROC_0628 (Rochester, a girl in glasses with her hand up, teacher out of frame). 20261104_NYC_UCES_0696 (Canarsie, a reading group smiling at the book: the teacher's back is to the camera). 20261116_7-11_CAM_CPCES_0946 and _0994, 20261029_NWK-WPES_0466 (teachers reading to a class: the children's backs are to the camera). 20251217_NWK_LES_0290 and _0281 (Liberty, a reading group with hands up: good, weaker than Option 7 from the same school). 20261028_7-11_IPES_NWK_0199 and _0205 (Independence Park, children with backpacks grinning: held for Enroll). 20261022_UBWE_0102, 20261028_7-11_IPES_NWK_0318, 20251014_BROOKLYN_UCHE_316-2 (carpet scenes where no child looks up). 20261102_NWK-LES_0112 and 20261029_NWK-WPES_0113 (lunch, thumbs up: faces turned). RETOUCHED_20251022_ROC_RPSJC–ES_7-11-360 (a boy grinning at a laptop; a single child, less of a day). The 2024 Ignotz gym assemblies at Bed-Stuy West and Brownsville South (serious faces).
 
 ---
 
