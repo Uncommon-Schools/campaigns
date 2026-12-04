@@ -8,7 +8,7 @@ Catalog of the photos proposed for each photo section of the Why Uncommon page (
 
 **Shoot dates** come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies carry no school, region or date in their records; those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Why Uncommon" (created December 3, 2026; every option below is in it). Portal: "Website Redesign - Why Uncommon", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-WhyUncommon, duplicated from the Homepage portal on December 3, 2026 (same settings: downloads on, access key required, the Homepage's key carried over), twelve sections, one per photo section of the copy, published December 3 with all 82 options (D-122). Every section was read back against this catalog before Publish: 82 in the portal, 82 here, none misfiled.
+Working collection in MediaValet: "Website Redesign - Why Uncommon" (created December 3, 2026; every option below is in it). Portal: "Website Redesign - Why Uncommon", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-WhyUncommon, duplicated from the Homepage portal on December 3, 2026 (same settings: downloads on, access key required, the Homepage's key carried over), twelve sections, one per photo section of the copy, published December 3 with all 82 options (D-125). Every section was read back against this catalog before Publish: 82 in the portal, 82 here, none misfiled.
 
 **Release status.** Most records show Media Release Status as "Not Yet Reported" or blank. No Rejected photo is proposed; the catalog does not filter on the rest (rule 17).
 
