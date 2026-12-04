@@ -741,3 +741,377 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: 9b08bb0c-02d4-4b17-88d7-6f4de491d089
 - Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 3163 x 4742, portrait. Release status: blank.
 - Why: A Vailsburg Middle student in glasses holding up an orange paperback, mid-page. Portrait; the reader absorbed.
+
+## Culture 05: Beyond The Final Bell (proposed December 4, 2026)
+
+**What the copy says.** "Beyond The Final Bell. Whether they're rehearsing for a performance or competing alongside teammates, students make friendships and discover talents beyond their academic studies."
+
+**What the slot is.** The fifth card.
+
+**What the photo has to do.** After-school life: a rehearsal or a team moment, friends together, faces showing it.
+
+**Where the options came from.** Smart Image Search: "students rehearsing a performance on stage after school"; "school sports team huddle with teammates smiling". About 200 results read as thumbnails; 8 records read and judged at full size. Two frames of the same rehearsal are kept because they read differently (one mid-leap, one calm).
+
+### Option 1: 20261029_7-11_UBWE_NYC_1023
+
+![Option 1](student-experience/20261029_7-11_UBWE_NYC_1023.jpg)
+
+- MediaValet ID: cd40611c-fc09-4ac5-a7cd-ae2995edcd81
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Bed-Stuy West class mid-rehearsal on the auditorium stage, arms flung up and singing out, their teacher leading. "Rehearsing for a performance", exactly.
+
+### Option 2: 20261008_RPHS-girlssoccer_BOSTON_0131
+
+![Option 2](student-experience/20261008_RPHS-girlssoccer_BOSTON_0131.jpg)
+
+- MediaValet ID: d78829b3-d1f2-4aaf-b54c-0936d4586d24
+- Shot October 8, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Two Roxbury Prep soccer players arm in arm at golden hour, laughing at the camera in their blue kits. "Competing alongside teammates" and the friendship the copy promises; Boston.
+
+### Option 3: 20261008_RPHS-girlssoccer_BOSTON_0129
+
+![Option 3](student-experience/20261008_RPHS-girlssoccer_BOSTON_0129.jpg)
+
+- MediaValet ID: ea7c1275-c000-4ba9-99eb-89514aa50f51
+- Shot October 8, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: The same two players full-length on the pitch, the field and team behind them. A wider crop of the same friendship.
+
+### Option 4: 20261110_12-4_RPSJCMS-ROC_0739
+
+![Option 4](student-experience/20261110_12-4_RPSJCMS-ROC_0739.jpg)
+
+- MediaValet ID: bdb18a81-3707-4d11-bba8-253534cec039
+- Shot November 10, 2026. RPSJC-MS - Rochester Prep St. Jacob Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A dozen Rochester Prep middle schoolers crowding into the frame with basketballs and peace signs, every face grinning. The after-school crowd; Rochester.
+
+### Option 5: 20261027_NYC_UEGM_0310
+
+![Option 5](student-experience/20261027_NYC_UEGM_0310.jpg)
+
+- MediaValet ID: 0b55f6f8-430d-4c4a-bbfd-90327e30754a
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Excellence Girls students dancing together in the gym, arms up, mid-move. Dance, in motion, after the bell.
+
+### Option 6: 20261029_7-11_UBWE_NYC_1020
+
+![Option 6](student-experience/20261029_7-11_UBWE_NYC_1020.jpg)
+
+- MediaValet ID: 6ac9208f-a437-4c7a-987d-93b1828e25fb
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Bed-Stuy West rehearsal in a calmer beat, the children in line watching their teacher. The quiet version of Option 1.
+
+## Culture 06: Families Are Part Of Our Community (proposed December 4, 2026)
+
+**What the copy says.** "Families Are Part Of Our Community. Our teachers share progress and celebrate milestones with families, building relationships that help us work together toward each child's success."
+
+**What the slot is.** The sixth card.
+
+**What the photo has to do.** A teacher and a family member together, or families at a school celebration, warm and smiling.
+
+**Where the options came from.** Smart Image Search: "teacher talking with a parent at a family conference or school event smiling"; "families and teachers together at a school celebration". About 200 results read as thumbnails; 7 records read, two dropped (a photo of the North Star ribbon cutting that is a line-up of adults, and one where no family member is in frame); 5 judged at full size. Family scenes are thin in the library; these are the ones that show a parent or grandparent with the school.
+
+### Option 1: 20251014_BROOKLYN_UCHE_149-2
+
+![Option 1](student-experience/20251014_BROOKLYN_UCHE_149-2.jpg)
+
+- MediaValet ID: 28a8c914-6e30-44c9-a3c9-cca0c4344d36
+- Shot October 14, 2025. UCHE - Uncommon Crown Heights Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A grandmother in a yellow cardigan on the gym floor with the children, a teacher crouched beside her, both smiling at a small girl. Family inside the school day; a retouched 2025 select.
+
+### Option 2: 20260908_Uncommon-IPES_0220
+
+![Option 2](student-experience/20260908_Uncommon-IPES_0220.jpg)
+
+- MediaValet ID: 0b19385c-8909-4402-9069-215eac2d6a45
+- Shot September 8, 2026. School and region not in the record (a retouched copy); the file name gives them. 5196 x 3464, landscape. Release status: blank.
+- Why: A teacher with a name tag crouching to greet children, another staff member smiling behind, at an Independence Park family event in September 2026. Warm and open.
+
+### Option 3: 20261027_NYC_UEGM_0155
+
+![Option 3](student-experience/20261027_NYC_UEGM_0155.jpg)
+
+- MediaValet ID: 81752584-4bda-43c7-a6bc-5a0716becbbd
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: An Excellence Girls staff member with a clipboard smiling as a parent and student arrive at the door. The copy's "share progress with families", at the threshold.
+
+### Option 4: 20260527_UCC_SSD_0377
+
+![Option 4](student-experience/20260527_UCC_SSD_0377.jpg)
+
+- MediaValet ID: 82278380-758a-43a0-b5e9-05d5294cd3e2
+- Shot May 27, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: Families on their feet cheering at a signing day, a toddler held up in the middle of the crowd. "Celebrate milestones with families", in one frame.
+
+### Option 5: 20261117_7-11_CPMES-CAM_0387
+
+![Option 5](student-experience/20261117_7-11_CPMES-CAM_0387.jpg)
+
+- MediaValet ID: 793bb578-da73-4a34-ac8c-5bca78a7a280
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep staff member seated on the gym floor talking with three small boys, one answering with his hands. Adult and children at eye level; Camden.
+
+## Extracurriculars: Athletics (proposed December 4, 2026)
+
+**What the copy says.** "Play With Purpose. From intramural sports to state championship competition, Uncommon athletes develop their skills, discover the value of teamwork and experience the pride of representing their school." Sports named: Basketball, Soccer, Football, Volleyball, Baseball, Track & Field, Bowling, Cheerleading.
+
+**What the slot is.** One wide photo in the Athletics tab.
+
+**What the photo has to do.** Uncommon athletes in school colours mid-game or celebrating as a team, faces visible. Several sports across the options.
+
+**Where the options came from.** Smart Image Search: "high school basketball game players in action in the gym"; "girls volleyball team playing a match in the school gym"; "track and field athletes running at a meet"; "football team in uniform celebrating on the field"; "cheerleading squad performing a routine". About 250 results read as thumbnails; 12 records read and judged at full size. Volleyball, soccer, basketball, cheerleading and track are covered; the library has no recent football, baseball or bowling photo of Uncommon students.
+
+### Option 1: 20261007_RPHS-volleyball_BOSTON_0048
+
+![Option 1](student-experience/20261007_RPHS-volleyball_BOSTON_0048.jpg)
+
+- MediaValet ID: 7d32a219-c2f4-479a-b1b3-7ae1cbeb2003
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: The Roxbury Prep volleyball team in a huddle, hands in, one player grinning at the camera. "Teamwork" and "pride of representing their school" in one; Boston.
+
+### Option 2: 20261007_RPHS-volleyball_BOSTON_0095
+
+![Option 2](student-experience/20261007_RPHS-volleyball_BOSTON_0095.jpg)
+
+- MediaValet ID: 1585a61b-b335-420b-92b8-aba582003f5d
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: The same team in play, ball in the air over the net. Game action for the tab's wide slot.
+
+### Option 3: 20261105_NYC_UEBM_0488
+
+![Option 3](student-experience/20261105_NYC_UEBM_0488.jpg)
+
+- MediaValet ID: 93c65fd9-e99d-42ad-9263-2d5921eefb9a
+- Shot November 5, 2026. UEBM - Uncommon Excellence Boys Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Excellence Boys middle schoolers in a basketball drill, the ball mid-air. The younger end of athletics; NYC.
+
+### Option 4: 20261105_NYC_UEBM_0482
+
+![Option 4](student-experience/20261105_NYC_UEBM_0482.jpg)
+
+- MediaValet ID: 91309291-2504-47df-b548-dcfc96c9cc3c
+- Shot November 5, 2026. UEBM - Uncommon Excellence Boys Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Two Excellence Boys players dribbling toward the camera under the Jackie Robinson quote on the gym wall. A second basketball frame.
+
+### Option 5: 20260129_RPHS__Cheer-Groups_0133
+
+![Option 5](student-experience/20260129_RPHS__Cheer-Groups_0133.jpg)
+
+- MediaValet ID: ef74c767-9a7f-4857-9b42-70476c798e59
+- Shot January 29, 2026. School and region not in the record (a retouched copy); the file name gives them. 4742 x 3163, landscape. Release status: blank.
+- Why: Three Roxbury Prep cheerleaders with pom-poms, beaming at the camera. Cheerleading, named in the copy's list; the brightest smiles in the set.
+
+### Option 6: 20261013_UCC_0294
+
+![Option 6](student-experience/20261013_UCC_0294.jpg)
+
+- MediaValet ID: 20ef436e-c8f4-4dd0-9a00-63c35376a315
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: The Uncommon Collegiate cheer squad lined up in the hallway in full uniform, pom-poms raised. The whole squad; NYC.
+
+### Option 7: _retouched_20260312_CAMDEN_CPHS_0639
+
+![Option 7](student-experience/_retouched_20260312_CAMDEN_CPHS_0639.jpg)
+
+- MediaValet ID: 11ec7d79-f9d7-41d2-a397-e7bf6f051457
+- Shot March 12, 2026. School and region not in the record (a retouched copy); the file name gives them. 4742 x 3163, landscape. Release status: Approved, Approved for External Use: Yes.
+- Why: A Camden Prep athlete clearing a hurdle on the track, fist clenched, under a blue sky. Track and field; Approved for external use; Camden.
+
+### Option 8: 20261008_RPHS-girlssoccer_BOSTON_0191
+
+![Option 8](student-experience/20261008_RPHS-girlssoccer_BOSTON_0191.jpg)
+
+- MediaValet ID: 8c05c17b-81d1-4d4a-bcb3-d5bebbbe7946
+- Shot October 8, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Roxbury Prep soccer players in a sideline huddle, two of them smiling at the camera. Soccer, named in the copy.
+
+### Option 9: 20251021_ROC_RPHS_7-11_0754
+
+![Option 9](student-experience/20251021_ROC_RPHS_7-11_0754.jpg)
+
+- MediaValet ID: ddd25cd3-65e6-4ee2-89d7-9e316f1d0fba
+- Shot October 21, 2025. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Rochester Prep High students in a pickup game on the home court, bleachers behind. Rochester.
+
+Not proposed after judging at full size: 20261007_RPHS-volleyball_BOSTON_0077 (every player faces away), 20261008_RPHS-girlssoccer_BOSTON_0108 (the player is small in the frame and shading her eyes), 20261013_UPCHS_NYC_0583 (faces turned away).
+
+## Extracurriculars: Arts (proposed December 4, 2026)
+
+**What the copy says.** "Find Your Creative Voice. Take the stage in a musical, bring an original artistic vision to life or find your rhythm on a step team." Arts named: Visual Arts, Music, Musical Theater, Dance, Step, Photography, Film & Video Production.
+
+**What the slot is.** One wide photo in the Arts tab.
+
+**What the photo has to do.** Students on stage, stepping, playing music or making art, in the act and enjoying it. Several arts across the options.
+
+**Where the options came from.** Smart Image Search: "students dancing in a step team performance"; "students singing in a choir or school musical on stage"; "student playing drums or guitar in a music class"; "students doing visual art with paint and brushes". About 200 results read as thumbnails; 12 records read and judged at full size. Step, musical theatre, dance, music and visual art are covered.
+
+### Option 1: 20260814_Uncommon-OneBK_0797
+
+![Option 1](student-experience/20260814_Uncommon-OneBK_0797.jpg)
+
+- MediaValet ID: 8da5c18e-f5db-4909-a155-91bfdcfd92d2
+- Shot August 14, 2026. School and region not in the record (a retouched copy); the file name gives them. 4743 x 3162, landscape. Release status: blank.
+- Why: The One Brooklyn step team mid-stomp on stage under the lights at the 30 Years of Impact kickoff, August 2026. "Find your rhythm on a step team", as the copy says.
+
+### Option 2: 20251216_NWK_FES_1772
+
+![Option 2](student-experience/20251216_NWK_FES_1772.jpg)
+
+- MediaValet ID: ff65457e-8a70-4497-8172-80a99a3028c9
+- Shot December 16, 2025. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Fairmount Elementary cast in bright hats, arms up, singing on the gym stage. "Take the stage in a musical"; Newark.
+
+### Option 3: 20261027_NYC_UEGM_0306
+
+![Option 3](student-experience/20261027_NYC_UEGM_0306.jpg)
+
+- MediaValet ID: cc2b64e8-f33f-4fd7-a0f9-e08ec333fd45
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Excellence Girls students in a dance class in the gym, one leaping, braids flying. Dance, in motion.
+
+### Option 4: 20251215_NWK_CHMS_1300
+
+![Option 4](student-experience/20251215_NWK_CHMS_1300.jpg)
+
+- MediaValet ID: 23583ca8-af8b-4544-885b-cdcdef3ad890
+- Shot December 15, 2025. NSA CHMS - Clinton Hill Middle, Newark, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Clinton Hill Middle students singing with their hands up in front of a blue curtain, the girl in front in full voice. A second musical-theatre frame.
+
+### Option 5: 20261027_12-4-VES-NWK_1231
+
+![Option 5](student-experience/20261027_12-4-VES-NWK_1231.jpg)
+
+- MediaValet ID: ff390e34-a2dd-4079-b28d-85d252bb3123
+- Shot October 27, 2026. NSA VES - Vailsburg Elementary, Newark, elementary school. 3163 x 4742, portrait. Release status: blank.
+- Why: A Vailsburg Elementary girl at a drum, beaming at the camera. Music; portrait.
+
+### Option 6: 20261013_UPCHS_NYC_1065
+
+![Option 6](student-experience/20261013_UPCHS_NYC_1065.jpg)
+
+- MediaValet ID: 791e8785-81d1-406f-907b-5d3b82af2442
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 3162 x 4743, portrait. Release status: blank.
+- Why: An Uncommon Prep high schooler on a marching set of tenor drums, sticks up. Music at the high school end; portrait.
+
+### Option 7: 20261104_NYC_UCES_0314
+
+![Option 7](student-experience/20261104_NYC_UCES_0314.jpg)
+
+- MediaValet ID: 9d5b58a8-2d88-44c3-9fef-cb7872e9a3ed
+- Shot November 4, 2026. UCES - Uncommon Canarsie Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Canarsie Elementary girl in an orange apron at the paint table, looking up from her work. Visual arts.
+
+### Option 8: 20261106_7-11_RPBCMS-ROC_0832
+
+![Option 8](student-experience/20261106_7-11_RPBCMS-ROC_0832.jpg)
+
+- MediaValet ID: 2b2c7580-f76d-4235-9471-da545ed0aa99
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep middle schooler painting letters on a plate, concentrating. Visual arts; Rochester.
+
+### Option 9: 20261104_NYC_UCES_0138
+
+![Option 9](student-experience/20261104_NYC_UCES_0138.jpg)
+
+- MediaValet ID: a35bd43c-495a-4266-b93b-a3fd09457d87
+- Shot November 4, 2026. UCES - Uncommon Canarsie Elementary School, NYC, elementary school. 3162 x 4743, portrait. Release status: blank.
+- Why: A Canarsie boy at a djembe in the gym with classmates on other drums behind him. Music class, whole group; portrait.
+
+### Option 10: 20260206_Uncommon_BlackMaleEducators_0315
+
+![Option 10](student-experience/20260206_Uncommon_BlackMaleEducators_0315.jpg)
+
+- MediaValet ID: 9ec94155-5d4f-403a-86cd-4af32746c4af
+- Shot February 6, 2026. School and region not in the record (a retouched copy); the file name gives them. 4742 x 3163, landscape. Release status: blank.
+- Why: A step team taking a bow on stage in black, hands on knees, in front of a wall of student photos. The end of a performance; a second step option.
+
+## Extracurriculars: Clubs (proposed December 4, 2026)
+
+**What the copy says.** "Take Your Interests Further. Debate on a national stage, bring a robot to life or help shape your school community through student government." Clubs named: Debate, Robotics, Chess, Student Government, Gaming & E-Sports, Podcasting, Literary Journals.
+
+**What the slot is.** One wide photo in the Clubs tab.
+
+**What the photo has to do.** Debate, robotics, chess, podcasting: students doing the club's thing, engaged. Several clubs across the options.
+
+**Where the options came from.** Smart Image Search: "students at a debate tournament speaking at a lectern"; "students playing chess in a chess club"; "student government meeting students voting or presenting"; "students recording a podcast with microphones and headphones". About 200 results read as thumbnails; 15 records read and judged at full size. Debate, robotics, chess, student voice and a computer-and-headphones scene (the nearest the library has to podcasting) are covered.
+
+### Option 1: 20261106_7-11_RPBCMS-ROC_0500
+
+![Option 1](student-experience/20261106_7-11_RPBCMS-ROC_0500.jpg)
+
+- MediaValet ID: cbf9427a-f96f-447e-af11-fd9b7d0bf0ed
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep middle schooler speaking at a lectern in front of a ROC banner, classmates listening. "Debate on a national stage" begins here; Rochester.
+
+### Option 2: 20261106_7-11_RPBCMS-ROC_0505
+
+![Option 2](student-experience/20261106_7-11_RPBCMS-ROC_0505.jpg)
+
+- MediaValet ID: f84c0a82-a64d-4b79-bb74-22401de61e2c
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 3163 x 4742, portrait. Release status: blank.
+- Why: The same speaker, closer, hands clasped as she makes her point. Portrait.
+
+### Option 3: 20261013_UPCHS_NYC_0960
+
+![Option 3](student-experience/20261013_UPCHS_NYC_0960.jpg)
+
+- MediaValet ID: 4c14e233-c8ba-4f69-9fc1-0e17e128ee5c
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: Two Uncommon Prep students over a chessboard, the one facing the camera smiling as he waits for the move. Chess, named in the copy.
+
+### Option 4: 20261013_UPCHS_NYC_0965
+
+![Option 4](student-experience/20261013_UPCHS_NYC_0965.jpg)
+
+- MediaValet ID: 20bdf0a7-0b56-4caf-9256-93200c147f41
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 3162 x 4743, portrait. Release status: blank.
+- Why: The same game from the other side, the player with his head in his hands thinking. Portrait; the concentration of the game.
+
+### Option 5: 20261013_UPCHS_NYC_1005
+
+![Option 5](student-experience/20261013_UPCHS_NYC_1005.jpg)
+
+- MediaValet ID: aa6d3427-36c3-46a6-8280-65edc2f70bf0
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 3162 x 4743, portrait. Release status: blank.
+- Why: Three high schoolers in safety glasses wiring a robot. "Bring a robot to life"; portrait.
+
+### Option 6: BK_UCMS_20250924_7-11_1552
+
+![Option 6](student-experience/BK_UCMS_20250924_7-11_1552.jpg)
+
+- MediaValet ID: ab79acb1-e641-4182-9cf0-ebb505ce4aea
+- Shot September 24, 2025. UCMS - Uncommon Canarsie Middle School, NYC, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported.
+- Why: Canarsie Middle students working a circuit on a lab tray, heads together. Robotics and science at the middle school end.
+
+### Option 7: 20250929_NWK_CMS_7-11_0369
+
+![Option 7](student-experience/20250929_NWK_CMS_7-11_0369.jpg)
+
+- MediaValet ID: f8c15f83-be6c-4421-bfe0-b2c4d08f0b91
+- Shot September 29, 2025. NSA CMS - Central Avenue Middle, Newark, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported.
+- Why: A Central Avenue Middle student with a microphone addressing the hall, classmates turned to listen. Student government, a student's voice; Newark.
+
+### Option 8: 20261103_NWK-LPHS_0080
+
+![Option 8](student-experience/20261103_NWK-LPHS_0080.jpg)
+
+- MediaValet ID: 65f651dc-8d59-4d97-bba2-bfe59ad33bf7
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Lincoln Park High student singing or speaking into a handheld mic among classmates. A second student-voice frame.
+
+### Option 9: 20261102_NWK-LES_0878
+
+![Option 9](student-experience/20261102_NWK-LES_0878.jpg)
+
+- MediaValet ID: 4fda2438-fb81-4599-b034-b7523157cc9a
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Liberty Elementary boy in headphones at a laptop, grinning at the camera, classmates in headphones behind. The nearest the library has to podcasting; the youngest club member.
+
+### Option 10: 20261015_UBSE_0678
+
+![Option 10](student-experience/20261015_UBSE_0678.jpg)
+
+- MediaValet ID: 301789b5-abbb-4c9f-bc69-0ff48f7362ad
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Brownsville South students in a circle on the floor in debate vests, one explaining with her hands. A debate club at elementary age; NYC.
+
+Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult's back fills the frame), 20261027_7-11_VMS-NWK_1285 (two adults, no student in focus), 20261029_NWK-WPES_0569 and 20261110_12-4_RPSJCMS-ROC_0837 (headphones scenes with the students looking away).
