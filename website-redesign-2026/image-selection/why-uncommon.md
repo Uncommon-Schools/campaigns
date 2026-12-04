@@ -8,13 +8,13 @@ Catalog of the photos proposed for each photo section of the Why Uncommon page (
 
 **Shoot dates** come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies carry no school, region or date in their records; those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Why Uncommon" (created December 3, 2026; every option below is in it). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
+Working collection in MediaValet: "Website Redesign - Why Uncommon" (created December 3, 2026; every option below is in it). Portal: "Website Redesign - Why Uncommon", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-WhyUncommon, duplicated from the Homepage portal on December 3, 2026 (same settings: downloads on, access key required, the Homepage's key carried over), twelve sections, one per photo section of the copy, published December 3 with all 82 options (D-122). Every section was read back against this catalog before Publish: 82 in the portal, 82 here, none misfiled.
 
 **Release status.** Most records show Media Release Status as "Not Yet Reported" or blank. No Rejected photo is proposed; the catalog does not filter on the rest (rule 17).
 
 **Overlap with the neighbouring pages.** Why Uncommon sits under About beside About Uncommon and Mission, and its Our Impact block repeats the "High Expectations. Proven Results." headline those pages carry. No photo already proposed for About Uncommon, Mission, Our Results, Support Uncommon or the Homepage is proposed here, so the pages will not show the same picture. That is a choice for Anthony to keep or drop.
 
-Status: catalog sent December 3, 2026, awaiting Anthony's prune. Twelve sections, 82 options.
+Status: published December 3, 2026, all twelve sections in the portal, awaiting Anthony's prune in the portal or the collection. Twelve sections, 82 options.
 
 ## The page's photo sections
 
