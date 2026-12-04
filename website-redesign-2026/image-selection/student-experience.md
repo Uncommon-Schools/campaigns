@@ -8,7 +8,7 @@ Catalog of the photos proposed for each photo section of the Student Experience 
 
 **Shoot dates** come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies carry no school, region or date in their records; those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Student Experience" (created December 3, 2026; every option below is in it). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
+Working collection in MediaValet: "Website Redesign - Student Experience" (created December 3, 2026; every option below is in it). Portal: "Website Redesign - Student Experience", made December 4 by duplicating "Website Redesign - Homepage", 21 sections, published at https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-StudentExperience.
 
 **Release status.** Most records show Media Release Status as "Not Yet Reported" or blank. No Rejected photo is proposed; the catalog does not filter on the rest (rule 17).
 
