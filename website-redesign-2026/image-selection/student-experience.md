@@ -1115,3 +1115,365 @@ Not proposed after judging at full size: 20261007_RPHS-volleyball_BOSTON_0077 (e
 - Why: Brownsville South students in a circle on the floor in debate vests, one explaining with her hands. A debate club at elementary age; NYC.
 
 Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult's back fills the frame), 20261027_7-11_VMS-NWK_1285 (two adults, no student in focus), 20261029_NWK-WPES_0569 and 20261110_12-4_RPSJCMS-ROC_0837 (headphones scenes with the students looking away).
+
+## Support 01: Individualized Academic Support (proposed December 4, 2026)
+
+**What the copy says.** "Individualized Academic Support. Through targeted instruction and small-group learning, teachers help students work through challenging concepts, strengthen essential skills and build confidence in their abilities."
+
+**What the slot is.** One of four cards, each with its own photo.
+
+**What the photo has to do.** Small-group instruction at a table, or a teacher beside one student, both engaged and at ease.
+
+**Where the options came from.** Smart Image Search: "teacher working with a small group of students at a kidney table". About 100 results read as thumbnails; 8 records read and judged at full size; one dropped because every face is turned down.
+
+### Option 1: 20261102_NWK-LES_0626
+
+![Option 1](student-experience/20261102_NWK-LES_0626.jpg)
+
+- MediaValet ID: d2148b19-ab44-4c5a-930c-bf643f49c0b8
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Liberty Elementary teacher laughing with four students round a kidney table, worksheets out. "Small-group learning" with every face lit; Newark.
+
+### Option 2: 20251117_BOS_RPC_7-11_0956
+
+![Option 2](student-experience/20251117_BOS_RPC_7-11_0956.jpg)
+
+- MediaValet ID: 8d6e0f55-ce55-4a97-a152-72cf4c812d8c
+- Shot November 17, 2025. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Roxbury Prep teacher at a round table with three middle schoolers, one grinning over his work. Small-group help at the middle school end; Boston.
+
+### Option 3: 20261026_NYC_UWES_0180
+
+![Option 3](student-experience/20261026_NYC_UWES_0180.jpg)
+
+- MediaValet ID: ad451f7b-8a19-43dd-9cc4-065bfa110fbc
+- Shot October 26, 2026. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Williamsburg Elementary teacher leaning in over the table with three students following her finger on the page. The teacher inside the work; NYC.
+
+### Option 4: 20261110_7-11_RPSJCES-ROC_0961
+
+![Option 4](student-experience/20261110_7-11_RPSJCES-ROC_0961.jpg)
+
+- MediaValet ID: 1f1e4e2d-e7fc-4a34-b655-778144637067
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep teacher at the kidney table with five students pointing at their reading packets. Rochester.
+
+### Option 5: 20261021_UBPK_0390
+
+![Option 5](student-experience/20261021_UBPK_0390.jpg)
+
+- MediaValet ID: 7054bd64-f83b-4922-b576-2689daba684b
+- Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, -, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: A Bed-Stuy Pre-K teacher at a round table with four small children, one finger raised mid-answer. The youngest small group.
+
+### Option 6: 20261105_7-11_RPACES-ROC_1306
+
+![Option 6](student-experience/20261105_7-11_RPACES-ROC_1306.jpg)
+
+- MediaValet ID: 48e75af0-9fda-4667-aa30-ad1346418807
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep teacher at a laptop with three students writing on whiteboards. Targeted instruction with the tools in view.
+
+### Option 7: 20261006_7-11_UBNE_BROOKLYN_0518
+
+![Option 7](student-experience/20261006_7-11_UBNE_BROOKLYN_0518.jpg)
+
+- MediaValet ID: ad5ce58d-0f83-49aa-abc4-d8f7880ff486
+- Shot October 6, 2026. UBNE - Uncommon Brownsville North Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A Brownsville North teacher leading a word-sound exercise with six students round the table, hands in motion. The copy's "strengthen essential skills".
+
+## Support 02: Special Education (proposed December 4, 2026)
+
+**What the copy says.** "Special Education. Our special education teams partner with families to provide individualized instruction, accommodations and services, including speech-language and occupational therapy, based on each student's needs."
+
+**What the slot is.** The second card.
+
+**What the photo has to do.** One-on-one instruction with care and dignity; a therapist or specialist with a young student. Nothing that singles a child out.
+
+**Where the options came from.** Smart Image Search: "special education teacher working one on one with a student with care"; "speech therapist or occupational therapist working with a young student". About 150 results read as thumbnails; 8 records read and judged at full size; one dropped because the child faces away. Every option is one adult with one child, at the child's level; nothing singles a child out.
+
+### Option 1: 20261116_7-11_CAM_CPCES_0935
+
+![Option 1](student-experience/20261116_7-11_CAM_CPCES_0935.jpg)
+
+- MediaValet ID: c0f4cc47-b48b-464d-b450-b18a5b0f6ee1
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep teacher high-fiving a girl across her desk, both smiling. One-to-one support that ends in a win; Camden.
+
+### Option 2: 20261102_NWK-LES_0538
+
+![Option 2](student-experience/20261102_NWK-LES_0538.jpg)
+
+- MediaValet ID: a56914a2-ab30-4fab-a401-bced39cbe1f6
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Liberty Elementary teacher laughing beside a boy at his worksheet. Warmth and dignity in one frame; Newark.
+
+### Option 3: 20261104_NYC_UCES_0653
+
+![Option 3](student-experience/20261104_NYC_UCES_0653.jpg)
+
+- MediaValet ID: 333a21fe-51ae-4302-a058-6bbc02262ec4
+- Shot November 4, 2026. UCES - Uncommon Canarsie Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Canarsie teacher in green bending to a boy's writing, both smiling. NYC.
+
+### Option 4: 20261026_7-11_FES_NWK_1146
+
+![Option 4](student-experience/20261026_7-11_FES_NWK_1146.jpg)
+
+- MediaValet ID: db3051ab-009b-4264-ae22-c403f65412d1
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Fairmount teacher sitting close as a girl writes, watching her work. Quiet, patient support.
+
+### Option 5: 20261028_7-11_IPES_NWK_1054
+
+![Option 5](student-experience/20261028_7-11_IPES_NWK_1054.jpg)
+
+- MediaValet ID: 4a7114de-ef19-4a98-b908-beaeec925985
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A teacher kneeling at desk height while a small boy stacks counting cubes. The copy's "occupational therapy" is nearest to this: hands-on, one-to-one.
+
+### Option 6: 20261102_NWK-LES_0720
+
+![Option 6](student-experience/20261102_NWK-LES_0720.jpg)
+
+- MediaValet ID: f2682ce6-8132-4811-abb4-1468c4ee1a8a
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A teacher pointing along a text as a girl reads it. Individualized instruction in the act.
+
+### Option 7: 20261104_7-11_RPJCES-ROC_1153
+
+![Option 7](student-experience/20261104_7-11_RPJCES-ROC_1153.jpg)
+
+- MediaValet ID: 4a192fb2-7ed2-44b9-896f-672a5feb9403
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep teacher at her desk going through a folder with a girl in beaded braids. Rochester.
+
+## Support 03: English Language Learner Support (proposed December 4, 2026)
+
+**What the copy says.** "English Language Learner Support. Specialized educators help students develop their English language skills while supporting their participation and academic achievement in the classroom."
+
+**What the slot is.** The third card.
+
+**What the photo has to do.** A teacher and a student or small group over language work: word cards, reading together, a bilingual wall. The library has no tag for this, so the options are small-group literacy scenes.
+
+**Where the options came from.** Smart Image Search: "English language learner students working with a teacher on vocabulary cards". About 100 results read as thumbnails; 8 records read and judged at full size; one dropped because the students face away. The library has no tag for language support, so these are the word-card and small-group literacy scenes that read as it.
+
+### Option 1: 20261116_7-11_CAM_CPCES_0998
+
+![Option 1](student-experience/20261116_7-11_CAM_CPCES_0998.jpg)
+
+- MediaValet ID: f443f6d5-ca15-4615-b28c-25759b6100be
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep teacher holding up a picture card to a half-circle of children. Vocabulary work, exactly as the copy describes; Camden.
+
+### Option 2: 20260121_NWK_AES_1102
+
+![Option 2](student-experience/20260121_NWK_AES_1102.jpg)
+
+- MediaValet ID: 76bc757a-d1bc-4d78-8a97-d4185f816c78
+- Shot January 21, 2026. NSA AES - Alexander Street Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: An Alexander Street teacher mid-sentence with her hands open, four students round the table under a Vowels board. Language in the room; Newark.
+
+### Option 3: 20251014_BROOKLYN_UCHE_532-2
+
+![Option 3](student-experience/20251014_BROOKLYN_UCHE_532-2.jpg)
+
+- MediaValet ID: ebac096a-7452-4954-ba16-c5e310a0c01d
+- Shot October 14, 2025. UCHE - Uncommon Crown Heights Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A Crown Heights teacher holding up the word card "Sat" to three children on the rug. A retouched 2025 select; word work at the youngest level.
+
+### Option 4: 20261020_UEBE_UEPK_0807
+
+![Option 4](student-experience/20261020_UEBE_UEPK_0807.jpg)
+
+- MediaValet ID: 1f839f44-2899-4a8a-83c4-28660cab064c
+- Shot October 20, 2026. UEBE - Uncommon Excellence Boys Elementary School, UEPK - Uncommon Excellence Pre-K, NYC, pre-k, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: An Excellence Pre-K teacher holding up the letter card "Rr" with letter cards spread across the table and two boys watching. Early literacy support; NYC.
+
+### Option 5: 20261029_NWK-WPES_0534
+
+![Option 5](student-experience/20261029_NWK-WPES_0534.jpg)
+
+- MediaValet ID: ee043cfa-7f1c-436f-a0c3-da293fa75b29
+- Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Two West Side Park teachers at a table with three students and flash cards. Small-group language work with two adults.
+
+### Option 6: 20261029_NWK-WPES_0530
+
+![Option 6](student-experience/20261029_NWK-WPES_0530.jpg)
+
+- MediaValet ID: d660990e-5bf6-4e1b-8016-2fdc5f85e007
+- Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A West Side Park teacher pointing at a card as two students work. The same session, closer.
+
+### Option 7: 20261026_NYC_UWES_0182
+
+![Option 7](student-experience/20261026_NYC_UWES_0182.jpg)
+
+- MediaValet ID: 5a90a690-6102-4e0a-8859-e05cb391e3de
+- Shot October 26, 2026. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 3162 x 4743, portrait. Release status: blank.
+- Why: A Williamsburg teacher bent over a worksheet with two children. Portrait; one-to-one reading support.
+
+## Support 04: Social & Emotional Well-Being (proposed December 4, 2026)
+
+**What the copy says.** "Social & Emotional Well-Being. Our school social workers provide counseling and work closely with families to help students navigate personal challenges, develop healthy relationships and feel supported throughout their school experience."
+
+**What the slot is.** The fourth card.
+
+**What the photo has to do.** A counselor or social worker talking warmly with a student, seated, close, the student at ease.
+
+**Where the options came from.** Smart Image Search: "school social worker or counselor talking warmly with a student in an office". About 100 results read as thumbnails; 8 records read and judged at full size; two dropped because they show two adults and no student.
+
+### Option 1: 20261007_7-4_RPHS_BOSTON_0946
+
+![Option 1](student-experience/20261007_7-4_RPHS_BOSTON_0946.jpg)
+
+- MediaValet ID: 72bfe491-a72c-495f-b394-db89a85b23ff
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Roxbury Prep High student on a couch with her counselor, a teen mental health booklet between them, both smiling. The copy's "counseling", in the room it happens in; Boston.
+
+### Option 2: 20261007_7-4_RPHS_BOSTON_0955
+
+![Option 2](student-experience/20261007_7-4_RPHS_BOSTON_0955.jpg)
+
+- MediaValet ID: 67b2b209-71f5-4e19-8ee9-6e2de82d4493
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: The same pair, the counselor speaking with her hands, the student listening. A second frame of the same conversation.
+
+### Option 3: 20261105_7-11_RPACES-ROC_0839
+
+![Option 3](student-experience/20261105_7-11_RPACES-ROC_0839.jpg)
+
+- MediaValet ID: be8b27fc-10f7-4eac-9179-b7c5b51d3619
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep girl at a table talking with a staff member who smiles across a laptop. Younger, and Rochester.
+
+### Option 4: 20261117_7-11_CPMES-CAM_0229
+
+![Option 4](student-experience/20261117_7-11_CPMES-CAM_0229.jpg)
+
+- MediaValet ID: 6830a5af-9a34-4451-98b3-aeb636e20b74
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep boy at a table beside a staff member in a red hoodie, a parent across from them. "Work closely with families", in one frame; Camden.
+
+### Option 5: 20261104_7-11_RPJCES-ROC_0750
+
+![Option 5](student-experience/20261104_7-11_RPJCES-ROC_0750.jpg)
+
+- MediaValet ID: 0cdb7def-adc8-488c-a025-cc74dcc7597a
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep staff member counting on her fingers with a small boy across a desk, both animated. Support at the child's pace.
+
+### Option 6: 20261104_NYC_UCES_0654
+
+![Option 6](student-experience/20261104_NYC_UCES_0654.jpg)
+
+- MediaValet ID: d1055346-fea7-426e-965f-4dfcc030fad5
+- Shot November 4, 2026. UCES - Uncommon Canarsie Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Canarsie staff member in green at a round table, chin in hand, smiling at a boy as he writes. Calm and close; NYC.
+
+## A Day in the Life (proposed December 4, 2026)
+
+**What the copy says.** "Through Our Students' Eyes. What does it feel like to be an Uncommon student? Step inside our schools and experience the moments that make each day meaningful, from discovering something new in the classroom to spending time with friends."
+
+**What the slot is.** A media gallery or a video's poster frame: several candid moments of one school day.
+
+**What the photo has to do.** Candid, unposed moments across a day: arrival, lunch, recess, friends in the hallway, a field trip, dismissal. Faces visible and happy.
+
+**Where the options came from.** Smart Image Search: "students eating lunch together laughing in the cafeteria"; "students playing at recess on the playground"; "friends walking together after school with backpacks laughing". About 250 results read as thumbnails; 13 records read and judged at full size; one dropped because the students are small in the frame. Six more candidates (friends walking out of school) are being read and may be added.
+
+### Option 1: 20261028_7-11_IPES_NWK_0205
+
+![Option 1](student-experience/20261028_7-11_IPES_NWK_0205.jpg)
+
+- MediaValet ID: 613f44d9-9fd0-4a53-8903-41ee91eb2c32
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: Three small children at the lunch table, all three grinning at the camera. Lunch; Newark.
+
+### Option 2: 20251216_NWK_FES_0228
+
+![Option 2](student-experience/20251216_NWK_FES_0228.jpg)
+
+- MediaValet ID: 4e94040b-a45c-42c2-8828-30a66fa7356d
+- Shot December 16, 2025. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Fairmount girl in beaded braids smiling at the camera over her lunch tray, classmates around her. Lunch, elementary.
+
+### Option 3: 20261005_RPDC_7-3_BOSTON_1677
+
+![Option 3](student-experience/20261005_RPDC_7-3_BOSTON_1677.jpg)
+
+- MediaValet ID: 1adca9eb-19b8-44c4-8e5f-f24444df8ba9
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Three Roxbury Prep middle schoolers flashing peace signs over their trays. Lunch, middle school; Boston.
+
+### Option 4: 20251008_BK_UOHM_7-11_0641
+
+![Option 4](student-experience/20251008_BK_UOHM_7-11_0641.jpg)
+
+- MediaValet ID: 5863561f-d3d2-4138-acaf-6b42cd14025d
+- Shot October 8, 2025. UOHM - Uncommon Ocean Hill Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: Two Ocean Hill middle schoolers chin in hand at lunch, smiling. NYC.
+
+### Option 5: 20250929_NWK_LPHS_12-4_0005
+
+![Option 5](student-experience/20250929_NWK_LPHS_12-4_0005.jpg)
+
+- MediaValet ID: 74e14ba2-32c1-4bae-ad47-9715a97a7a09
+- Shot September 29, 2025. NSA LPHS - Lincoln Park High School, Newark, high school. 4241 x 2829, landscape. Release status: Not Yet Reported.
+- Why: Two Lincoln Park High students laughing across a lunch table. Lunch, high school; Newark.
+
+### Option 6: 20251204_NWK_LPHS_0155
+
+![Option 6](student-experience/20251204_NWK_LPHS_0155.jpg)
+
+- MediaValet ID: 7899cd8a-b69b-4402-83c4-54bf2fe474d0
+- Shot December 4, 2025. NSA LPHS - Lincoln Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Three Lincoln Park High girls talking at lunch, two of them smiling. A second high school lunch.
+
+### Option 7: 20261027_7-11_VMS-NWK_0281
+
+![Option 7](student-experience/20261027_7-11_VMS-NWK_0281.jpg)
+
+- MediaValet ID: 728c42bb-6bfc-45b6-a7af-9b5841db3404
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Vailsburg Middle students at lunch, the girl in the middle turning with a grin. Newark.
+
+### Option 8: 20261015_UBSE_0881
+
+![Option 8](student-experience/20261015_UBSE_0881.jpg)
+
+- MediaValet ID: 46483f0c-27ee-4d03-bdf5-2eb0a61af1c9
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Two Brownsville South girls arm in arm on the playground, beaming. Recess; NYC.
+
+### Option 9: 20261005_RPDC_7-3_BOSTON_2282
+
+![Option 9](student-experience/20261005_RPDC_7-3_BOSTON_2282.jpg)
+
+- MediaValet ID: 49646e80-632a-4b2f-afe8-e72611d520b9
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Roxbury Prep middle schooler in a yellow pinny sprinting with the ball at recess. Play; Boston.
+
+### Option 10: 20261015_UBSE_0752
+
+![Option 10](student-experience/20261015_UBSE_0752.jpg)
+
+- MediaValet ID: 03b40b08-2d54-4f60-8bbb-39dfede751ef
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Brownsville South children running across the turf, mid-game. Recess, wide.
+
+### Option 11: 20261027_NYC_UEGM_0685
+
+![Option 11](student-experience/20261027_NYC_UEGM_0685.jpg)
+
+- MediaValet ID: 45c3cddb-8229-4242-9130-c631d117d7c9
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: An Excellence Girls student coming down the slide, smiling. Recess, middle school.
+
+### Option 12: 20261014_UCPK_NYC_0292
+
+![Option 12](student-experience/20261014_UCPK_NYC_0292.jpg)
+
+- MediaValet ID: d8bdd6fa-3201-419d-a1a9-049ab3b9e4e2
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 3162 x 4743, portrait. Release status: blank.
+- Why: A Crown Heights Pre-K girl laughing in a blue playhouse while a classmate reaches in. Portrait; the youngest moment of the day.
