@@ -14,7 +14,7 @@ Catalog of the photos proposed for each photo section of the Working at Uncommon
 
 Working collection in MediaValet: "Website Redesign - Working at Uncommon". Portal: not yet created.
 
-Status: all 14 sections searched and chosen, December 4, 2026; 76 options in the working collection; catalog sent to Anthony for his prune. Portal not yet created.
+Status: all 14 sections searched and chosen, December 4, 2026; 76 options in the working collection (count read back in MediaValet: 76); catalog sent to Anthony for his prune. Portal not yet created.
 
 ## The page's photo sections
 
