@@ -12,9 +12,9 @@ Catalog of the photos proposed for each photo section of the Working at Uncommon
 
 **Shoot dates** come from the file names (the first eight digits, year month day) unless the record says otherwise.
 
-Working collection in MediaValet: "Website Redesign - Working at Uncommon". Portal: not yet created.
+Working collection in MediaValet: "Website Redesign - Working at Uncommon" (76). Portal: "Website Redesign - Working at Uncommon", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-WorkingatUncommon, duplicated from the Homepage portal December 4, 2026, fourteen sections, one per photo section above; published December 4 with all 76, no access key (D-124a). Every section was read back against this catalog before Publish: 76 in the portal, 76 here, none misfiled, none in two sections.
 
-Status: all 14 sections searched and chosen, December 4, 2026; 76 options in the working collection (count read back in MediaValet: 76); catalog sent to Anthony for his prune. Portal not yet created.
+Status: published December 4, 2026, all fourteen sections in the portal, unpruned (D-128); awaiting Anthony's prune in the portal.
 
 ## The page's photo sections
 
