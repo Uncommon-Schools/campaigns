@@ -1,6 +1,6 @@
 # Page sections playbook
 
-How a code agent gives a page document its section list when the page has no design, and how it answers Lindsey's content flags afterwards. Written 2026-12-03 from the session that did Batch 1 (D-129, D-130, D-131). Anthony's rule: this is the method for every page document with no design.
+How a code agent gives a page document its section list when the page has no design, and how it answers Lindsey's content flags afterwards. Written 2026-12-03 from the session that did Batch 1 (D-129, D-130, D-131); regional-twin rule added 2026-12-04 (D-135). Anthony's rule: this is the method for every page document with no design.
 
 ## Starter message (Anthony pastes this to open a session)
 
@@ -40,6 +40,8 @@ One page, or one regional page type, per message. The message holds exactly this
 4. For an analysis list, one line of reasoning per section, numbered.
 5. At most one judgment call, stated in one line (for example an orange card kept, pink cards left out).
 6. The closing line: who acts next.
+
+Regional twins of an approved page type: prepare the whole region in one message, each list in full with its Wireframe row text and any difference marked; one yes covers the region (D-135).
 
 Nothing goes into a document before his yes. Do not describe other cards on the board, do not list what was excluded beyond the one judgment line, do not use labels of your own for design blocks (name the page design and describe the block in plain words: "a photo on one side and a headline, a paragraph and three bullets on the other").
 
