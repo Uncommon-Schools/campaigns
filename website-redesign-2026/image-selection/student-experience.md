@@ -469,3 +469,275 @@ Not proposed after judging at full size: 20261117_12-4_CPMMS-CAM_0083 and 202611
 - Why: A Lincoln Park High student writing at his desk under a grammar poster, calm and focused. The quiet study option for the tile.
 
 Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' faces are turned down to their papers).
+
+## Culture 01: A Personal Welcome (proposed December 4, 2026)
+
+**What the copy says.** "A Personal Welcome. Every school day begins with a warm greeting from someone who knows your child's name. It's a simple but meaningful reminder that they belong here."
+
+**What the slot is.** One of six cards, each with its own photo.
+
+**What the photo has to do.** The morning greeting itself: a teacher or principal at the door with a handshake, high five or hug, the child's face showing it.
+
+**Where the options came from.** Smart Image Search: "teacher greeting a student at the classroom door with a handshake or high five in the morning"; "principal welcoming students at the school entrance with a smile". About 200 results read as thumbnails; 8 records read and judged at full size. The 2026 enrollment shoots photographed the morning greeting at nearly every school, so all five regions are here.
+
+### Option 1: 20261028_7-11_IPES_NWK_0093
+
+![Option 1](student-experience/20261028_7-11_IPES_NWK_0093.jpg)
+
+- MediaValet ID: e18ada76-db71-4a1e-bc18-b1ea1e045faa
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A small boy with a dinosaur backpack high-fiving his teacher at the door, grinning at the camera over her hand. The copy's "someone who knows your child's name", first thing in the morning; Newark.
+
+### Option 2: 20261015_UBSE_0007
+
+![Option 2](student-experience/20261015_UBSE_0007.jpg)
+
+- MediaValet ID: 68e227b6-4316-4fa4-9946-f13d8f32f558
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A principal in a suit bending to shake a little girl's hand at the Brownsville South door while her mother looks on. The welcome, the child's upturned face and the family in one frame.
+
+### Option 3: 20261105_7-11_RPACES-ROC_0166
+
+![Option 3](student-experience/20261105_7-11_RPACES-ROC_0166.jpg)
+
+- MediaValet ID: ccefddd8-4204-46bd-85d1-1c894dce4653
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep staff member high-fiving a girl with a pink backpack at the entrance, both smiling. Rochester; the lit doorway reads as early morning.
+
+### Option 4: 20261028_7-11_IPES_NWK_0262
+
+![Option 4](student-experience/20261028_7-11_IPES_NWK_0262.jpg)
+
+- MediaValet ID: 794f47c5-c157-428f-9737-a5349af266d4
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A teacher bending down for a fist bump with a girl whose backpack is nearly as big as she is, both laughing. The warmest of the set.
+
+### Option 5: 20261117_7-11_CPMES-CAM_0104
+
+![Option 5](student-experience/20261117_7-11_CPMES-CAM_0104.jpg)
+
+- MediaValet ID: d12a4dbc-622f-4673-9408-f7d283056be3
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep staff member shaking a small girl's hand at the glass door, smiling down at her. Camden.
+
+### Option 6: 20261029_NWK-WPES_0010
+
+![Option 6](student-experience/20261029_NWK-WPES_0010.jpg)
+
+- MediaValet ID: 5b968a5f-2c3e-43ef-afd7-e2b294a25178
+- Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A teacher greeting a line of children at the West Side Park door, hand in hand with a girl in a pink backpack. The greeting as a daily ritual, with the line behind.
+
+### Option 7: 20261027_NYC_UEGM_0111
+
+![Option 7](student-experience/20261027_NYC_UEGM_0111.jpg)
+
+- MediaValet ID: 6be22884-d188-4a44-92f0-afa79244aeed
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: A teacher in a yellow coat fist-bumping an Excellence Girls student at the blue door. The middle school version of the same welcome; NYC.
+
+### Option 8: 20261022_UBWE_0032
+
+![Option 8](student-experience/20261022_UBWE_0032.jpg)
+
+- MediaValet ID: ba1d7aee-0f0f-49a8-b2bc-fe8103633edc
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Bed-Stuy West girl in a beaded puffer high-fiving her teacher at the entrance. Second NYC option; the child's face is to the camera.
+
+## Culture 02: Celebrating Each Other (proposed December 4, 2026)
+
+**What the copy says.** "Celebrating Each Other. Through morning circles and community meetings, students celebrate their classmates' accomplishments and discover the power of their own voices."
+
+**What the slot is.** The second card.
+
+**What the photo has to do.** A morning circle or community meeting: children on the rug or in an assembly, applauding or speaking up.
+
+**Where the options came from.** Smart Image Search: "students sitting in a morning circle meeting on the classroom rug"; "students applauding a classmate at a community meeting or assembly". About 200 results read as thumbnails; 7 records read and judged at full size.
+
+### Option 1: 20261020_UEBE_UEPK_0452
+
+![Option 1](student-experience/20261020_UEBE_UEPK_0452.jpg)
+
+- MediaValet ID: 2ca71edf-c4f4-45db-a017-d33c3a969e90
+- Shot October 20, 2026. School and region not in the record (a retouched copy); the file name gives them. -, -. Release status: blank.
+- Why: Four small children on the rug, one clapping, one calling out, one with hands pressed together in delight. A morning circle in full voice; the copy's "power of their own voices".
+
+### Option 2: 20261102_NWK-LES_0448
+
+![Option 2](student-experience/20261102_NWK-LES_0448.jpg)
+
+- MediaValet ID: bee4a9a4-d4f5-4558-8fc0-b94f71effdba
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: A whole Liberty Elementary class cross-legged on the coloured rug, faces up and smiling toward the teacher. The community meeting seen whole; Newark.
+
+### Option 3: 20260527_SSD_UCHS_0102
+
+![Option 3](student-experience/20260527_SSD_UCHS_0102.jpg)
+
+- MediaValet ID: 8796f2ed-65b8-451e-9169-7c72474b0505
+- Shot May 27, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: High schoolers in an assembly cheering and clapping, one boy grinning at the camera in the middle of it. The only older option, and the loudest celebration in the set.
+
+### Option 4: 20251010_BK_UKES_7-1230_2666
+
+![Option 4](student-experience/20251010_BK_UKES_7-1230_2666.jpg)
+
+- MediaValet ID: 187eb29f-dc75-4cb5-9be6-1a13e3117df5
+- Shot October 10, 2025. UKES - Uncommon Kings Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Two small boys in an auditorium reaching up to high-five a teacher as she passes, faces alight. Being celebrated, from the child's side.
+
+### Option 5: 20261026_7-11_FES_NWK_0481
+
+![Option 5](student-experience/20261026_7-11_FES_NWK_0481.jpg)
+
+- MediaValet ID: e152c987-f9b5-4eb1-825f-a93822342c26
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 3163 x 4742, portrait. Release status: blank.
+- Why: A Fairmount class with every hand up, the girl in front smiling under hers. Portrait; eager and together.
+
+### Option 6: 20261102_NWK-LES_0450
+
+![Option 6](student-experience/20261102_NWK-LES_0450.jpg)
+
+- MediaValet ID: 80868b46-6926-4836-a666-74999327e98a
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 3162 x 4743, portrait. Release status: blank.
+- Why: One girl in glasses on the red rug square, hands in her lap, smiling at the camera with her teacher behind. Portrait; the calm version of the circle.
+
+### Option 7: 20261028_7-11_IPES_NWK_0318
+
+![Option 7](student-experience/20261028_7-11_IPES_NWK_0318.jpg)
+
+- MediaValet ID: 1cdd9c6d-0825-47f8-9fa0-20b552d6de7b
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: An Independence Park class in a circle on the rug, the teacher reading at the front. The quietest option, for a card that should read as the meeting itself.
+
+## Culture 03: The Thrill Of Figuring It Out (proposed December 4, 2026)
+
+**What the copy says.** "The Thrill Of Figuring It Out. There's a wonderful feeling that comes with finally understanding something that once seemed difficult. Our teachers help students discover that feeling every day."
+
+**What the slot is.** The third card.
+
+**What the photo has to do.** The aha moment on a face: a student lit up at their desk, a fist pump, a grin at the teacher.
+
+**Where the options came from.** Smart Image Search: "student with an aha moment face lit up at their desk"; "student pumping fist or celebrating getting an answer right". About 200 results read as thumbnails; 7 records read and judged at full size.
+
+### Option 1: 20261029_7-11_UBWE_NYC_0712
+
+![Option 1](student-experience/20261029_7-11_UBWE_NYC_0712.jpg)
+
+- MediaValet ID: 39c2a829-718a-4bfe-955d-dc5cd6d7059c
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: An elementary girl with her hands clasped under her chin and a face of pure delight, classmates grinning behind her. The copy's "wonderful feeling" exactly.
+
+### Option 2: 20261028_7-11_IPES_NWK_0076
+
+![Option 2](student-experience/20261028_7-11_IPES_NWK_0076.jpg)
+
+- MediaValet ID: 5f939fd3-0490-4510-8eb4-538c1531f241
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A small boy with his hand on his head and a wide, surprised smile at his desk. The instant of getting it.
+
+### Option 3: 20251010_BK_UKES_7-1230_1055
+
+![Option 3](student-experience/20251010_BK_UKES_7-1230_1055.jpg)
+
+- MediaValet ID: 3ea35676-a2f4-48da-a751-463f04567226
+- Shot October 10, 2025. UKES - Uncommon Kings Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Kings Elementary girl thrusting her pencil up in triumph, teeth bared in a grin. A 2025 retouched-era select; the fist-pump of the brief, with a pencil.
+
+### Option 4: 20251007_BROOKLYN_UBEM_405-2
+
+![Option 4](student-experience/20251007_BROOKLYN_UBEM_405-2.jpg)
+
+- MediaValet ID: 283be44f-3543-4662-b1ef-5f6b4c93601e
+- Shot October 7, 2025. UBEM - Uncommon Bed-Stuy East Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A middle schooler with braces pumping both fists at her table, laughing. The older student's version; NYC.
+
+### Option 5: 20261106_7-11_RPBCMS-ROC_0172
+
+![Option 5](student-experience/20261106_7-11_RPBCMS-ROC_0172.jpg)
+
+- MediaValet ID: 3b1cb629-a88d-4e96-acd7-8a992c81b57f
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep boy with his arm straight up and a sly smile, a wall of fifth-grade work behind him. Rochester.
+
+### Option 6: 20261116_7-11_CAM_CPCES_0798
+
+![Option 6](student-experience/20261116_7-11_CAM_CPCES_0798.jpg)
+
+- MediaValet ID: c4e0e5ee-aa13-4fd3-b8c1-47a125d36fd8
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 3163 x 4742, portrait. Release status: blank.
+- Why: A Camden Prep girl with her hand high and a bright grin at her desk. Portrait; Camden.
+
+### Option 7: 20261029_7-11_UBWE_NYC_0715
+
+![Option 7](student-experience/20261029_7-11_UBWE_NYC_0715.jpg)
+
+- MediaValet ID: 56764730-0643-4aa4-a07e-6fbbf77ba960
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A girl with both hands up and her mouth open in a gasp of excitement, her classmates' hands up too. The most animated of the set.
+
+## Culture 04: New Interests. New Possibilities. (proposed December 4, 2026)
+
+**What the copy says.** "New Interests. New Possibilities. From programming a robot to discovering a favorite author, students have opportunities to explore subjects that could become lifelong passions."
+
+**What the slot is.** The fourth card.
+
+**What the photo has to do.** The copy's own examples: a robot being programmed, a student finding a book they love.
+
+**Where the options came from.** Smart Image Search: "students programming a robot in a robotics class"; "student choosing a book from the classroom library shelf smiling". About 200 results read as thumbnails; 7 records read and judged at full size. The copy's two examples, a robot and a favourite author, are both covered.
+
+### Option 1: 20261013_UPCHS_NYC_0992
+
+![Option 1](student-experience/20261013_UPCHS_NYC_0992.jpg)
+
+- MediaValet ID: 711de4ba-5214-40a3-b665-9e03c14b0c5e
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: Five Uncommon Prep high schoolers gathered round a robot they are building, one with his chin in his hand working it out. "Programming a robot", as the copy says.
+
+### Option 2: 20261013_UPCHS_NYC_0783
+
+![Option 2](student-experience/20261013_UPCHS_NYC_0783.jpg)
+
+- MediaValet ID: 3d644134-fc8d-4c85-98bd-99af386b20a9
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: Four students at a maker table with a laptop, wire and craft materials, under a painted physics mural. The same club, wider; smiles on the right.
+
+### Option 3: 20261106_7-11_RPBCMS-ROC_0794
+
+![Option 3](student-experience/20261106_7-11_RPBCMS-ROC_0794.jpg)
+
+- MediaValet ID: 5a4b4821-562b-41f0-b479-196b69a05b49
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Three Rochester Prep middle schoolers at a table of electronics kits, the girl in the middle smiling at the piece in her hands. Rochester; hands-on discovery.
+
+### Option 4: 20261027_NYC_UEGM_0662
+
+![Option 4](student-experience/20261027_NYC_UEGM_0662.jpg)
+
+- MediaValet ID: abb611ee-861b-48a1-a43c-5362b9d9e652
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, -, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: An Excellence Girls student at a book cart in the hallway, pulling a title and smiling at the camera. "Discovering a favorite author".
+
+### Option 5: 20251024_ROC_RPAC–ES_7-11_0882
+
+![Option 5](student-experience/20251024_ROC_RPAC_ES_7-11_0882.jpg)
+
+- MediaValet ID: e0aece12-66a3-408c-9b2c-c4afd9d2f5d2
+- Shot October 24, 2025. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 3163 x 4742, portrait. Release status: Not Yet Reported.
+- Why: A Rochester Prep boy at the classroom bookshelf, thumb up, picking out Dragons Love Tacos. Portrait; the youngest reader in the set.
+
+### Option 6: 20251217_NWK_LES_1132
+
+![Option 6](student-experience/20251217_NWK_LES_1132.jpg)
+
+- MediaValet ID: f7d88553-97cd-4132-8bb7-7056b6fdd4c6
+- Shot December 17, 2025. NSA LES - Liberty Elementary, Newark, elementary school. 3163 x 4742, portrait. Release status: Not Yet Reported.
+- Why: A Liberty Elementary boy cross-legged on the rug with an open book and a thumbs up, the library display behind him. Portrait; Newark.
+
+### Option 7: 20261027_7-11_VMS-NWK_0956
+
+![Option 7](student-experience/20261027_7-11_VMS-NWK_0956.jpg)
+
+- MediaValet ID: 9b08bb0c-02d4-4b17-88d7-6f4de491d089
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 3163 x 4742, portrait. Release status: blank.
+- Why: A Vailsburg Middle student in glasses holding up an orange paperback, mid-page. Portrait; the reader absorbed.
