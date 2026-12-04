@@ -6,9 +6,9 @@ How the options were chosen: the rules and method in `GUIDE.md`. This page has n
 
 Shoot dates come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies carry no school, region or date in their records; those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Enroll Now" (created December 3, 2026; every option below is in it). Portal: not yet created; it is made on Anthony's go by duplicating "Website Redesign - Homepage".
+Working collection in MediaValet: "Website Redesign - Enroll Now" (created December 3, 2026; every option below is in it). Portal: "Website Redesign - Enroll Now", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-EnrollNow, published December 3, 2026 (D-121), made by duplicating "Website Redesign - Homepage"; settings carried over unchanged (downloads on, access key required with the Homepage's key, assets searchable, navigation on); title "Website: Enroll Now".
 
-Status: catalog sent December 3, 2026, awaiting Anthony's prune. Seven sections, 64 options.
+Status: published December 3, 2026, unpruned, all 64 options in seven portal sections, every section read back against this catalog before Publish (D-121). Anthony prunes in the portal or the collection as he prefers.
 
 ## The page's photo blocks
 
