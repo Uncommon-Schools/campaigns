@@ -110,3 +110,80 @@ No photo: block 4 (What Students Learn), block 6 (High School Results) and block
 - Why: Three Rochester Prep students, arms crossed and smiling, in front of a wall of college pennants, October 2025. The college ambition in the copy is literally behind them; retouched for the Rochester enrollment selects.
 
 ---
+
+
+## Feature banner (proposed December 3, 2026)
+
+**What the copy says.** "At Uncommon, academic rigor comes with a powerful commitment: students won't have to navigate their biggest challenges alone. Our educators invest in their success, helping them build the knowledge and confidence to pursue the futures they envision." Button Explore the Student Experience. (Alt: we hold students to high standards and ourselves to equally high standards, teaching and personal support.)
+
+**What the slot is.** One wide photo across the page with the white text box over its lower left third.
+
+**What the photo has to do.** A student not alone in a hard thing: a teacher or counselor beside a high schooler at a desk, a laptop or a problem, both engaged and at ease. Wide landscape with the main faces in the right two thirds so the text box does not cover them.
+
+**Searches run (Smart Image Search, landscape):** "teacher helping a high school student one on one at a desk"; "college counselor meeting with a high school student looking at a laptop"; "high school students working together on a hard problem at a whiteboard", each narrowed with the filter School Level: High School; plus the Enrollment Final Selects. About 200 results read on contact sheets, 83 of them from 2024 to 2026; 23 candidates' records read and judged at full size. Dropped at full size: frames where the student's back is to the camera or both heads are down.
+
+### Option 1: 20261103_NWK-LPHS_0762
+
+![Option 1](uncommon-high-schools/20261103_NWK-LPHS_0762.jpg)
+
+- MediaValet ID: 912ba40d-c0f0-4baa-8298-51008f2f9ff7
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A teacher crouched at a Lincoln Park High School student's desk, the student smiling up at her mid-conversation, Newark, November 2026. The copy's promise that students do not face their biggest challenges alone, in one frame; the student sits in the right third, clear of the text box.
+
+### Option 2: 20261006_7-2_UCHS-BROOKLY_0287
+
+![Option 2](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0287.jpg)
+
+- MediaValet ID: 7828953c-4fd1-4a9f-bfc3-98d33ac4a3de
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A counselor leaning in over a laptop with a smiling Uncommon Charter High School student, October 2026. Personal support with a laptop and a grin; the student's face sits right of centre.
+
+### Option 3: 20261007_7-4_RPHS_BOSTON_0946
+
+![Option 3](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_0946.jpg)
+
+- MediaValet ID: 72bfe491-a72c-495f-b394-db89a85b23ff
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A Roxbury Prep student and a counselor in a one-to-one meeting with a college brochure between them, Boston, October 2026. The "dedicated college support" of the page made visible; both faces in the right two thirds.
+
+### Option 4: 20261103_NWK-LPHS_0261
+
+![Option 4](uncommon-high-schools/20261103_NWK-LPHS_0261.jpg)
+
+- MediaValet ID: ee4e76e3-e51f-4584-806a-62aaae4bf576
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Two Lincoln Park High School students at laptops, laughing together over the work, Newark, November 2026. Confidence and company in the classroom; the faces sit left and right of a quiet centre where the text box can go.
+
+### Option 5: 20261013_UCC_0272
+
+![Option 5](uncommon-high-schools/20261013_UCC_0272.jpg)
+
+- MediaValet ID: 9cf3ba27-3514-4266-905f-c51c9b1cdcef
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Uncommon Collegiate students in an animated exchange over their notes, October 2026. Students building knowledge and confidence together; faces in the left and right thirds.
+
+### Option 6: 20261007_7-4_RPHS_BOSTON_1110
+
+![Option 6](uncommon-high-schools/20261007_7-4_RPHS_BOSTON_1110.jpg)
+
+- MediaValet ID: aab54c89-408f-49a6-897e-a8b27d87bf69
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A teacher leaning in to help two Roxbury Prep students at their desks, Boston, October 2026. A wide frame with the whiteboard's empty left half ready for the text box and the three figures on the right.
+
+### Option 7: 20251001_BK_UCC_7-11_0475
+
+![Option 7](uncommon-high-schools/20251001_BK_UCC_7-11_0475.jpg)
+
+- MediaValet ID: 568aa946-1311-4960-9d02-714961873578
+- Shot October 1, 2025. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A teacher pointing at a student's laptop screen at Uncommon Collegiate, October 2025, both intent on the problem. Investment in one student's work; the pair sits in the centre right.
+
+### Option 8: 20260312_CAMDEN_CPHS_1699
+
+![Option 8](uncommon-high-schools/20260312_CAMDEN_CPHS_1699.jpg)
+
+- MediaValet ID: 3b0f5c68-b09c-456f-8b75-0cfc3598d396
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Two Camden Prep students and their teacher around laptops and papers, smiling as they talk it through, March 2026. Rigor with support, the faces in the centre and right.
+
+---
