@@ -6,9 +6,9 @@ How the options were chosen: the rules and method in `GUIDE.md`. Read first: Lin
 
 Shoot dates come from the file names (the first eight digits, year month day) unless the record says otherwise. Retouched copies in the Enrollment Final Selects collections carry no school, region or date in their records; those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Uncommon Middle Schools" (created December 3, 2026; each section's picks are added the moment the section is settled). Portal: "Website Redesign - Uncommon Middle Schools", to be created on Anthony's go, with one section per photo block below.
+Working collection in MediaValet: "Website Redesign - Uncommon Middle Schools" (created December 3, 2026; each section's picks are added the moment the section is settled). Portal: "Website Redesign - Middle Schools", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-MiddleSchools, duplicated from the Homepage portal (same settings: downloads on, access key required, the Homepage's key copied over), with one section per photo block below. The portal name is shorter than the page name because MediaValet caps portal names at 40 characters and the full name is 42.
 
-Status: proposed, December 3, 2026. All twenty-seven sections proposed; the collection is being filled section by section and holds every option once the fill finishes. Next: Anthony prunes, then on his go the portal is created and filled.
+Status: in portal, published December 3, 2026, on Anthony's "Build the portal", before any prune: every option below is in its section (188 photos, 27 sections, none in two sections), read back against this plan before Publish. A prune, if Anthony wants one, is done in the portal section by section (trash icon on a card) or in the collection and then the portal.
 
 ## The page's photo blocks
 
