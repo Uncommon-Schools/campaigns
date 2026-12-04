@@ -122,3 +122,74 @@ Proposed portal sections, one per heading: Apply Hero; Enrollment Steps; Grade/R
 **Also considered, not proposed:** Twelve more parent-and-child photos that pass every rule and are held for the later sections so no photo repeats: 20251014_BK_UEGE_7-11_0067, 20251014_BROOKLYN_UCHE_037-2, 20251016_BROOKLYN_UBSE_711-2, 20261117_12-4_CPMMS-CAM_0879, 20261116_7-11_CAM_CPCES_0471 and 0499, 20261026_7-11_FES_NWK_0168, 20261021_UBPK_0043, NYC_UCPK_20241104_0010 and 0119, NYC_UEBM_20241118-IGNOTZ_018, NYC_UEGM_20241002_7-11_IGNOTZ_0814, NYC_UWES_20241120-IGNOTZ_0224, 20261007_7-1_UBEM-BROOKLYN_0632, 20251215_NWK_CHMS_0180; and five student groups for the region and grade cards: 20261106_7-11_RPBCMS-ROC_0271, 20261117_12-4_CPMMS-CAM_0852, 20261026_12-4_CMS_NWK_0195, 20261026_NYC_UWES_0413. Excluded at full size: NYC_UKMS_20240930_7-11_IGNOTZ_0159 (the student's back is to the camera).
 
 ---
+
+
+## Enrollment Steps (proposed December 3, 2026)
+
+**What the copy says.** Section 2, "Enrollment Steps": how a family applies. From the FAQs: applications go through the city's enrollment process (NewarkEnrolls, Camden Enrollment, Apply Boston Charters, a separate application in New York City), there is no fee, and the lottery decides when there are more applicants than seats.
+
+**What the slot is.** A steps block, most likely numbered steps with one photo beside them. No design; landscape assumed so the photo fits any slot.
+
+**What the photo has to do.** Show a family being helped through the process: a parent with a staff member at a table, a desk or a doorway, or a family welcomed at the school. The adult helping must be visible and friendly, the parent at ease.
+
+**Searches run (Smart Image Search, landscape):** "parent filling out a form with a staff member at a school enrollment table"; "school staff member helping a family at the front office desk"; "parents touring a school with a guide smiling"; "family talking with a teacher at a school welcome event". 300 search results read on contact sheets, 35 candidates' records read, 34 judged at full size (one preview did not save). Excluded at full size: photos where the child or parent has their back to the camera (20261014_UCPK_NYC_0465 and 0466, 20261007_7-1_UBEM-BROOKLYN_0064, CAM_CPCMS_20241029_IGNOTZ_0308, 20261027_NYC_UEGM_0155, 20261109_7-1_RPHS_ROC_0478) and the 2013 to 2023 shoots, which are most of what the library holds for parents at a desk.
+
+### Option 1: 20261102_NWK-LES_0533
+
+![Option 1](enroll-now/20261102_NWK-LES_0533.jpg)
+
+- MediaValet ID: 6478f756-0e21-4cdd-a276-a1219351739c
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: At Liberty Elementary in Newark a mother in a leopard-print top, her daughter and a teacher lean over one form together at a classroom table, all three smiling at the page. A family being walked through a step, which is what this block describes.
+
+### Option 2: 20261102_NWK-LES_0543
+
+![Option 2](enroll-now/20261102_NWK-LES_0543.jpg)
+
+- MediaValet ID: 150e71fb-8f9a-4bf5-a65f-f0fb3945e9b4
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: The same Liberty Elementary table from the other side: the mother smiling as her daughter works through the sheet. Closer and warmer than the first frame; a parent at ease while the step gets done.
+
+### Option 3: 20261102_NWK-LES_0534
+
+![Option 3](enroll-now/20261102_NWK-LES_0534.jpg)
+
+- MediaValet ID: 5ba7737d-4765-4d40-8e4a-50ef11da5bed
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: The Liberty Elementary teacher alone with the girl, pointing to the form, both smiling. The one-to-one help a family gets at the school.
+
+### Option 4: 20261028_7-11_IPES_NWK_0589
+
+![Option 4](enroll-now/20261028_7-11_IPES_NWK_0589.jpg)
+
+- MediaValet ID: 5bd02c9c-0d9e-4dc8-9cf7-89bb78791c7b
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: At Independence Park Elementary in Newark a woman in pink sits beside a small girl who holds a pencil over her worksheet; both look up and grin at the camera. Paperwork made friendly, both faces to the lens.
+
+### Option 5: 20251112_CAM_CPMMS_1167
+
+![Option 5](enroll-now/20251112_CAM_CPMMS_1167.jpg)
+
+- MediaValet ID: a24725c4-3300-49ac-88c9-e33a182b461f
+- Shot November 12, 2025. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: At the Camden Prep Mt Ephraim front window an office staff member points a visitor to the sign-in sheet; both are smiling. The first step a family takes when they walk in: a person shows them where to start.
+
+### Option 6: 20251112_CAM_CPMMS_1170
+
+![Option 6](enroll-now/20251112_CAM_CPMMS_1170.jpg)
+
+- MediaValet ID: 0c168711-b683-4593-a2fe-007795b72775
+- Shot November 12, 2025. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: The same Camden front window a moment later, the seated staff member laughing with the visitor. Same step, more joy.
+
+### Option 7: 20261029_NWK-WPES_0531
+
+![Option 7](enroll-now/20261029_NWK-WPES_0531.jpg)
+
+- MediaValet ID: 429cf4dd-d1bc-4b4c-b37c-819ab59b16aa
+- Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: In the West Side Park Elementary office in Newark a staff member hands a student a pink folder across the desk, both smiling. Something handed over at the desk: the step of collecting what you need.
+
+**Also considered, not proposed:** Front-office and staff portraits found by these searches are held for Need Help so no photo repeats: 20251112_CAM_CPMMS_1164, 20251027_BK_UEBES-PK_7-2_2367, 20251118_BOS_RPHS_7-12_0997 and 1000, 20251113_CAM_CPCMS_12-4-00282, 20261008_7-11_RPC_BOSTON_1238, 20261020_UEBE_UEPK_0395, 20260908_Uncommon-IPES_0114, NYC_UBSE_IGNOTZ_20241007_00879 and 00881, NYC_UEBEA_IGNOTZ_20241007_00281, 20261117_12-4_CPMMS-CAM_0408. The pool is Newark and Camden heavy because those are the only 2024 to 2026 shoots with a parent at a table; New York City, Boston and Rochester carry the other sections.
+
+---
