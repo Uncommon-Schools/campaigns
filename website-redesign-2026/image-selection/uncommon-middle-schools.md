@@ -120,3 +120,82 @@ No photo: block 4 (What Students Learn), block 6 (Middle School Results) and blo
 **Also considered, not proposed:** 20251119_BOS_RPDC_7-1130_0562, 0559, 1155 and 0616 (Dorchester students at desks, good, kept for the Dorchester school card); 20251117_BOS_RPC_7-11_0533 (girl in goggles with a beaker, portrait, strong but held for Proctor Street's card); RETOUCHED_20250925_BROOKLYN_UEBMS_372 and 373 (violin, better suited to A Day in Middle School); RETOUCHED_BK_UCMS_20250924_7-11_0748 and RETOUCHED_BK_UBWM_20250911_7-11_0707 (a girl leaping in a hallway, portrait, playful but elementary-looking); 20251215_NWK_CHMS_0688 (three girls on the school steps, kept for the Clinton Hill card); 20260122_BK_UBNM_0400 (girl at a laptop, kept for the Brownsville North card); 20250929_BK_UEGMS_7-11_0678 (a class of ten, faces small at card size); BK_UBWM_20250911_7-11_1407 (girl in profile); _retouched_20251112_CAM_CPMMS_0216 (record says Approved with Caution: old logo on the uniform); 20251007_BROOKLYN_UBEM_438-2 and RETOUCHED_20251022_ROC_RPSJC-MS_12-4_0923 (record says Rejected).
 
 ---
+
+
+## Feature banner (proposed December 3, 2026)
+
+**What the copy says.** "Middle school brings higher expectations and greater responsibility. At Uncommon, students learn to rise to both, discovering that the challenges they once found intimidating can become their proudest achievements." Button Explore the Student Experience.
+
+**What the slot is.** One wide photo across the page with the white text box over its lower left third.
+
+**What the photo has to do.** Students rising to a challenge: a hand up in a hard discussion, a student at the board, a problem being worked with a teacher. Wide landscape with the main faces in the right two thirds so the text box does not cover them.
+
+**Searches run (Smart Image Search, landscape):** "middle school students raising hands in an energetic class discussion"; "middle school student presenting at the board while classmates listen"; "middle school student solving a hard problem at a whiteboard with a teacher"; all narrowed to School Level: Middle School. About 250 results looked at as thumbnails; 44 records read; the leading candidates judged at full size.
+
+### Option 1: 20251112_CAM_CPMMS_0518
+
+![Option 1](uncommon-middle-schools/20251112_CAM_CPMMS_0518.jpg)
+
+- MediaValet ID: 11b2f118-4471-4df9-9d42-a7aafb2cfbad
+- Shot November 12, 2025. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A girl with both arms straight up and a grin, a boy beside her smiling, in a bright classroom. The copy's 'rise to both' in one gesture; the two faces sit right of centre, clear of the text box. Camden Prep Mt. Ephraim Middle, November 2025.
+
+### Option 2: 20261117_12-4_CPMMS-CAM_0484
+
+![Option 2](uncommon-middle-schools/20261117_12-4_CPMMS-CAM_0484.jpg)
+
+- MediaValet ID: e46c2696-b9f8-475e-8d1e-061d353fe1fb
+- Shot November 17, 2026. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl mid-answer with her hand up, a boy beside her reaching too, classmates around them. Eager rather than posed. The faces sit centre-right. Camden Prep Mt. Ephraim Middle, this November.
+
+### Option 3: 20261026_12-4_CMS_NWK_0463
+
+![Option 3](uncommon-middle-schools/20261026_12-4_CMS_NWK_0463.jpg)
+
+- MediaValet ID: c351b173-cd31-48c7-b735-150ec810fc17
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A boy with his hand straight up at the right of the frame, a girl at left watching him, a history classroom behind. The text box covers desks, not faces. Central Avenue Middle, Newark, this October.
+
+### Option 4: 20261026_12-4_CMS_NWK_0325
+
+![Option 4](uncommon-middle-schools/20261026_12-4_CMS_NWK_0325.jpg)
+
+- MediaValet ID: b8a0f90a-5212-41d6-8bd7-9c7fa7795d29
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl in a blue hijab with her hand up at the right, a classmate beside her, more students at left. A full room taking on a question. Central Avenue Middle, Newark, this October.
+
+### Option 5: 20261110_12-4_RPSJCMS-ROC_0603
+
+![Option 5](uncommon-middle-schools/20261110_12-4_RPSJCMS-ROC_0603.jpg)
+
+- MediaValet ID: c80ded8e-b89a-43f1-a069-a9fddd5abbd1
+- Shot November 10, 2026. RPSJC-MS - Rochester Prep St. Jacob Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A boy in glasses with his arm straight up, a girl with goggles beside him, two more hands in the air behind. Centre-right; the left third is open wall. Rochester Prep St. Jacob Campus Middle, this November.
+
+### Option 6: BK_UBWM_20250911_7-11_1018
+
+![Option 6](uncommon-middle-schools/BK_UBWM_20250911_7-11_1018.jpg)
+
+- MediaValet ID: a7bccc5b-63b3-4b02-abc6-fadae300b13f
+- Shot September 11, 2025. UBWM - Uncommon Bed-Stuy West Middle School, NYC, middle school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A girl with long curls and her hand high, a classmate at right smiling at the camera, a colour-block wall behind. Bright and confident. Bed-Stuy West Middle, NYC, September 2025.
+
+### Option 7: 20261007_7-1_UBEM-BROOKLYN_0147
+
+![Option 7](uncommon-middle-schools/20261007_7-1_UBEM-BROOKLYN_0147.jpg)
+
+- MediaValet ID: 0b8a0fae-16fc-4c0f-8284-0953f5a57d60
+- Shot October 7, 2026. UBEM - Uncommon Bed-Stuy East Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A boy up out of his seat with both arms raised, mid-shout, at the right of the frame; classmates turn to look. The most energetic of the set. Bed-Stuy East Middle, NYC, this October.
+
+### Option 8: 20251215_NWK_CHMS_0206
+
+![Option 8](uncommon-middle-schools/20251215_NWK_CHMS_0206.jpg)
+
+- MediaValet ID: 189ffa14-495f-41fb-93c0-f30895cefece
+- Shot December 15, 2025. NSA CHMS - Clinton Hill Middle, Newark, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: A girl in glasses with her hand up and a teacher at the left edge calling on her. The one option that shows the teacher's challenge and the student's answer in one frame; the girl sits right of centre. Clinton Hill Middle, Newark, December 2025.
+
+**Also considered, not proposed:** 20261027_7-11_VMS-NWK_0917 and 20250929_NWK_CMS_7-11_0926 (hands up, faces centred where the text box would sit); 20261008_7-11_RPC_BOSTON_0824 (a boy's hand up with the teacher cut off at the neck in the foreground); 20251001_NWK_DTMS_7-11_0444 (a girl speaking into a microphone, the class serious); 20261117_12-4_CPMMS-CAM_0525 (three students and a teacher at a table, good but quiet); 20261027_NYC_UEGM_0398, 20250925_BROOKLYN_UEBMS_146, BK_UCMS_20250924_7-11_1221, 20250929_NWK_CMS_7-11_0399, NYC_UEBM_20241118-IGNOTZ_146 and 188 (hands up seen from behind); the teacher-at-the-board frames (20261027_7-11_VMS-NWK_0510, 20261008_7-11_RPC_BOSTON_0670, 20261007_7-1_UBEM-BROOKLYN_0309, 20251117_BOS_RPC_7-11_0838, 20250930_BK_UBSM_7-11_0604, 20251022_ROC_RPSJC-MS_12-4_0427, NYC_UBNM_20241030_IGNOTZ_0927 and 0879, 20261106_7-11_RPBCMS-ROC_0428) and the students-at-the-whiteboard frames (BOS_RPC_20240917_7-11_IGNOTZ_0500 and 0498, 20251217_NWK_LPMS_1320, 20251119_BOS_RPDC_7-1130_0406), where the students face away; 20261008_7-11_RPC_BOSTON_0795 and 20261026_12-4_CMS_NWK_0529 (teacher bent over a student who looks worn out). No Boston frame made the cut here; Boston is in the Hero, the school cards and the Enroll banner.
+
+---
