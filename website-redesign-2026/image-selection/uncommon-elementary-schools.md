@@ -4,9 +4,9 @@ Catalog of the photos proposed for each section of the Uncommon Elementary Schoo
 
 How the options are chosen: the rules and method in `GUIDE.md`. Read first: Lindsey's Draft 1 copy in the Uncommon Elementary Schools Content Population document (Google Doc 1T3n7rpsNJxun4aHsOsUKvxFulftnVoq9bAp-YaX4kEc), the agency's Home 2 (Grade) design in the Figma file "Web Redesign (FINAL)" (flow node 12246-7817, read as scrolled captures in the headless browser), and the Design Guidelines deck. Then the five Enrollment Final Selects collections, then MediaValet's Smart Image Search phrased as scenes, narrowed with the School Level filter (Elementary) and the Region filter where a section needs it, landscape only where the slot is landscape. Every candidate's record is read for date, school, region and release status; the leading candidates are judged at full size.
 
-Working collection in MediaValet: "Website Redesign - Uncommon Elementary Schools" (exists; the Hero options below are being added). Portal: not yet created.
+Working collection in MediaValet: "Website Redesign - Uncommon Elementary Schools" (created December 3, 2026; every option below is in it, 30 photos). Portal: not yet created; made on Anthony's go by duplicating the Homepage portal, with four sections named for the four photo slots below.
 
-Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (7, in the collection); A Day in Elementary School proposed (8, in the collection); Enroll in Elementary School in progress.
+Status: catalog sent December 3, 2026, awaiting Anthony's prune. Hero 7, Feature banner 7, A Day in Elementary School 8, Enroll in Elementary School 8; no photo in two sections. The 21 school cards of block 3 wait on Anthony's word (own sections, or filled from the School Profile pages).
 
 ## The page's photo blocks
 
@@ -267,7 +267,85 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 
 **What the photo has to do.** Show a slice of the school day a parent can picture: morning meeting on the carpet, a small reading group, a lesson with hands up, a proud moment with the teacher, lunch or recess with friends. Energy and joy; several children; a teacher where the scene has one. Landscape, subject right of centre.
 
-## Enroll in Elementary School (brief)
+## Enroll in Elementary School (proposed December 3, 2026)
+
+**What the copy says.** "Give Their Future a Strong Start. The right education can change how a child sees the world and what they believe they can achieve. At Uncommon, we're ready to help your child build the foundation for a future full of possibility." Button: Enroll.
+
+**What the slot is.** The full-page-width photo under a dark tint, headline and button on the left. The design's placeholder is a line of graduates crossing a street in caps and gowns, wrong for an elementary page.
+
+**What the photo has to do.** Make a parent feel the start of the journey: a young child arriving at school, greeted at the door, a parent at drop-off, or a young child looking ahead with a wide smile. Warm and forward-looking. Landscape, the subject right of centre where possible, strong enough to read under a dark tint. The stakeholders asked for drop-off scenes.
+
+**Searches run (Smart Image Search, landscape):** "parent dropping off young child at school entrance in the morning"; "teacher greeting a young student at the classroom door with a smile"; "kindergarten student with backpack smiling walking into school"; "young child beaming with joy in a bright elementary classroom"; plus the four Enrollment Final Selects collections. About 400 results looked at as thumbnails; 41 records read; 46 judged at full size (some shared with the other sections). Morning greetings are a strong vein in the 2026 shoots: Newark Independence Park and Fairmount, Brownsville South, Camden Mt Ephraim and Rochester Andrews all have them.
+
+### Option 1: 20261015_UBSE_0007
+
+![Option 1](uncommon-elementary-schools/20261015_UBSE_0007.jpg)
+
+- MediaValet ID: 68e227b6-4316-4fa4-9946-f13d8f32f558
+- Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A small girl in a pink hoodie, backpack on, grins up at the school leader shaking her hand at the door while her mother looks on behind her. Drop-off, greeting and a parent in one frame: the start of the journey as the copy means it. The leader stands right of centre.
+
+### Option 2: 20261028_7-11_IPES_NWK_0093
+
+![Option 2](uncommon-elementary-schools/20261028_7-11_IPES_NWK_0093.jpg)
+
+- MediaValet ID: e18ada76-db71-4a1e-bc18-b1ea1e045faa
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A boy in a puffer jacket beams straight at the camera as he high-fives his teacher in the doorway, the street behind him. He sits exactly right of centre, where the slot wants the subject. The teacher is seen from behind; the boy is the picture.
+
+### Option 3: 20261105_7-11_RPACES-ROC_0117
+
+![Option 3](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_0117.jpg)
+
+- MediaValet ID: facb01e9-469e-408e-8a87-0aa41059e16f
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl in bright pink with her backpack walks in through the gate, a boy laughing beside her and classmates behind. Arrival with momentum, the whole line of children coming to school. Rochester.
+
+### Option 4: 20261117_7-11_CPMES-CAM_0156
+
+![Option 4](uncommon-elementary-schools/20261117_7-11_CPMES-CAM_0156.jpg)
+
+- MediaValet ID: d2dab039-20dc-4fa7-b1bd-722acdd7ce63
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl in a gold coat smiles at the camera as she walks along the school's brick wall, two children in bright jackets behind her. Calm, warm arrival. Camden.
+
+### Option 5: 20261028_7-11_IPES_NWK_0097
+
+![Option 5](uncommon-elementary-schools/20261028_7-11_IPES_NWK_0097.jpg)
+
+- MediaValet ID: 5eb7eaa4-3fb2-4d12-9d12-5a9ba928d0a2
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl in a pink jacket and plaid pinafore, backpack on, gives two thumbs up outside the school with a huge smile. The most direct "strong start" in the set. She stands centre; the background is soft enough for the tint.
+
+### Option 6: 20261105_7-11_RPACES-ROC_0113
+
+![Option 6](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_0113.jpg)
+
+- MediaValet ID: 8dbe8917-00d2-4b4c-b46a-245403fd60e8
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl in pink with a lilac backpack grins at the camera at the iron gate, holding her straps, morning light behind. A single child at the threshold. Rochester.
+
+### Option 7: 20261022_UBWE_0053
+
+![Option 7](uncommon-elementary-schools/20261022_UBWE_0053.jpg)
+
+- MediaValet ID: 11425f4e-5257-41fa-a554-cf7f22674abe
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A boy in a red beanie and winter coat smiles from inside the bright blue school doorway, backpack on, the street behind. Walking in. Brooklyn.
+
+### Option 8: 20261029_NWK-WPES_0037
+
+![Option 8](uncommon-elementary-schools/20261029_NWK-WPES_0037.jpg)
+
+- MediaValet ID: f9fcc900-cdc7-45e7-9c2f-30672214011d
+- Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl with pink beads in her braids shakes hands with a smiling teacher in a plaid coat at the front door, her mother smiling behind her. The second drop-off with a parent in it. The girl's face is in profile; she is smiling.
+
+**Also looked at, not proposed.** 20261028_7-11_IPES_NWK_0086 and _0016 (the same Newark boy, handshake and hug: the face is hidden or in profile). 20261029_NWK-WPES_0031 and _0036 (West Side Park, a boy at the door: his back). 20261117_7-11_CPMES-CAM_0078 and _0172 (Camden, greetings at the door: the children's backs). 20261026_7-11_FES_NWK_0185, _0186 and _0139, 20260908_Uncommon-IPES_0294 and _0297, NWK_FES_202418 (handshakes at the door: the child in profile or from behind, no smile). 20251216_NWK_FES_0129 (Fairmount, a girl in a pink hat at the door: profile; winter). 20261102_NWK-LES_0146 (Liberty, a girl with a Hello Kitty backpack: a small smile). 20261105_7-11_RPACES-ROC_0120 (Rochester, a girl in a blue hoodie: good, a third Rochester). 20261006_7-11_UBNE_BROOKLYN_0197, 20261029_7-11_UBWE_NYC_0700 and _0712, 20261026_NYC_UWES_0195, 20261022_UBWE_0255 and _0156, 20261105_7-11_RPACES-ROC_0614 and _0608, 20261029_7-11_UBWE_NYC_0713, 20261028_7-11_IPES_NWK_0074 (children beaming at their desks: strong faces, but indoors at a desk reads as a lesson, not a start; any of them can replace an arrival if Anthony prefers a face to a doorway). The Camden 2024 Ignotz greetings (CAM_CPCES_20240925_7-11_IGNOTZ_017, _041, _034, _016) were in the search results but their records would not load tonight; they are 2024 and the 2026 Camden shoot covers the same scene.
+
+---
+
+## Enroll in Elementary School (brief, kept for the record)
 
 **What the copy says.** "Give Their Future a Strong Start. The right education can change how a child sees the world and what they believe they can achieve. At Uncommon, we're ready to help your child build the foundation for a future full of possibility." Button: Enroll.
 
