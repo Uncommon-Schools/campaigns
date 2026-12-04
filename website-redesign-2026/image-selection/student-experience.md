@@ -276,7 +276,7 @@ No photo: none of the eight sections is text-only; the activity labels under eac
 
 **What the photo has to do.** Elementary students absorbed in reading or eager to answer, visibly curious.
 
-**Where the options came from.** Smart Image Search: "elementary student reading a chapter book at their desk with delight"; "elementary students raising hands eagerly in a bright classroom". About 200 results read as thumbnails; 7 records read, of which two turned out to be middle school photos and were moved to that section; 5 judged at full size. Three more candidates are being read and may be added.
+**Where the options came from.** Smart Image Search: "elementary student reading a chapter book at their desk with delight"; "elementary students raising hands eagerly in a bright classroom". About 200 results read as thumbnails; 7 records read, of which two turned out to be middle school photos and were moved to that section; 5 judged at full size.
 
 ### Option 1: 20251016_BROOKLYN_UBSE_725-2
 
@@ -317,3 +317,155 @@ No photo: none of the eight sections is text-only; the activity labels under eac
 - MediaValet ID: 8898446c-828e-413c-a5c5-8a8988f1bcdb
 - Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 3163 x 4742, portrait. Release status: blank.
 - Why: A Bed-Stuy West girl deep in a paperback at her desk. Portrait, so it fits an upright tile without a crop; the one option where the book, not the camera, has her attention.
+
+### Option 6: 20261026_7-11_FES_NWK_1313
+
+![Option 6](student-experience/20261026_7-11_FES_NWK_1313.jpg)
+
+- MediaValet ID: 70afac4b-98a1-4dec-a3e0-6903b6c6274d
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Fairmount class with every hand in the air, the boy in the middle grinning and reaching highest. Eagerness, the copy's "curiosity", in a full room.
+
+### Option 7: 20261027_12-4-VES-NWK_2175
+
+![Option 7](student-experience/20261027_12-4-VES-NWK_2175.jpg)
+
+- MediaValet ID: 0b35ad1d-a305-4b88-94ff-2787cd3de04b
+- Shot October 27, 2026. NSA VES - Vailsburg Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Vailsburg boy with his hand straight up and a steady look, the girl beside him scrunching her face in delight. Two moods of the same lesson in one frame.
+
+### Option 8: 20261116_7-11_CAM_CPCES_0710
+
+![Option 8](student-experience/20261116_7-11_CAM_CPCES_0710.jpg)
+
+- MediaValet ID: 1c34d391-750e-49ec-b8ab-3e27e73e2fe5
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep girl in glasses with her hand raised, classmates' hands up behind her, teacher at the back. Camden for the tile; composed and ready.
+
+## Academics: Middle School (proposed December 4, 2026)
+
+**What the copy says.** "Middle School. Students deepen their understanding of academic subjects, develop their own perspectives and become increasingly independent learners."
+
+**What the slot is.** The third grade tile.
+
+**What the photo has to do.** Middle schoolers working together or thinking on their own, perspectives forming.
+
+**Where the options came from.** Smart Image Search: "middle school students collaborating on a group project at a table"; "middle school student writing an essay or taking notes thoughtfully". About 150 results read as thumbnails; 8 records read and judged at full size; two dropped because the student looked unhappy rather than concentrated. Middle school classrooms in the library photograph quieter than elementary ones: these are working scenes, chosen for engagement, with the smiling ones first.
+
+### Option 1: 20261106_7-11_RPBCMS-ROC_0577
+
+![Option 1](student-experience/20261106_7-11_RPBCMS-ROC_0577.jpg)
+
+- MediaValet ID: 396889a9-548f-4fa3-88ad-7212ea511042
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Rochester Prep middle schoolers around a table, the boy at the end smiling across at a classmate as they talk through the work. "Develop their own perspectives" as a conversation; Rochester.
+
+### Option 2: 20261117_12-4_CPMMS-CAM_0639
+
+![Option 2](student-experience/20261117_12-4_CPMMS-CAM_0639.jpg)
+
+- MediaValet ID: feb1513f-8836-40bd-84c4-a3b26f777001
+- Shot November 17, 2026. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Camden Prep teacher at a table with four students, one explaining with his pencil while the others follow. Group work with the teacher inside it, not over it; Camden.
+
+### Option 3: 20261008_7-11_RPC_BOSTON_0106
+
+![Option 3](student-experience/20261008_7-11_RPC_BOSTON_0106.jpg)
+
+- MediaValet ID: 3675d997-fa24-4c53-be9b-df51a93ccb3c
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Roxbury Prep student writing beside his teacher at a shared table, a Harvard pennant between them. The independent learner with support at his elbow; Boston.
+
+### Option 4: 20261027_7-11_VMS-NWK_0967
+
+![Option 4](student-experience/20261027_7-11_VMS-NWK_0967.jpg)
+
+- MediaValet ID: 59657322-8cba-461a-9fcc-1e77792eb044
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Vailsburg Middle class reading, the boy in front holding his novel up and absorbed. Independent reading in a full room; Newark.
+
+### Option 5: 20251218_NWK_VMS_0036
+
+![Option 5](student-experience/20251218_NWK_VMS_0036.jpg)
+
+- MediaValet ID: 5d55fc12-995d-48b6-b167-81691c610e72
+- Shot December 18, 2025. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Vailsburg boy with a paperback open at his desk, reading closely. The quietest option, for a tile that should read as study.
+
+### Option 6: 20261026_12-4_CMS_NWK_1142
+
+![Option 6](student-experience/20261026_12-4_CMS_NWK_1142.jpg)
+
+- MediaValet ID: 72724240-2aef-4052-8655-5386c08bad49
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 3163 x 4742, portrait. Release status: blank.
+- Why: A Central Avenue Middle student in a green polo and headwrap, pencil on her notebook, looking toward the board. Portrait, so it fits an upright tile as is.
+
+Not proposed after judging at full size: 20261117_12-4_CPMMS-CAM_0083 and 20261105_NYC_UEBM_0283 (both students read as downcast rather than concentrating).
+
+## Academics: High School (proposed December 4, 2026)
+
+**What the copy says.** "High School. Students engage with advanced coursework and receive personalized college guidance to prepare for success beyond graduation."
+
+**What the slot is.** The fourth grade tile.
+
+**What the photo has to do.** High schoolers in seminar or advanced work, or with a college counselor, capable and engaged.
+
+**Where the options came from.** Smart Image Search: "high school students in a seminar discussion around a table"; "high school student with a college counselor reviewing applications". About 150 results read as thumbnails; 8 records read and judged at full size; one dropped because both students face down into their papers.
+
+### Option 1: 20251002_NWK_WPHS_7-11_0179
+
+![Option 1](student-experience/20251002_NWK_WPHS_7-11_0179.jpg)
+
+- MediaValet ID: 3e1090a2-8266-4e9c-b442-7667b12c5e31
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Washington Park High student making his point with both hands in a seminar, his classmate across the table smiling as he listens. "Advanced coursework" as discussion; Newark.
+
+### Option 2: 20261103_NWK-LPHS_0767
+
+![Option 2](student-experience/20261103_NWK-LPHS_0767.jpg)
+
+- MediaValet ID: 3c6df240-856f-465d-bcf7-6b0eb09fc010
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Lincoln Park High student in glasses, hands clasped, leaning in to listen, a classmate speaking beside her. Engaged and thoughtful; the newest Newark shoot.
+
+### Option 3: 20261007_7-4_RPHS_BOSTON_0425
+
+![Option 3](student-experience/20261007_7-4_RPHS_BOSTON_0425.jpg)
+
+- MediaValet ID: 87ebfaec-150b-4a5b-92d1-25eddd64e114
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: Four Roxbury Prep High students around a seminar table with name cards, two of them smiling at the speaker. Boston, and the one group where every face is in play.
+
+### Option 4: 20261006_7-2_UCHS-BROOKLY_0351
+
+![Option 4](student-experience/20261006_7-2_UCHS-BROOKLY_0351.jpg)
+
+- MediaValet ID: 158d0715-c79d-40ee-b3d4-697c2cae37bc
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported.
+- Why: Two Uncommon Charter High students reaching across the table to shake hands, both grinning. Collaboration with warmth; NYC.
+
+### Option 5: 20261007_7-4_RPHS_BOSTON_0948
+
+![Option 5](student-experience/20261007_7-4_RPHS_BOSTON_0948.jpg)
+
+- MediaValet ID: b797b719-fbdd-4f13-b2a4-dff5a3069b6b
+- Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
+- Why: A Roxbury Prep High student on a couch with her counselor, a college brochure in her hands, both smiling. The copy's "personalized college guidance" in one frame.
+
+### Option 6: 20251021_BROOKLYN_UPC_251-2
+
+![Option 6](student-experience/20251021_BROOKLYN_UPC_251-2.jpg)
+
+- MediaValet ID: 7ccbb552-5c6e-4e2c-a35e-f4811e4fe404
+- Shot October 21, 2025. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported.
+- Why: A teacher leaning over a desk to point at a student's work while he reads it with her. One-to-one help on advanced work; a retouched 2025 select.
+
+### Option 7: 20261103_NWK-LPHS_0288
+
+![Option 7](student-experience/20261103_NWK-LPHS_0288.jpg)
+
+- MediaValet ID: 958a6c93-5e9f-4a86-beb9-0e96076d5e36
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: A Lincoln Park High student writing at his desk under a grammar poster, calm and focused. The quiet study option for the tile.
+
+Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' faces are turned down to their papers).
