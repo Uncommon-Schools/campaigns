@@ -12,7 +12,7 @@ Working collection in MediaValet: "Website Redesign - Student Experience" (creat
 
 **Release status.** Most records show Media Release Status as "Not Yet Reported" or blank. No Rejected photo is proposed; the catalog does not filter on the rest (rule 17).
 
-**Overlap with the other pages.** No photo already proposed in any of the thirteen other page catalogs (Homepage, Find a School, Careers, About Uncommon, Support Uncommon, Our Results, Uncommon PreK, Uncommon Elementary Schools, Uncommon Middle Schools, Uncommon High Schools, Enroll Now, Mission, Why Uncommon) is proposed here, so no two pages show the same picture. That is a choice for Anthony to keep or drop; it matters most for the four grade bands, which Why Uncommon also carries.
+**Overlap with the other pages.** Anthony's rule is that no photo appears in two sections of one page, and that holds here. Across pages, the strongest photo for a section was kept even where another page's catalog already proposes it; every such option carries an "Also proposed on" line naming the page, so Anthony can keep one or swap one at pruning. The overlaps sit mostly in the Culture cards and the Support cards, where the library's 2026 shoots have one or two standout frames per school.
 
 Status: catalog sent December 3, 2026, awaiting Anthony's prune. Twenty-one sections.
 
@@ -259,6 +259,7 @@ No photo: none of the eight sections is text-only; the activity labels under eac
 - MediaValet ID: aeac2576-8851-4a49-8647-9a1ecc58640a
 - Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, -, pre-k. 4743 x 3162, landscape. Release status: blank.
 - Why: A Bed-Stuy Pre-K girl with navy bows writing on a whiteboard, looking up with a soft smile. Early literacy, the copy's third phrase.
+- Also proposed on: Uncommon PreK.
 
 ### Option 6: 20261021_UBPK_0062
 
@@ -367,6 +368,7 @@ No photo: none of the eight sections is text-only; the activity labels under eac
 - MediaValet ID: feb1513f-8836-40bd-84c4-a3b26f777001
 - Shot November 17, 2026. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: blank.
 - Why: A Camden Prep teacher at a table with four students, one explaining with his pencil while the others follow. Group work with the teacher inside it, not over it; Camden.
+- Also proposed on: Find a School.
 
 ### Option 3: 20261008_7-11_RPC_BOSTON_0106
 
@@ -451,6 +453,7 @@ Not proposed after judging at full size: 20261117_12-4_CPMMS-CAM_0083 and 202611
 - MediaValet ID: b797b719-fbdd-4f13-b2a4-dff5a3069b6b
 - Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
 - Why: A Roxbury Prep High student on a couch with her counselor, a college brochure in her hands, both smiling. The copy's "personalized college guidance" in one frame.
+- Also proposed on: About Uncommon.
 
 ### Option 6: 20251021_BROOKLYN_UPC_251-2
 
@@ -487,6 +490,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: e18ada76-db71-4a1e-bc18-b1ea1e045faa
 - Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: A small boy with a dinosaur backpack high-fiving his teacher at the door, grinning at the camera over her hand. The copy's "someone who knows your child's name", first thing in the morning; Newark.
+- Also proposed on: Enroll Now, Uncommon Elementary Schools.
 
 ### Option 2: 20261015_UBSE_0007
 
@@ -495,6 +499,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: 68e227b6-4316-4fa4-9946-f13d8f32f558
 - Shot October 15, 2026. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
 - Why: A principal in a suit bending to shake a little girl's hand at the Brownsville South door while her mother looks on. The welcome, the child's upturned face and the family in one frame.
+- Also proposed on: Uncommon Elementary Schools.
 
 ### Option 3: 20261105_7-11_RPACES-ROC_0166
 
@@ -503,6 +508,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: ccefddd8-4204-46bd-85d1-1c894dce4653
 - Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: A Rochester Prep staff member high-fiving a girl with a pink backpack at the entrance, both smiling. Rochester; the lit doorway reads as early morning.
+- Also proposed on: Enroll Now.
 
 ### Option 4: 20261028_7-11_IPES_NWK_0262
 
@@ -527,6 +533,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: 5b968a5f-2c3e-43ef-afd7-e2b294a25178
 - Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
 - Why: A teacher greeting a line of children at the West Side Park door, hand in hand with a girl in a pink backpack. The greeting as a daily ritual, with the line behind.
+- Also proposed on: Careers.
 
 ### Option 7: 20261027_NYC_UEGM_0111
 
@@ -569,6 +576,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: bee4a9a4-d4f5-4558-8fc0-b94f71effdba
 - Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
 - Why: A whole Liberty Elementary class cross-legged on the coloured rug, faces up and smiling toward the teacher. The community meeting seen whole; Newark.
+- Also proposed on: Uncommon Elementary Schools.
 
 ### Option 3: 20260527_SSD_UCHS_0102
 
@@ -635,6 +643,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: 5f939fd3-0490-4510-8eb4-538c1531f241
 - Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: A small boy with his hand on his head and a wide, surprised smile at his desk. The instant of getting it.
+- Also proposed on: Mission.
 
 ### Option 3: 20251010_BK_UKES_7-1230_1055
 
@@ -817,6 +826,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: 28a8c914-6e30-44c9-a3c9-cca0c4344d36
 - Shot October 14, 2025. UCHE - Uncommon Crown Heights Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported.
 - Why: A grandmother in a yellow cardigan on the gym floor with the children, a teacher crouched beside her, both smiling at a small girl. Family inside the school day; a retouched 2025 select.
+- Also proposed on: Enroll Now.
 
 ### Option 2: 20260908_Uncommon-IPES_0220
 
@@ -825,6 +835,7 @@ Not proposed after judging at full size: 20251204_NWK_LPHS_0197 (both students' 
 - MediaValet ID: 0b19385c-8909-4402-9069-215eac2d6a45
 - Shot September 8, 2026. School and region not in the record (a retouched copy); the file name gives them. 5196 x 3464, landscape. Release status: blank.
 - Why: A teacher with a name tag crouching to greet children, another staff member smiling behind, at an Independence Park family event in September 2026. Warm and open.
+- Also proposed on: Enroll Now.
 
 ### Option 3: 20261027_NYC_UEGM_0155
 
@@ -959,6 +970,7 @@ Not proposed after judging at full size: 20261007_RPHS-volleyball_BOSTON_0077 (e
 - MediaValet ID: ff65457e-8a70-4497-8172-80a99a3028c9
 - Shot December 16, 2025. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported.
 - Why: A Fairmount Elementary cast in bright hats, arms up, singing on the gym stage. "Take the stage in a musical"; Newark.
+- Also proposed on: Support Uncommon.
 
 ### Option 3: 20261027_NYC_UEGM_0306
 
@@ -1049,6 +1061,7 @@ Not proposed after judging at full size: 20261007_RPHS-volleyball_BOSTON_0077 (e
 - MediaValet ID: f84c0a82-a64d-4b79-bb74-22401de61e2c
 - Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, -, middle school. 3163 x 4742, portrait. Release status: blank.
 - Why: The same speaker, closer, hands clasped as she makes her point. Portrait.
+- Also proposed on: Support Uncommon.
 
 ### Option 3: 20261013_UPCHS_NYC_0960
 
@@ -1165,6 +1178,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: 7054bd64-f83b-4922-b576-2689daba684b
 - Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, -, pre-k. 4743 x 3162, landscape. Release status: blank.
 - Why: A Bed-Stuy Pre-K teacher at a round table with four small children, one finger raised mid-answer. The youngest small group.
+- Also proposed on: Why Uncommon.
 
 ### Option 6: 20261105_7-11_RPACES-ROC_1306
 
@@ -1199,6 +1213,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: c0f4cc47-b48b-464d-b450-b18a5b0f6ee1
 - Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: A Camden Prep teacher high-fiving a girl across her desk, both smiling. One-to-one support that ends in a win; Camden.
+- Also proposed on: Uncommon Elementary Schools, Why Uncommon.
 
 ### Option 2: 20261102_NWK-LES_0538
 
@@ -1297,6 +1312,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: ee043cfa-7f1c-436f-a0c3-da293fa75b29
 - Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
 - Why: Two West Side Park teachers at a table with three students and flash cards. Small-group language work with two adults.
+- Also proposed on: Careers.
 
 ### Option 6: 20261029_NWK-WPES_0530
 
@@ -1331,6 +1347,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: 72bfe491-a72c-495f-b394-db89a85b23ff
 - Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
 - Why: A Roxbury Prep High student on a couch with her counselor, a teen mental health booklet between them, both smiling. The copy's "counseling", in the room it happens in; Boston.
+- Also proposed on: Uncommon High Schools.
 
 ### Option 2: 20261007_7-4_RPHS_BOSTON_0955
 
@@ -1339,6 +1356,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: 67b2b209-71f5-4e19-8ee9-6e2de82d4493
 - Shot October 7, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported.
 - Why: The same pair, the counselor speaking with her hands, the student listening. A second frame of the same conversation.
+- Also proposed on: Careers.
 
 ### Option 3: 20261105_7-11_RPACES-ROC_0839
 
@@ -1347,6 +1365,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: be8b27fc-10f7-4eac-9179-b7c5b51d3619
 - Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: A Rochester Prep girl at a table talking with a staff member who smiles across a laptop. Younger, and Rochester.
+- Also proposed on: Enroll Now, Why Uncommon.
 
 ### Option 4: 20261117_7-11_CPMES-CAM_0229
 
@@ -1413,6 +1432,7 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: 5863561f-d3d2-4138-acaf-6b42cd14025d
 - Shot October 8, 2025. UOHM - Uncommon Ocean Hill Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: Not Yet Reported.
 - Why: Two Ocean Hill middle schoolers chin in hand at lunch, smiling. NYC.
+- Also proposed on: Uncommon Middle Schools.
 
 ### Option 5: 20250929_NWK_LPHS_12-4_0005
 
