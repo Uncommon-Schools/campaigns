@@ -193,3 +193,162 @@ Proposed portal sections, one per heading: Apply Hero; Enrollment Steps; Grade/R
 **Also considered, not proposed:** Front-office and staff portraits found by these searches are held for Need Help so no photo repeats: 20251112_CAM_CPMMS_1164, 20251027_BK_UEBES-PK_7-2_2367, 20251118_BOS_RPHS_7-12_0997 and 1000, 20251113_CAM_CPCMS_12-4-00282, 20261008_7-11_RPC_BOSTON_1238, 20261020_UEBE_UEPK_0395, 20260908_Uncommon-IPES_0114, NYC_UBSE_IGNOTZ_20241007_00879 and 00881, NYC_UEBEA_IGNOTZ_20241007_00281, 20261117_12-4_CPMMS-CAM_0408. The pool is Newark and Camden heavy because those are the only 2024 to 2026 shoots with a parent at a table; New York City, Boston and Rochester carry the other sections.
 
 ---
+
+
+## Grade/Region Selection (proposed December 3, 2026)
+
+**What the copy says.** Section 3, "Grade/Region Selection": the family picks the region and the grade. From the FAQs: lotteries for Kindergarten in Rochester and Newark and for grades K and 5 in New York City; waiting lists through grade 12 (Rochester, Newark) and grade 9 (New York City).
+
+**What the slot is.** A chooser block, most likely cards or tabs by region (Boston, Camden, Newark, New York City, Rochester) and by grade (Pre-K, elementary, middle, high). No design; one portal section holding candidates for every region and every grade level, labelled in the catalog, so the cards can be filled whichever way the design goes.
+
+**What the photo has to do.** One or two photos per region, each from a school in that region, and one or two per grade level, each showing children of that age, all happy and facing the camera.
+
+**Searches run (Smart Image Search, landscape):** "parent and child smiling together at school"; "parent and child smiling together at school"; "parent and child smiling together at school"; "parent and child smiling together at school"; "parent and child smiling together at school"; "pre-k children playing and laughing in a classroom"; "elementary students smiling in class raising hands"; "middle school students laughing together in a classroom"; "high school students smiling together in a hallway"; the five region searches ran with the Custom Attributes filter Region set to Boston, Camden, Newark, NYC and Rochester in turn. 450 search results read on contact sheets, 59 candidates' records read, 58 judged at full size. Two candidates per region and two per grade level are proposed, labelled in the reason so the cards can be filled whichever way the design goes. Excluded at full size: 20261103_NWK-LPHS_0821 (back to the camera), 20261110_12-4_RPSJCMS-ROC_0482 and 20261105_7-11_RPACES-ROC_0706 (profiles), 20261105_NYC_UEBM_0338 (the adult does not smile), and the 2016 to 2023 shoots.
+
+### Option 1: 20261008_7-11_RPC_BOSTON_0647
+
+![Option 1](enroll-now/20261008_7-11_RPC_BOSTON_0647.jpg)
+
+- MediaValet ID: f44bf457-e581-4a47-9edd-ff79b8a3149d
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Boston. A Roxbury Prep Proctor Street staff member in a green hoodie and a middle schooler stand arm in arm under the Roxbury lettering on the gym wall, both smiling at the camera. The Boston card: school name in frame, warmth in front of it.
+
+### Option 2: 20261005_RPDC_7-3_BOSTON_1968
+
+![Option 2](enroll-now/20261005_RPDC_7-3_BOSTON_1968.jpg)
+
+- MediaValet ID: 6df8b177-5218-45bb-b0e2-ba8ad293edd5
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Boston. Outside Roxbury Prep Dorchester a teacher and a student in a Roxbury Prep sweatshirt flash peace signs at the camera against the brick wall, both grinning. A second Boston card with the school on the shirt.
+
+### Option 3: 20261116_7-11_CAM_CPCES_0494
+
+![Option 3](enroll-now/20261116_7-11_CAM_CPCES_0494.jpg)
+
+- MediaValet ID: 86d85dae-6161-4ca7-8f36-9f556772c6e2
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Camden. Two Camden Prep Copewood Elementary girls make a heart with their hands in the hallway, laughing at the camera. The Camden card, and the youngest, happiest frame in the Camden pool.
+
+### Option 4: 20260312_CAMDEN_CPHS_1637
+
+![Option 4](enroll-now/20260312_CAMDEN_CPHS_1637.jpg)
+
+- MediaValet ID: a339f3e4-67a0-4946-b49f-48b02985d6a2
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Camden. Two Camden Prep High School students stand by the lockers with a laptop and a jacket, smiling at the camera. The Camden card with the high school, so the region shows both ends of the grade span.
+
+### Option 5: 20261027_7-11_VMS-NWK_0165
+
+![Option 5](enroll-now/20261027_7-11_VMS-NWK_0165.jpg)
+
+- MediaValet ID: 1148cd3b-f55a-44c4-a2a6-742c699ddd2a
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Newark. A North Star Vailsburg Middle student and a staff member give two thumbs up to the camera, side by side. The Newark card.
+
+### Option 6: 20261026_12-4_CMS_NWK_1479
+
+![Option 6](enroll-now/20261026_12-4_CMS_NWK_1479.jpg)
+
+- MediaValet ID: c80a2cd1-a16b-4cbd-ad92-c220d659964d
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Newark. A North Star Central Avenue Middle teacher in purple and a student lean together on the stairs, both smiling to camera. A second Newark card, a different school.
+
+### Option 7: 20261022_UBWE_0281
+
+![Option 7](enroll-now/20261022_UBWE_0281.jpg)
+
+- MediaValet ID: 2dd993f6-ce8f-4987-9ec2-02b6be391e3b
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: New York City. A Bed-Stuy West Elementary teacher hugs a small boy who beams at the camera over her shoulder. The New York City card.
+
+### Option 8: 20261013_UPCHS_NYC_0077
+
+![Option 8](enroll-now/20261013_UPCHS_NYC_0077.jpg)
+
+- MediaValet ID: d6f4d298-8051-4ee4-b66f-81af431850f6
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: New York City. Five Uncommon Preparatory Charter High School students and a dean stand in the blue-locker hallway, all facing the camera. The New York City card with the high school.
+
+### Option 9: 20261110_12-4_RPSJCMS-ROC_0249
+
+![Option 9](enroll-now/20261110_12-4_RPSJCMS-ROC_0249.jpg)
+
+- MediaValet ID: 9fb80f9b-d02f-421d-8f1a-24e3ae6a1c95
+- Shot November 10, 2026. RPSJC-MS - Rochester Prep St. Jacob Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Rochester. Four Rochester Prep St. Jacob Campus middle schoolers stand arms crossed in the hallway, grinning. The Rochester card.
+
+### Option 10: 20261105_7-11_RPACES-ROC_0844
+
+![Option 10](enroll-now/20261105_7-11_RPACES-ROC_0844.jpg)
+
+- MediaValet ID: d659ca15-3260-4232-a955-07183dc4be26
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Rochester. A Rochester Prep elementary girl and her teacher at a table with a binder and laptop, both turned to the camera and smiling. A second Rochester card, the elementary grades.
+
+### Option 11: 20261021_UBPK_0412
+
+![Option 11](enroll-now/20261021_UBPK_0412.jpg)
+
+- MediaValet ID: 6d4a91df-6313-4e4e-b36f-3b3d3bcc3847
+- Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, pre-k. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Pre-K. A Bed-Stuy Pre-K girl in a paper crown turns from the play tray to grin at the camera, classmates behind her. The Pre-K card.
+
+### Option 12: 20261021_UBPK_0239
+
+![Option 12](enroll-now/20261021_UBPK_0239.jpg)
+
+- MediaValet ID: 84b229cc-bdce-40a1-99fc-f206dfdc3131
+- Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, pre-k. 4743 x 3162, landscape. Release status: blank. Record: Professional Photography.
+- Why: Pre-K. Three Bed-Stuy Pre-K children on the carpet, fists crossed over their chests mid-song, the middle one smiling wide. A second Pre-K card, in a lesson.
+
+### Option 13: 20261027_12-4-VES-NWK_2181
+
+![Option 13](enroll-now/20261027_12-4-VES-NWK_2181.jpg)
+
+- MediaValet ID: d3ee99a4-a147-4382-a4f6-b71d98b185ea
+- Shot October 27, 2026. NSA VES - Vailsburg Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Elementary. A classroom of North Star Vailsburg Elementary children shoot their hands up, the girl in front beaming at the camera. The Elementary card: eagerness in one frame.
+
+### Option 14: 20261029_7-11_UBWE_NYC_0622
+
+![Option 14](enroll-now/20261029_7-11_UBWE_NYC_0622.jpg)
+
+- MediaValet ID: a73cab13-0fdf-4fed-937e-ee33f93d64b0
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: Elementary. Bed-Stuy West Elementary students with hands raised, a smiling girl in focus. A second Elementary card, New York City.
+
+### Option 15: 20251215_NWK_CHMS_1089
+
+![Option 15](enroll-now/20251215_NWK_CHMS_1089.jpg)
+
+- MediaValet ID: 936032a4-e3d2-4f70-93c1-5186c58d95d3
+- Shot December 15, 2025. NSA CHMS - Clinton Hill Middle, Newark, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Middle School. Three North Star Clinton Hill Middle students lean on each other in the hallway, laughing. The Middle School card.
+
+### Option 16: 20260122_BK_UBNM_1160
+
+![Option 16](enroll-now/20260122_BK_UBNM_1160.jpg)
+
+- MediaValet ID: 732d8a1f-3d0c-402f-a5cc-084ec7e714fc
+- Shot January 22, 2026. UBNM - Uncommon Brownsville North Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: Middle School. A Bed-Stuy North Middle student (Leadership Prep Ocean Hill sweatshirt) turns at her desk to smile at the camera. A second Middle School card, in class.
+
+### Option 17: 20261013_UCC_0210
+
+![Option 17](enroll-now/20261013_UCC_0210.jpg)
+
+- MediaValet ID: d59e1820-c1e1-47e2-962e-6b26058fd5c6
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: High School. An Uncommon Collegiate Charter High School student and his teacher give a thumbs up to the camera over a laptop, both laughing. The High School card.
+
+### Option 18: 20260312_CAMDEN_CPHS_1628
+
+![Option 18](enroll-now/20260312_CAMDEN_CPHS_1628.jpg)
+
+- MediaValet ID: 502d5a5b-0cfd-43b9-9131-e40abf73a8ce
+- Shot March 12, 2026. CPHS - Camden Prep High School, Camden, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload). Record: Professional Photography.
+- Why: High School. Three Camden Prep High School students in the locker hallway, papers in hand, smiling at the camera. A second High School card.
+
+**Also considered, not proposed:** Held back so no photo repeats: the Camden parent-and-child portraits 20261116_7-11_CAM_CPCES_0410, 0422, 0457 and 0480 (Need Help or Key Dates), the Pre-K carpet scenes 20261021_UBPK_0101 and 20251009_BK_UCPK_7-1230_0738 (records still to read), 20261022_UBWE_0641, 20261029_7-11_UBWE_NYC_0631, 20261008_7-11_RPC_BOSTON_0473, 0525 and 0766, 20261015_UBSE_0939, 20261020_UEBE_UEPK_0572, 20261026_12-4_CMS_NWK_0558, 20261007_7-1_UBEM-BROOKLYN_0522, RETOUCHED_20251218_NWK_VES_1529, NWK_WPES_2024146 and NYC_UBWM_IGNOTZ_20241007_00108.
+
+---
