@@ -6,7 +6,7 @@ How the options are chosen: the rules and method in `GUIDE.md`. Read first: Lind
 
 Working collection in MediaValet: "Website Redesign - Uncommon Elementary Schools" (exists; the Hero options below are being added). Portal: not yet created.
 
-Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (4, in the collection; more may follow once the rest of the shortlist loads); A Day in Elementary School and Enroll in Elementary School in progress.
+Status: searching, December 3, 2026 (window 9230). Hero proposed (7, in the collection); Feature banner proposed (7, in the collection); A Day in Elementary School and Enroll in Elementary School in progress.
 
 ## The page's photo blocks
 
@@ -111,7 +111,7 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 
 **What the photo has to do.** Catch the moment of a breakthrough: a child's pride at getting something right and a teacher reacting to it. A teacher in frame proves "our teachers make those moments possible". Landscape, the faces in the upper half or right of centre, clear of the card.
 
-**Searches run (Smart Image Search, landscape):** "teacher celebrating with a young student who got the answer right"; "elementary student proudly showing her work to her teacher"; "young student raising hand excitedly in elementary classroom"; "teacher kneeling beside a young student's desk helping them read" (the last one stopped on a slow page and is rerun with the later sections); plus the four elementary regions' Enrollment Final Selects collections, which hold two teacher high-fives, both from the Camden shoot and both marked Rejected (Do Not Use Externally) in their records, so not proposed. About 430 results looked at as thumbnails; 21 records read; 7 judged at full size so far. Seven more candidates (two more Newark high-fives, a Rochester teacher showing a boy his paper, a Williamsburg teacher at a boy's desk, and three hands-up classroom scenes from Bed-Stuy West, Rochester St. Jacob and Camden Mt. Ephraim) are still loading at full size on the busy machine; if any holds up it is added here and to the collection.
+**Searches run (Smart Image Search, landscape):** "teacher celebrating with a young student who got the answer right"; "elementary student proudly showing her work to her teacher"; "young student raising hand excitedly in elementary classroom"; "teacher kneeling beside a young student's desk helping them read" (the last one stopped on a slow page and is rerun with the later sections); plus the four elementary regions' Enrollment Final Selects collections, which hold two teacher high-fives, both from the Camden shoot and both marked Rejected (Do Not Use Externally) in their records, so not proposed. About 530 results looked at as thumbnails; 29 records read; 14 judged at full size.
 
 ### Option 1: 20261029_7-11_UBWE_NYC_0545
 
@@ -145,7 +145,31 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 - Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
 - Why: A girl in glasses high-fives her teacher at her desk, the teacher's hand on her worksheet, bookshelves behind. The teacher sits right of centre. Camden, three weeks ago.
 
-**Also looked at, not proposed.** 20261104_7-11_RPJCES-ROC_0752 (Rochester, teacher and boy with fingers raised: the boy's back is to the camera). 20251217_NWK_LES_0463 (Newark, high-five: the girl's face is turned away). 20251010_BK_UKES_7-1230_1235 (Kings Elementary, a girl presenting at a podium: seen from behind). _retouched_20251113_CAM_CPCES_7-11_0652 and _1374 in the Camden Enrollment Final Selects (teacher high-fives: Rejected, Do Not Use Externally). 20261020_UEBE_UEPK_0533, 20251024_ROC_RPAC–ES_7-11_0014 and similar (two adults, no child). Middle school frames (UEGMS, CPMMS, CHMS, UBEM in the file name) and everything shot before 2024 were passed over.
+### Option 5: 20261028_7-11_IPES_NWK_0592
+
+![Option 5](uncommon-elementary-schools/20261028_7-11_IPES_NWK_0592.jpg)
+
+- MediaValet ID: 4f111980-2705-4d88-b686-d3cbe9b26b0c
+- Shot October 28, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A small girl in a pinafore stretches up from her worksheet to high-five her teacher, pencil still in hand, mouth open in delight. The youngest face in the section, and the teacher sits right of centre.
+
+### Option 6: 20261117_7-11_CPMES-CAM_0529
+
+![Option 6](uncommon-elementary-schools/20261117_7-11_CPMES-CAM_0529.jpg)
+
+- MediaValet ID: d15b8905-c6b5-4767-a82f-662e2767f456
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A boy holds up his whiteboard with the answer in one hand and shoots the other hand up, beaming: the exact moment of "I can do this now". The teacher stands at his side. He sits left of centre, so the text card would sit over his desk, not his face; the design team can place the card right if they prefer.
+
+### Option 7: 20261029_7-11_UBWE_NYC_0736
+
+![Option 7](uncommon-elementary-schools/20261029_7-11_UBWE_NYC_0736.jpg)
+
+- MediaValet ID: 3248f4fa-bce5-4fb5-b016-0ca1cc3569c7
+- Shot October 29, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: blank. Record: Professional Photography.
+- Why: A girl throws both arms up with a shout of joy at her desk, the whole class behind her doing the same. No teacher in frame, but it is the purest picture of the copy's "moment". Faces in the upper half, above the card.
+
+**Also looked at, not proposed.** 20261104_7-11_RPJCES-ROC_1297 (Rochester, girl with hand up, a quieter version of Option 7, held for A Day in Elementary School). 20251217_NWK_LES_0760 (Newark, high-five across a table: the boy is in profile). 20261105_7-11_RPACES-ROC_0891 (Rochester, a teacher showing a girl her paper: neither smiles). 20261026_NYC_UWES_0490 (Williamsburg, teacher pointing at a boy's board: the boy is small in frame). 20261104_7-11_RPJCES-ROC_0752 (Rochester, teacher and boy with fingers raised: the boy's back is to the camera). 20251217_NWK_LES_0463 (Newark, high-five: the girl's face is turned away). 20251010_BK_UKES_7-1230_1235 (Kings Elementary, a girl presenting at a podium: seen from behind). _retouched_20251113_CAM_CPCES_7-11_0652 and _1374 in the Camden Enrollment Final Selects (teacher high-fives: Rejected, Do Not Use Externally). 20261020_UEBE_UEPK_0533, 20251024_ROC_RPAC–ES_7-11_0014 and similar (two adults, no child). Middle school frames (UEGMS, CPMMS, CHMS, UBEM in the file name) and everything shot before 2024 were passed over.
 
 ---
 
