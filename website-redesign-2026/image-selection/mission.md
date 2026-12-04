@@ -8,13 +8,13 @@ Catalog of the photos proposed for each photo section of the Mission page (uncom
 
 **Shoot dates** come from the file names (the first eight digits, year month day) unless the record says otherwise. "Final Selects" means one of the five collections "Boston / Camden / Newark / NYC / Rochester Enrollment Final Selects", pre-selected and retouched; their records carry no school or region, so those come from the file name.
 
-Working collection in MediaValet: "Website Redesign - Mission" (created December 3, 2026). Portal: not yet created; it will be made on Anthony's go by duplicating the Homepage portal, with the nine sections below.
+Working collection in MediaValet: "Website Redesign - Mission" (created December 3, 2026; every option below is in it). Portal: "Website Redesign - Mission", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-Mission, duplicated from the Homepage portal on December 3, 2026 (same settings: downloads on, access key required, the Homepage's key carried over), nine sections, one per photo section of the copy, published December 3 with all 57 options (D-123). Every section was read back against this catalog before Publish: 57 in the portal, 57 here, none misfiled.
 
 **Release status.** Most records show Media Release Status as "Not Yet Reported" or blank. No Rejected photo is proposed; the catalog does not filter on the rest (rule 17).
 
 **Overlap with About Uncommon.** The three What We Believe cards, the Results/Stats block and the Our Story paragraph repeat copy that is also on the About Uncommon page, whose photos were chosen on December 3. No photo chosen for About Uncommon is proposed here, so the two pages, which sit next to each other under About, will not show the same picture. That is a choice for Anthony to keep or drop.
 
-Status of each section: proposed (awaiting Anthony's prune), approved, in portal. All nine sections proposed December 3, 2026; 57 photos, all in the working collection, read back and matched to this catalog.
+Status: published December 3, 2026, all nine sections in the portal, awaiting Anthony's prune in the portal or the collection. Nine sections, 57 options.
 
 ## The page's photo sections
 
