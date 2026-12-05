@@ -66,7 +66,9 @@ After sections go in, Lindsey writes to them and leaves a comment reading "Conte
    Component: on the <Page> page design, the <section as a reader sees it> (what it holds, in plain words).
    Why: one sentence tying it to the page's content or the team's input.
 
-4. After his approval, record the document in the log and the Flags answered date in the Sections tab. Check the document later to confirm his replies landed.
+4. After his approval, record the document in the log and the Flags answered date in the Sections tab.
+
+Since December 5 the code agent posts the replies itself through the signed-in Google Chrome window on the Mac mini (D-136); each reply is the Section line and the Component line, no Why. Show the entries to Anthony in full before posting. Tools: `~/.claude/scratch/uncommon-b2/gdocs/` (`open_window.js`, `reply.js`, `edit_reply.js`, `replies_state.js`). Check the document later to confirm his replies landed.
 
 ## 7. Records
 
