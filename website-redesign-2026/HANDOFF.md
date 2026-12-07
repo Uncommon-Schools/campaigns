@@ -54,7 +54,7 @@ On December 2 to 4 Anthony spun up side agents, outside the usual starter messag
 - **Design Guidelines face rule (D-108).** Add to the deck a rule that no headline sits over a person's face, and flag it to Spinutech; Anthony imports deck pages into Slides himself (D-060). Deck: `deck/homepage-design-guidelines/Homepage Design Guidelines.pptx`, 16 pages; his Slides copy lacks pages 2, 5 and 10. Black, never dark navy (D-057).
 - **The design retrofit study, lean form (D-099 to D-102).** A lean Google Doc for the project team: every page with no design, the design template to use, and why, in one to three sentences, no block or node numbers. The section lists now going into the documents come from the board and analysis, not from this study; whether the study is still wanted is Anthony's call. The November 29 reading is at `~/.claude/scratch/uncommon-study/build_study.py`; the rejected document 1J2VkLqRH-BFFtqQUCBzrMqeAq_jbA-Sy71naA_iZbxY is shared with no one.
 - **Decision numbering.** D-114, D-115, D-116, D-118, D-121, D-123 and D-124 appear twice among the image agents' entries (parallel sessions, December 3); left as they are since the catalogs cite them. Cleaning up is Anthony's call.
-- **Other open items.** Round 2 note on the Schedule tab, unanswered. Lindsey as owner of the documents. Add Maria Alcon-Heraux to the Reviewers Round 1 cell of Mission and Why Uncommon (open since November 23). The counter SOW's Batch 2 says forty pages.
+- **Other open items.** Round 2 note on the Schedule tab unanswered. Lindsey as owner of the documents. Add Maria Alcon-Heraux to the Reviewers Round 1 cell of Mission and Why Uncommon. The counter SOW's Batch 2 says forty pages.
 
 ---
 
