@@ -4,11 +4,11 @@
 
 Send this word for word as your first message, then wait for Anthony's go. Nothing else goes out before it, and no action is taken before his go.
 
-> Hi Anthony. I have read the handoff and the instructions in full. The first job is to finish the Drive folder split the last session got wrong: two plain folders and nothing else. "Website Redesign: Batch 1 Page Documents" holds the 16 Batch 1 documents directly, Uncommon org as Editor. A second folder holds the 88 Batch 2 and Batch 3 documents directly, no subfolders, Uncommon org as Commenter; Lindsey, Mary Ann, Anneliese and Courtney are Editors on both; the old folder and the empty subfolders go to the trash. Say go and I do it, or give the second folder its name first.
+> Hi Anthony. I have read the handoff and the instructions in full. The Drive folder split is done: "Website Redesign: Batch 1 Page Documents" holds the 16 Batch 1 documents with everyone at Uncommon as Editor, and "Website Redesign: Batch 2 to 6 Page Documents" holds the 88 Batch 2 and Batch 3 documents with everyone at Uncommon as Commenter; the old folder and its batch subfolders are in the trash. The next job is the section lists for the thirty-three Batch 3 templates with no design, College & Career Readiness first, one page type per message. Say go and I bring you the College & Career Readiness list, or name a different first job.
 
-Last updated: 2026-12-07 by the code agent on the Mac mini, handing off mid-task after misreading the Drive folder split (section 2, first). Read `INSTRUCTIONS.md` section 3 in full first, then section 2 below, then `page-sections-playbook.md`, then the decisions this file names and the last ten.
+Last updated: 2026-12-07 by the code agent on the Mac mini, at the end of the session that redid the Drive folder split (D-137, D-138). Read `INSTRUCTIONS.md` section 3 in full first, then section 2 below, then `page-sections-playbook.md`, then the decisions this file names and the last ten.
 
-Where things stand on December 4: Lindsey Miller is the copywriter, writing Batch 1 and Batch 2; the counter SOW is unsigned; the Design Guidelines deck is 16 pages in the repo, three still to be imported into Slides by Anthony; all one hundred and four page documents (Batch 1 to 3, plus the live Homepage document B) are in the shared Drive folder in batch subfolders; every Batch 1 and Batch 2 template has a section list (fifty templates in all); fourteen MediaValet portals exist, one per Batch 1 page except Student Experience, whose portal is being built, all with no access key; Spinutech has Anthony's data visualization feedback and is building the homepage without the stats block; the map's hourly auto-update is dead.
+Where things stand on December 4: Lindsey Miller is the copywriter, writing Batch 1 and Batch 2; the counter SOW is unsigned; the Design Guidelines deck is 16 pages in the repo, three still to be imported into Slides by Anthony; all one hundred and four page documents (Batch 1 to 3, plus the live Homepage document B) are in two shared Drive folders, Batch 1 and Batch 2 to 6, with no subfolders; every Batch 1 and Batch 2 template has a section list (fifty templates in all); fourteen MediaValet portals exist, one per Batch 1 page except Student Experience, whose portal is being built, all with no access key; Spinutech has Anthony's data visualization feedback and is building the homepage without the stats block; the map's hourly auto-update is dead.
 
 ---
 
@@ -26,31 +26,25 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 ---
 
-## 2. Current task, first: the Drive folder split, done wrong on December 7 and to be redone
-
-**What Anthony asked (December 7, his words):** "split the batch templates into two folders instead of one. Batch 1 will have its own folder with the share settings left with uncommon org as editor. The second folder will hold all other batches and, the uncommon org needs to be set to commenter (the project team plus lindsey remain editors)". Two plain folders. Nothing else.
-
-**Where the last session went wrong.** It kept the December 4 structure (one folder with Batch 1, Batch 2 and Batch 3 subfolders) and bolted the request onto it: it created the Batch 1 folder, moved the Batch 1 *subfolder* into it, and left the old folder standing with Batch 2 and Batch 3 subfolders inside, then reported it as done with one link. Anthony: "I never asked you to [keep] batch two and batch 3 folders... I also never said to keep the original folder." The lesson: when Anthony describes an end state, build that end state; do not preserve an earlier structure he did not mention. Ask one question if the old structure seems to conflict; do not decide to keep it.
-
-**State right now.** Folder "Website Redesign: Batch 1 Page Documents" 1UpBU5xBNBx1530I-qyK0Ea7xEoDt-1kl exists in Anthony's My Drive, shared correctly (Uncommon org Editor; Lindsey, Mary Ann, Anneliese, Courtney Editors; sharing done with notify off, D-137) and contains the subfolder "Batch 1" 1mHXxTupHOeETOsz2kD2tODWeGXq0-ZJf with the 16 Batch 1 documents. The old folder "Website Redesign: Page Documents" 11W9AEx3T9GKpg4hQnfJCdREqLZnu5Er6 has Uncommon org set to Commenter and the four Editors, and contains subfolders "Batch 2" 1wFHARLjAhIabie783mJONHn974h__5ms (55 documents) and "Batch 3" 1ukDPqAhsunV7WoPKMju6Cxn7RRZwT7zY (33).
-
-**What to do, on his go.** (1) Move the 16 documents out of the Batch 1 subfolder directly into the Batch 1 folder, then trash the empty subfolder. (2) Make a new second folder (name: Anthony's call; the last session proposed "Website Redesign: Batch 2 and Later Page Documents"), share it in Drive's share dialog in the signed-in Chrome window with the four Editors, notify off, and Uncommon Schools as Commenter, then move the 88 Batch 2 and Batch 3 documents directly into it, then trash the empty Batch 2 and Batch 3 subfolders and the old folder. (3) Read permissions back on both folders and on one document in each; the map's links do not change. Every later batch goes straight into the second folder. Moves: the Drive connection's update_file with parentId. Sharing: the scripts in `~/.claude/scratch/uncommon-b2/gdocs/` (`drive_share_dialog.js <folderId>` opens the dialog; `share_add.js <emails>`; `share_send.js` unticks Notify and shares; `share_confirm.js` for the outside-address warning; `share_linkrole2.js Commenter` sets the organization role after General access is switched to Uncommon Schools in the dialog). The Chrome window is on port 9250, signed in as Anthony; `open_window.js` reopens it if it is gone.
-
-## 2a. Section lists for the templates with no design (D-129, D-131, D-135)
+## 2. Current task: section lists for the Batch 3 templates with no design (D-129, D-131, D-135)
 
 The method is `page-sections-playbook.md`; follow it as written. The map's Sections tab lists every page with no design for Batches 1 to 3 with its status.
+
+**Next.** Batch 3's thirty-three main-site templates with no design, in map order from the Sections tab (College & Career Readiness first), one page type per message since each list is new; Batch 3 templates have a What is on this page row to rewrite as well. And Lindsey's content flags on the Batch 2 templates as he leaves them, one document per message (playbook section 6).
+
+**The Drive folders (D-137, D-138, done December 7).** Two plain folders in Anthony's My Drive, no subfolders. "Website Redesign: Batch 1 Page Documents" 1UpBU5xBNBx1530I-qyK0Ea7xEoDt-1kl holds the 16 Batch 1 documents (the fifteen Batch 1 pages plus the older Homepage document); everyone at Uncommon is Editor. "Website Redesign: Batch 2 to 6 Page Documents" 1Vr5V46_umX-5ee4bJWSfRkWUWh2Af3nT holds the 88 Batch 2 and Batch 3 documents; everyone at Uncommon is Commenter. On both, Lindsey, Mary Ann, Anneliese and Courtney are Editors and Anthony is the owner; the documents carry no sharing of their own, they take their folder's. Every later batch's documents go straight into the second folder. The old folder "Website Redesign: Page Documents" and the Batch 1, Batch 2 and Batch 3 subfolders are in the trash. No document link changed.
+
+## 2a. Where the section lists stand
 
 **Batch 2, complete (December 4).** All fifty-five Batch 2 templates have section lists: the thirty-five with no design got theirs on December 4 (NYC one page per message, the other regions one region per message, D-135), the twenty with a Figma design already had theirs. Lists, sources and judgment calls are in the `log.md` rows of 2026-12-04. Flagged for Lindsey: Newark's Enroll page says no in-person tours today; no Camden Prep page states Camden's founding facts; Camden enrolls through the city's One Camden match.
 
 **Lindsey's flags on Batch 2 (December 5).** Eleven content flags, all in six NYC templates, each answered with one reply from Anthony's account posted by the code agent through the signed-in Chrome window (D-136): Section line and Component line, no Why. Check all thirty-five templates with comments before answering new ones.
 
-**Next.** Batch 3's thirty-three main-site templates with no design, in map order from the Sections tab (College & Career Readiness first), one page type per message since each list is new; Batch 3 templates have a What is on this page row to rewrite as well. And Lindsey's content flags on the Batch 2 templates as he leaves them, one document per message (playbook section 6).
-
 After each page's sections go in, Lindsey writes and leaves "Content flag" comments on sections he cannot picture; each gets one component recommendation from the Figma designs, in the Component and Why form, which Anthony pastes as the reply (D-130, playbook section 6).
 
 **Batch 1, complete.** All fifteen documents carry section lists: ten from the Figma designs (November 24), five from this work (Student Experience, Working at Uncommon and Enroll Now from the board's columns; Mission and Why Uncommon by analysis; lists in `log.md`, 2026-12-03). Lindsey's fourteen content flags in those five all have Anthony's replies; he resolved the first ten.
 
-**The Drive folders.** See section 2, first. The live Homepage document is "Homepage Content Population B", 1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg, which the map's Homepage V2 row links to.
+**The live Homepage document** is "Homepage Content Population B", 1Mlm8p1cUsX4RMcqgxAoros28IG4Za0JCmjG0gm8g2sg, which the map's Homepage V2 row links to.
 
 **The master map.** "Website Redesign: Copywriting Master Map", https://docs.google.com/spreadsheets/d/18fjYqpuM7aTuV_lmAX_QWcYSkGr5Ruq5avV0XFkUB8Q/edit (D-068). Since December 4 the page list is two tabs, "Pages- Batch 1 only" (sheetId 230390908, which still holds every row, in the old order) and "Pages- Batch 2 & beyond" (sheetId 0); the Sections tab (sheetId 353934234) has one row per page with no design for Batches 1 to 3 (Source, Sections added, Flags answered, Notes; Map row refers to the Batch 1 tab). Column P is the Status column. Reviewers are filled for Batch 1 only. The hourly auto-update is dead (reported November 20, no decision).
 
@@ -102,11 +96,7 @@ Links not in the repo: the approved taxonomy sheet https://docs.google.com/sprea
 
 ## 5. Session log
 
-Earlier entries are in git history (commit 3c0b6e6 and before).
-
-### December 3 to 4, 2026 (code agent on the Mac mini)
-
-Section lists for the five Batch 1 documents with no design, from the Mural board or by analysis, one page per message on Anthony's yes (D-129); fourteen of Lindsey's content flags answered with one Figma component each, pasted by Anthony (D-130); the page sections playbook, the design block list in the repo and the map's Sections tab (D-131); the Batch 1 documents confirmed in the Drive folder, Homepage B moved in, Batch 1 to 3 subfolders made and 104 documents moved (D-132); Uncommon's access changed to Editor by Anthony; the access key switched off and the placeholder cleared on the website portals (D-133); the image agents' work recorded (D-134). Communication failures corrected mid-session are rules in the playbook's section 8.
+Earlier entries are in git history.
 
 ### December 4, 2026 (code agent on the Mac mini, evening)
 
@@ -114,4 +104,4 @@ Section lists into all thirty-five Batch 2 templates with no design: NYC one pag
 
 ### December 5 to 7, 2026 (code agent on the Mac mini)
 
-December 5: Lindsey's eleven content flags on the six NYC Batch 2 templates answered as replies under his comments through the signed-in Chrome window (D-136). December 7: the Drive folder split done wrong (section 2, first) and handed off at Anthony's order; his words: "Clearly your context is too high for you to effectively do this very simple work."
+December 5: Lindsey's eleven content flags on the six NYC Batch 2 templates answered as replies under his comments through the signed-in Chrome window (D-136). December 7, first session: the Drive folder split done wrong (the Batch 1 subfolder moved into the new folder, the old folder and its subfolders kept) and handed off at Anthony's order. December 7, second session: the split redone as D-137 says, the second folder named on Anthony's correction (D-138): 16 documents moved out of the Batch 1 subfolder into the Batch 1 folder; the second folder created, shared in the Drive share dialog in the signed-in Chrome window (four Editors, Notify off, Uncommon Schools as Commenter), 88 documents moved into it; the three empty subfolders and the old folder trashed; sharing read back on both folders and on three documents. Moves through the Drive connection's update_file, five results a page when listing a folder.
