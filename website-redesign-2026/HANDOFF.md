@@ -40,9 +40,9 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 The method is `page-sections-playbook.md`; follow it as written. The map's Sections tab lists every page with no design for Batches 1 to 3 with its status.
 
-**Batch 2, complete (December 4).** All thirty-five regional templates with no design carry section lists, and the other twenty Batch 2 templates (regional home, About, Academic Results and Enrollment in each region) were opened the same evening on Anthony's "check": every one already carries its list from its Figma design and a Wireframe row naming the design, so all fifty-five Batch 2 templates have section lists. NYC's seven were proposed and approved one page per message; Newark, Rochester, Boston and Camden were each done in one message and one yes (D-135). The lists, per page type: History (5: Hero/Intro; Where We Began; How We Grew; Our Schools Today; Enroll Now CTA), Leadership (6, from the board's Our People column: Hero/Intro; Regional Leadership; School Leaders; Board of Trustees; Board Meeting Dates and Resources; Apply Now CTA), Explore Our Schools (7), Schedule a Tour (5, or 6 with Take a Virtual Tour in Boston and Camden, which have live tour pages), What to Expect (8), How to Enroll (8, from the board's Enroll column), Enroll Now (the board's Enroll column word for word, 7). Every list, source, Wireframe row text and judgment call is in the `log.md` rows of 2026-12-04. Flagged for Lindsey, not the sections: Newark's Enroll page says no in-person tours today; no Camden Prep page states Camden's founding facts; Camden enrolls through the city's One Camden match.
+**Batch 2, complete (December 4).** All fifty-five Batch 2 templates have section lists: the thirty-five with no design got theirs on December 4 (NYC one page per message, the other regions one region per message, D-135), the twenty with a Figma design already had theirs. Lists, sources and judgment calls are in the `log.md` rows of 2026-12-04. Flagged for Lindsey: Newark's Enroll page says no in-person tours today; no Camden Prep page states Camden's founding facts; Camden enrolls through the city's One Camden match.
 
-**Lindsey's flags on Batch 2 (December 5).** All thirty-five Batch 2 templates were read with comments: eleven content flags, all in six NYC templates (History 2, Leadership 2, Explore Our Schools 1, Schedule a Tour 2, What to Expect 3, Enroll Now 1); the other four regions and NYC How to Enroll had no comments. Each flag now has one reply from Anthony's account, posted by the code agent through the signed-in Google Chrome window (D-136): Section line and Component line, no Why. Lindsey's "Content note" on Leadership section 2 (roster and bios) is for Uncommon and stays open. New flags will appear as he writes the other regions; check all thirty-five with comments before answering.
+**Lindsey's flags on Batch 2 (December 5).** Eleven content flags, all in six NYC templates, each answered with one reply from Anthony's account posted by the code agent through the signed-in Chrome window (D-136): Section line and Component line, no Why. Check all thirty-five templates with comments before answering new ones.
 
 **Next.** Batch 3's thirty-three main-site templates with no design, in map order from the Sections tab (College & Career Readiness first), one page type per message since each list is new; Batch 3 templates have a What is on this page row to rewrite as well. And Lindsey's content flags on the Batch 2 templates as he leaves them, one document per message (playbook section 6).
 
@@ -61,9 +61,9 @@ Side agents on December 2 to 4 built a MediaValet collection and a portal for ev
 ## 2c. Queued
 
 - **Column P task (December 1).** Twenty Batch 2 documents hold Lindsey's copy; his answer on the seven barely started is awaited; then set "LM Draft 1" on the rows he names.
-- **Design Guidelines face rule (D-108).** Add to the deck a rule that no headline sits over a person's face, and flag it to Spinutech; Anthony imports deck pages into Slides himself (D-060). Deck: `deck/homepage-design-guidelines/Homepage Design Guidelines.pptx`, 16 pages; his Slides copy lacks pages 2, 5 and 10. Black, never dark navy (D-057).
-- **The design retrofit study, lean form (D-099 to D-102).** A lean Google Doc for the project team: every page with no design, the design template to use, and why, in one to three sentences, no block or node numbers. The section lists now going into the documents come from the board and analysis, not from this study; whether the study is still wanted is Anthony's call. The November 29 reading is at `~/.claude/scratch/uncommon-study/build_study.py`; the rejected document 1J2VkLqRH-BFFtqQUCBzrMqeAq_jbA-Sy71naA_iZbxY is shared with no one.
-- **Decision numbering.** D-114, D-115, D-116, D-118, D-121, D-123 and D-124 appear twice among the image agents' entries (parallel sessions, December 3); left as they are since the catalogs cite them. Cleaning up is Anthony's call.
+- **Design Guidelines face rule (D-108).** Add the rule that no headline sits over a person's face and flag it to Spinutech; Anthony imports deck pages into Slides himself (D-060); his Slides copy lacks pages 2, 5 and 10. Black, never dark navy (D-057).
+- **The design retrofit study, lean form (D-099 to D-102).** Whether it is still wanted is Anthony's call; the rejected document 1J2VkLqRH-BFFtqQUCBzrMqeAq_jbA-Sy71naA_iZbxY is shared with no one.
+- **Decision numbering.** D-114 to D-124 hold duplicates from parallel image-agent sessions; cleaning up is Anthony's call.
 - **Other open items.** Round 2 note on the Schedule tab unanswered. Lindsey as owner of the documents. Add Maria Alcon-Heraux to the Reviewers Round 1 cell of Mission and Why Uncommon. The counter SOW's Batch 2 says forty pages.
 
 ---
@@ -103,10 +103,6 @@ Links not in the repo: the approved taxonomy sheet https://docs.google.com/sprea
 ## 5. Session log
 
 Earlier entries are in git history (commit 3c0b6e6 and before).
-
-### December 2 to 4, 2026 (MediaValet image agents, several sessions)
-
-Rules for choosing photos (D-109 to D-113, D-120); a Homepage redo against the right copy document; collections for all fifteen Batch 1 pages and portals for fourteen, each built before Anthony's prune on his rulings (D-116 to D-128); guide, status and catalogs in `image-selection/`. Recorded in Anthony's words as D-134.
 
 ### December 3 to 4, 2026 (code agent on the Mac mini)
 
