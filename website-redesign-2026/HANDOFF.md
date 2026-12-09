@@ -50,6 +50,8 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 **The figure list.** "Website Redesign Data Points vs Uncommon By the Numbers.xlsx" in `~/.claude/scratch/uncommon-b2/data/` on the Mac mini: one row per figure (site, batch, page, box, section, figure, text as it appears, check, sheet value, notes) and a Summary tab per page. Not a record file, not committed; it could not be sent through the chat (D-039). The same folder holds `docs.tsv` (all 104 document IDs), `txt/<id>.txt` (each document's text as exported December 8), `build2.py` (the extraction and check), `rows2.json`, and the exports of the January 2026 doc, the Stats Master Check and Anneliese's "Uncommon Data & Source Master List" (17X4rY8CHcJ16aJtzVwCtdT6p7ZQOKRbUqj_ssFrEqfs, which lists the sheet but not the January doc).
 
+**Done December 9, before the data edits resume.** The Google Doc "Website Redesign: Where Video Plays, Batch 1 and Batch 2" (1vEd_8ofMsKCZfiUlfuSzXz_MKqnpCU4oSqVGVQHi8dc, in Anthony's Drive) lists the 31 video spots in the Batch 1 and 2 page documents with each document's link, for Maria, who curates the videos (Anthony's call with Anneliese, December 9; the transcript was pasted in chat, not saved). Anthony said on the call he would email Maria the link with Anneliese copied. Log row 2026-12-09.
+
 **After this task, in Anthony's order (December 8):** Lindsey's content flags on the Batch 2 and Batch 3 templates (playbook section 6, D-136), then the Column P task (2c). Alternate revenue streams (Anneliese, December 8): the phrase is in no page document; the nearest pages are Batch 3's Educator Partnerships, School Launch Partnerships and Partnerships, all empty templates.
 
 ## 2a. Section lists, complete for Batches 1 to 3
