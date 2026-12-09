@@ -14,7 +14,7 @@ Working collection in MediaValet: "Website Redesign - Homepage". Portal: "Websit
 
 **Two design blocks take photos and have no portal section:** "Be Part Of Something Uncommon" (three cards: Alumni, Educator Resources, Careers; document B now carries copy for all three) and the image card in News. Candidates are proposed at the end under "Proposed new sections", not added to the collection, for Anthony's decision.
 
-Status of each section: in portal, published December 3, 2026, after Anthony's "build the portal". The collection was not pruned before the build, so every option below is in its portal section; sections were read back against this catalog after filling (Hero 6, Uncommon Schools Are 15, Explore 12, Why Families 10, High Expectations 14, Uncommon Stories 3, Give Dreams 5), and no photo sits in two sections. The two Francesca Perry portraits stay in the collection only, for the proposed Alumni card.
+Status of each section: in portal, published December 3, 2026, after Anthony's "build the portal". The collection was not pruned before the build, so every option below is in its portal section; sections were read back against this catalog after filling (Hero 6, Uncommon Schools Are 15, Explore 12, Why Families 10, High Expectations 14, Uncommon Stories 3, Give Dreams 5), and no photo sits in two sections. December 9, 2026 (D-141): Uncommon Stories now holds six photos of Yvanna Saint-Fort in place of Justin Salvador's three; collection 70, portal read back and republished. The two Francesca Perry portraits stay in the collection only, for the proposed Alumni card.
 
 ---
 
@@ -550,41 +550,65 @@ Status of each section: in portal, published December 3, 2026, after Anthony's "
 
 ---
 
-## 6. Uncommon Stories (proposed December 3, 2026)
+## 6. Uncommon Stories (Justin Salvador replaced by Yvanna Saint-Fort, December 9, 2026)
 
-**What the copy says (document B, section 7).** Headline "Uncommon Stories". Quote: "I've taught at many schools before, and never felt this level of support for myself or for the students." Justin Salvador, Principal, Uncommon Charter High School. Button "Watch Video". Document B names one story.
+**Change of December 9, 2026 (D-141).** On Anthony's word, Justin Salvador's three photos (20261006_7-2_UCHS-BROOKLY_0368, 20261006_7-2_UCHS-BROOKLY_0367, 20250612_2-UCHS-Graduation-IGNOTZ_1259) came out of this portal section and out of the working collection, and six options of Yvanna Saint-Fort went in. The portal was read back section by section and published December 9; the other six sections were unchanged.
+
+**What the copy says (document B, section 7, read December 9).** Headline "Uncommon Stories". Quote: "I've taught at many schools before, and never felt this level of support for myself or for the students." Justin Salvador, Principal, Uncommon Charter High School. Button "Watch Video". Document B does not yet name Yvanna Saint-Fort; the quote, name and title on the card will need to change to match her, which is Lindsey's copy, not this catalog's.
 
 **What the slot is.** A landscape video card (the still of a short looping clip) beside the quote card, in a carousel of stories.
 
-**What the photo has to do.** Be Justin Salvador, at his school, glad, so the still matches the name on the card. Searched by name and through the October 6, 2026 shoot at Uncommon Charter High School: 150 of its frames read as thumbnails (the name search lists 456 results, most of them the school's students); Justin appears in three, the two portraits below and one landscape frame.
+**What the photo has to do.** Be Yvanna Saint-Fort, at her school, glad, facing the camera, so the still matches the name on the card. Found by name: her records carry "Yvanna Saint-Fort" under People. Every record below is Camden Prep Copewood Elementary (CPCES), Camden, elementary school, and names her. All six are landscape, so none breaks rule 13.
 
-**Kept from the first attempt (3).** Removed from the collection: 20240529_BROOKLYN_UCHS-SSD_ALEXIS_0672 (Justin at a podium, seen side-on, looking away; rule 9; 2024); 20260612_AlumniPortraits-BK_Francesca Perry_0129 and _0189 are not removed but moved to the proposed Alumni card at the end (Francesca Perry is not in document B's Stories copy).
+**Considered and left out.** 20261116_7-11_CAM_CPCES_0600 (the same portrait as option 1 with hands on hips; one of the pair is enough); 0327 (her face turned away from the camera); 0090 and 0177 (looking down at students, not at the camera); 0110 (smiling at the camera, but the student at the door has his back to it, rule 9); 0630 and 0627 (joyous, but shared with a colleague, Avery Lunchild, which blurs whose story it is); 0322 (her name is not on the record); 20251113_CAM_CPCES_7-11_0077 (looking down); the 2024 photos CAM_CPCMS_20241029_IGNOTZ_1022 and CAM_CPCES_20240925_7-11_IGNOTZ_0435 (good, but 2025 and 2026 cover the section).
 
-**One thing for Anthony to decide.** The two current portraits of Justin (options 1 and 2) are portrait orientation and the story card is landscape; rule 13 says a portrait image never goes in a landscape slot. They are the only 2026 photos of the man document B names that face the camera; the one landscape frame of him in the 150 read, 20261006_7-2_UCHS-BROOKLY_0264, has him bent over a student's desk with his face turned to the student. They stay in the collection, flagged, for Anthony's call; the card's still may come from the video itself.
+### Option 1: 20261116_7-11_CAM_CPCES_0603
 
-### Option 1: 20261006_7-2_UCHS-BROOKLY_0368
+![Option 1](homepage/20261116_7-11_CAM_CPCES_0603.jpg)
 
-![Option 1](homepage/20261006_7-2_UCHS-BROOKLY_0368.jpg)
+- MediaValet ID: f3d8e46d-8584-46b8-ad18-b17d487ca0d4
+- Shot November 16, 2026 (SY 26-27). CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna alone in her school's hallway, both thumbs up, a wide smile straight at the camera. The clearest "this is her" still for a name card.
 
-- MediaValet ID: 9b7cc02d-2c65-43b4-9df8-ef3b42b56ea4
-- Shot October 6, 2026. Uncommon Charter High School, NYC, high school. 2828 x 4242, portrait. Record: Professional Photography; release status "Not Yet Reported".
-- Why: Justin Salvador, arms crossed, smiling, in front of the school's lion mural. The man the quote belongs to, at his school.
+### Option 2: 20261116_7-11_CAM_CPCES_1185
 
-### Option 2: 20261006_7-2_UCHS-BROOKLY_0367
+![Option 2](homepage/20261116_7-11_CAM_CPCES_1185.jpg)
 
-![Option 2](homepage/20261006_7-2_UCHS-BROOKLY_0367.jpg)
+- MediaValet ID: e540f1a3-91d1-43aa-851d-f6a0b8ff3d5f
+- Shot November 16, 2026. CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna in the hallway with three of her students, all smiling at the camera. Shows her with the children she serves. Also on the Careers catalog (another page, so rule 12 holds).
 
-- MediaValet ID: 01577235-fa7b-4fbb-aef3-9549423966df
-- Shot October 6, 2026. Uncommon Charter High School, NYC, high school. 2828 x 4242, portrait. Record: Professional Photography; release status "Not Yet Reported".
-- Why: the same portrait with arms down, more open. Same note as option 1.
+### Option 3: 20261116_7-11_CAM_CPCES_1344
 
-### Option 3: 20250612_2-UCHS-Graduation-IGNOTZ_1259
+![Option 3](homepage/20261116_7-11_CAM_CPCES_1344.jpg)
 
-![Option 3](homepage/20250612_2-UCHS-Graduation-IGNOTZ_1259.jpg)
+- MediaValet ID: 44555c5f-d4f7-4137-b2aa-c104ee9ef911
+- Shot November 16, 2026. CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna smiling at the camera in front of the school's painted staircase (Caring, Responsibility, Courage, Justice, Respect). Places her clearly in her school.
 
-- MediaValet ID: 9c3286ab-df37-4cd4-8cf8-d804530f13c0
-- Shot June 12, 2025. Uncommon Charter High School, NYC, high school. 4241 x 2829, landscape. Record: Professional Photography; release status "Not Yet Reported".
-- Why: Justin in his gown shaking a graduate's hand as he hands over the diploma, both smiling at the camera. The one landscape photo of him; it shows "support for the students" rather than telling it.
+### Option 4: 20261116_7-11_CAM_CPCES_0328
+
+![Option 4](homepage/20261116_7-11_CAM_CPCES_0328.jpg)
+
+- MediaValet ID: 090f1256-a616-4d8a-93ad-a7d9005318a7
+- Shot November 16, 2026. CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna leading a full room of students, arm raised, the children's hands up with hers. The one action shot: her at work, not posing.
+
+### Option 5: _retouched_20251113_CAM_CPCES_7-11_0927
+
+![Option 5](homepage/_retouched_20251113_CAM_CPCES_7-11_0927.jpg)
+
+- MediaValet ID: cd905ecd-11ca-49cc-9973-70aad4f3ef6b
+- Shot November 13, 2025. Camden Retouched category; the unretouched original (20251113_CAM_CPCES_7-11_0927) records CPCES, Camden, elementary school, SY 25-26. 4742 x 3163, landscape. Release status "Approved", "Approved for External Use: Yes".
+- Why: Yvanna laughing with three students in the hallway, everyone delighted. Retouched and approved for external use. Also on the Find a School, Careers and Mission catalogs (other pages).
+
+### Option 6: 20251113_CAM_CPCES_7-11_0538
+
+![Option 6](homepage/20251113_CAM_CPCES_7-11_0538.jpg)
+
+- MediaValet ID: 57156aaa-896d-45f9-823e-0134d7c3136d
+- Shot November 13, 2025 (SY 25-26). CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status "Not Yet Reported".
+- Why: Yvanna laughing toward the camera in front of a "School Mission" sign. Energetic and warm; the sign ties her to the school's purpose.
 
 ---
 
