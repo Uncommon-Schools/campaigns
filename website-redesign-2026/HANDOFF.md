@@ -29,7 +29,7 @@ Uncommon Schools is rebuilding uncommonschools.org and its five regional sites w
 
 ## 2. Current task: the data edits from the December 8 check (D-140)
 
-**What Anthony agreed.** The sheet "Uncommon By the Numbers, SY 2026-27", https://docs.google.com/spreadsheets/d/13K_l_8DEhk6QwIPI-ZuRzyZysgbMPob8P4GS0_p5fZo/edit (tabs Students and Staff; use the Rounded column), is the master for enrollment, race and staff figures. Figures that differ from it are changed directly in the draft text, after he approves the list, and each change gets the comment "Updated to the SY 2026-27 By the Numbers sheet." The January 2026 doc is removed from the source lists. He has not yet approved the list below; the first job is to show it to him, one short message, and get his yes.
+**What Anthony agreed.** The sheet "Uncommon By the Numbers, SY 2026-27", https://docs.google.com/spreadsheets/d/13K_l_8DEhk6QwIPI-ZuRzyZysgbMPob8P4GS0_p5fZo/edit (tabs Students and Staff; use the Rounded column), is the master for enrollment, race and staff figures. Figures that differ from it are changed directly in the draft text, after he approves the list, and each change gets the comment "Updated to the SY 2026-27 By the Numbers sheet." The January 2026 doc is removed from the source lists. He has not yet approved the list below. On December 9 the NYC page's three changes were shown to him in full; before answering he set this task aside for a more time-sensitive one and said it comes next. Resume by showing the NYC page again for his yes, then the other pages.
 
 **The edits, pending his yes.**
 
