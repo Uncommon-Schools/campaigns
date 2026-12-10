@@ -10,6 +10,8 @@ Working collection in MediaValet: "Website Redesign - Uncommon Middle Schools" (
 
 Status: in portal, published December 3, 2026, on Anthony's "Build the portal", before any prune: every option below is in its section (188 photos, 27 sections, none in two sections), read back against this plan before Publish. A prune, if Anthony wants one, is done in the portal section by section (trash icon on a card) or in the collection and then the portal.
 
+December 10, 2026: school exterior photos added to 21 of the 23 school card sections and republished, 61 photos (249 in the portal), read back against the plan first (D-146, D-147); see "School exteriors" at the end. Clinton Hill and Lincoln Park have none in the library.
+
 ## The page's photo blocks
 
 Lindsey's copy has eight blocks. Four take a photo of the page's own, and the third takes one per school:
@@ -1888,3 +1890,537 @@ No photo: block 4 (What Students Learn), block 6 (Middle School Results) and blo
 **Also considered, not proposed:** NWK_CHMS_2024125 (a girl dancing with fists up, a strong frame, but the record gives no shoot date beyond the 2024 in the name); 20251022_ROC_RPSJC-MS_12-4_0912 (second frame of option 3); 20241023_BROOKLYN_UOHM_051 (boy with hands up and tongue out); 20261026_12-4_CMS_NWK_0613 (three students on a stage, posed); 20261005_RPDC_7-3_BOSTON_0332, CAM_CPCMS_20241029_IGNOTZ_0861 and 0895, 20250929_NWK_CMS_7-11_0201 and 0202, 20261027_7-11_VMS-NWK_0092, 0117, 0118 and 0142, 20261102_7-11_RPCCMS-ROC_0210, NEWARK_VMS_20241028_IGNOTZ_0099, 20241023_BROOKLYN_UOHM_029, 20251007_BK_UKMS_7-2_0226, NYC_UKMS_20240930_7-11_IGNOTZ_0179, NYC_UBWM_IGNOTZ_20241007_00440, 00437 and 00028, NYC_UBNM_20241030_IGNOTZ_0173 and 0188, BK_UCMS_20250924_7-11_0174 and 0425, 20250925_BROOKLYN_UEBMS_143, 20261008_7-11_RPC_BOSTON_0047, 20251008_BK_UWMS_7-11_1448 (arrival and celebration frames that were quieter, older, or had faces turned).
 
 ---
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 61 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. No usable exterior photo was found for North Star Academy Clinton Hill Middle School (portrait frames only) or North Star Academy Lincoln Park Middle School; their sections are unchanged. Uncommon Bed-Stuy East Middle School has one, from 2024.
+
+### Find a Middle School: Roxbury Prep Dorchester Campus Middle School: 4 exterior photos
+
+#### 20261005_RPDC_7-3_BOSTON_1613
+
+![20261005_RPDC_7-3_BOSTON_1613](uncommon-middle-schools/20261005_RPDC_7-3_BOSTON_1613.jpg)
+
+- MediaValet ID: 772ce6c9-c7e4-4a80-b158-79951a6a6166
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The whole brick front of the Dorchester Campus with its lawn, flag and blue Roxbury Prep sign, under a blue sky.
+
+#### 20261005_RPDC_7-3_BOSTON_1614
+
+![20261005_RPDC_7-3_BOSTON_1614](uncommon-middle-schools/20261005_RPDC_7-3_BOSTON_1614.jpg)
+
+- MediaValet ID: 46266282-6e1c-431a-89a8-a5185d73c3d6
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Closer on the brick front: the flag, the entrance and the blue sign behind the gate.
+
+#### 20251119_BOS_RPDC_7-1130_0106
+
+![20251119_BOS_RPDC_7-1130_0106](uncommon-middle-schools/20251119_BOS_RPDC_7-1130_0106.jpg)
+
+- MediaValet ID: bcb4c687-00b0-4a15-9b59-6fbe4e06a4f4
+- Shot November 19, 2025. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The blue Roxbury Prep sign, Dorchester Campus, 206 Magnolia Street, filling the frame.
+
+#### 20251119_BOS_RPDC_7-1130_0129
+
+![20251119_BOS_RPDC_7-1130_0129](uncommon-middle-schools/20251119_BOS_RPDC_7-1130_0129.jpg)
+
+- MediaValet ID: 174ccd65-bbf6-4c46-bed6-12b3d466d5b7
+- Shot November 19, 2025. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The front steps with the flag and the blue sign, students going in.
+
+### Find a Middle School: Roxbury Prep Proctor Street Middle School: 4 exterior photos
+
+#### 20261008_7-11_RPC_BOSTON_0019
+
+![20261008_7-11_RPC_BOSTON_0019](uncommon-middle-schools/20261008_7-11_RPC_BOSTON_0019.jpg)
+
+- MediaValet ID: a0e54872-187f-40db-aeb9-144cd3c03946
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The new building from the corner, students lining up at the entrance in the morning.
+
+#### 20261008_7-11_RPC_BOSTON_0022
+
+![20261008_7-11_RPC_BOSTON_0022](uncommon-middle-schools/20261008_7-11_RPC_BOSTON_0022.jpg)
+
+- MediaValet ID: b17a83ba-1759-4a06-9232-05bbe5c263d6
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Students lined up along the glass entrance before school.
+
+#### 20261008_7-11_RPC_BOSTON_0024
+
+![20261008_7-11_RPC_BOSTON_0024](uncommon-middle-schools/20261008_7-11_RPC_BOSTON_0024.jpg)
+
+- MediaValet ID: 7ac17599-130b-4157-8a61-2ffa097ba2c9
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The long front of the building with the Roxbury Prep letters over the glass, students at the doors.
+
+#### 20261008_7-11_RPC_BOSTON_0025
+
+![20261008_7-11_RPC_BOSTON_0025](uncommon-middle-schools/20261008_7-11_RPC_BOSTON_0025.jpg)
+
+- MediaValet ID: 273dfd83-463f-4276-8f40-8ffd2f452129
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Roxbury Prep, An Uncommon School letters above the glass front, close.
+
+### Find a Middle School: Camden Prep Copewood Middle School: 4 exterior photos
+
+#### 20251113_CAM_CPCMS_12-4-00002
+
+![20251113_CAM_CPCMS_12-4-00002](uncommon-middle-schools/20251113_CAM_CPCMS_12-4-00002.jpg)
+
+- MediaValet ID: 09475936-0df7-4664-8f22-a8de3cfb4674
+- Shot November 13, 2025. CPCMS - Camden Prep Copewood Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The bright yellow entrance with the Uncommon Schools Camden Prep sign, the walkway in front.
+
+#### 20251113_CAM_CPCMS_12-4-00004
+
+![20251113_CAM_CPCMS_12-4-00004](uncommon-middle-schools/20251113_CAM_CPCMS_12-4-00004.jpg)
+
+- MediaValet ID: a7e80ec3-7bfc-400b-a00c-62e61cfb9dc8
+- Shot November 13, 2025. CPCMS - Camden Prep Copewood Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Uncommon Schools Camden Prep sign on the yellow wall, close.
+
+#### CAM_CPCMS_20241029_IGNOTZ_0312
+
+![CAM_CPCMS_20241029_IGNOTZ_0312](uncommon-middle-schools/CAM_CPCMS_20241029_IGNOTZ_0312.jpg)
+
+- MediaValet ID: b755cf6d-daec-40b3-bb38-394fd4fd07d6
+- Shot October 29, 2024. CPCMS - Camden Prep Copewood Middle, Camden, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students walking up to the glass entrance in the morning.
+
+#### CAM_CPCMS_20241029_IGNOTZ_0255
+
+![CAM_CPCMS_20241029_IGNOTZ_0255](uncommon-middle-schools/CAM_CPCMS_20241029_IGNOTZ_0255.jpg)
+
+- MediaValet ID: 2ccff04f-4c2f-4608-b00e-dd12d9321b06
+- Shot October 29, 2024. CPCMS - Camden Prep Copewood Middle, Camden, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The entrance plaza with a tree, students arriving and waiting.
+
+### Find a Middle School: Camden Prep Mt. Ephraim Middle School: 2 exterior photos
+
+#### 20251112_CAM_CPMMS_0111
+
+![20251112_CAM_CPMMS_0111](uncommon-middle-schools/20251112_CAM_CPMMS_0111.jpg)
+
+- MediaValet ID: d1968928-a23b-4d4a-bfee-52f31d4d931b
+- Shot November 12, 2025. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The brick Mt. Ephraim building with the blue Camden Prep banner, from the corner.
+
+#### 20261117_12-4_CPMMS-CAM_0905
+
+![20261117_12-4_CPMMS-CAM_0905](uncommon-middle-schools/20261117_12-4_CPMMS-CAM_0905.jpg)
+
+- MediaValet ID: f320f7db-3c0f-4a32-b2ba-b3eaa392b24b
+- Shot November 17, 2026. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The arched brick front and glass entrance with the Uncommon Schools Camden Prep sign.
+
+### Find a Middle School: North Star Academy Central Avenue Middle School: 2 exterior photos
+
+#### 20261026_12-4_CMS_NWK_0009
+
+![20261026_12-4_CMS_NWK_0009](uncommon-middle-schools/20261026_12-4_CMS_NWK_0009.jpg)
+
+- MediaValet ID: 4b802182-d28b-43db-ba2d-43b4ef252057
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick Central Avenue building from the corner, church spire behind.
+
+#### 20261026_12-4_CMS_NWK_0011
+
+![20261026_12-4_CMS_NWK_0011](uncommon-middle-schools/20261026_12-4_CMS_NWK_0011.jpg)
+
+- MediaValet ID: 68e00555-a962-452b-98e8-472c185bebae
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick front straight on, the entrance steps and the North Star sign.
+
+### Find a Middle School: North Star Academy Downtown Middle School: 1 exterior photo
+
+#### 20251001_NWK_DTMS_7-11_0131
+
+![20251001_NWK_DTMS_7-11_0131](uncommon-middle-schools/20251001_NWK_DTMS_7-11_0131.jpg)
+
+- MediaValet ID: edf9cd7e-158b-45f9-846c-df4ecea3fa85
+- Shot October 1, 2025. NSA DTMS - Downtown Middle School, Newark, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Downtown entrance with the open seats banner, students arriving (entrance only).
+
+### Find a Middle School: North Star Academy Vailsburg Middle School: 2 exterior photos
+
+#### 20261027_7-11_VMS-NWK_0110
+
+![20261027_7-11_VMS-NWK_0110](uncommon-middle-schools/20261027_7-11_VMS-NWK_0110.jpg)
+
+- MediaValet ID: 87109acf-a8cc-4248-b8b2-47dc2fb361de
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Students lined up along the grey Vailsburg building before school.
+
+#### NEWARK_VMS_20241028_IGNOTZ_0102
+
+![NEWARK_VMS_20241028_IGNOTZ_0102](uncommon-middle-schools/NEWARK_VMS_20241028_IGNOTZ_0102.jpg)
+
+- MediaValet ID: 8c2d7f1c-593f-4b60-8bc5-281af53a139a
+- Shot October 28, 2024. NSA VMS - Vailsburg Middle, Newark, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Vailsburg building from the street, a line of students along its side.
+
+### Find a Middle School: North Star Academy West Side Park Middle School: 1 exterior photo
+
+#### 20261117_NWK-WMS_0017
+
+![20261117_NWK-WMS_0017](uncommon-middle-schools/20261117_NWK-WMS_0017.jpg)
+
+- MediaValet ID: 3fcb27f8-8793-4a77-9961-b8865cef271e
+- Shot November 17, 2026. NSA WMS - West Side Park Middle, Newark, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Two boys on the sidewalk beside the West Side Park building, one with a thumbs up (more students than building).
+
+### Find a Middle School: Uncommon Bed-Stuy East Middle School: 1 exterior photo
+
+#### NYC_UBEM_IGNOTZ_20240923_00008
+
+![NYC_UBEM_IGNOTZ_20240923_00008](uncommon-middle-schools/NYC_UBEM_IGNOTZ_20240923_00008.jpg)
+
+- MediaValet ID: 226fe7f8-b489-4bec-8051-c775ad7b8ecf
+- Shot September 23, 2024. UBEM - Uncommon Bed-Stuy East Middle School, NYC, middle school. 3872 x 2581, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Bed-Stuy East building and its entrance from the yard (2024, the only one found).
+
+### Find a Middle School: Uncommon Bed-Stuy West Middle School: 4 exterior photos
+
+#### NYC_UBWM_IGNOTZ_20241007_00019
+
+![NYC_UBWM_IGNOTZ_20241007_00019](uncommon-middle-schools/NYC_UBWM_IGNOTZ_20241007_00019.jpg)
+
+- MediaValet ID: 9ee5bc8e-e01c-435c-9896-a5fa362cd44b
+- Shot October 7, 2024. UBWM - Uncommon Bed-Stuy West Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The brick wall with the Uncommon Bed-Stuy West sign under the trees.
+
+#### NYC_UBWM_IGNOTZ_20241007_00032
+
+![NYC_UBWM_IGNOTZ_20241007_00032](uncommon-middle-schools/NYC_UBWM_IGNOTZ_20241007_00032.jpg)
+
+- MediaValet ID: b7d0c05b-cc37-434f-a22f-b2c10ed2fb15
+- Shot October 7, 2024. UBWM - Uncommon Bed-Stuy West Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students walking up the ramp beside the Uncommon Bed-Stuy West sign.
+
+#### 20261022_UBWM_NYC_0014
+
+![20261022_UBWM_NYC_0014](uncommon-middle-schools/20261022_UBWM_NYC_0014.jpg)
+
+- MediaValet ID: 40b0bf68-daff-4d90-b8a5-7bb87f7cbc5d
+- Shot October 22, 2026. UBWM - Uncommon Bed-Stuy West Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: The Uncommon Bed-Stuy West Middle sign over the entrance, students and staff out front.
+
+#### NYC_UBWM_IGNOTZ_20241007_00029
+
+![NYC_UBWM_IGNOTZ_20241007_00029](uncommon-middle-schools/NYC_UBWM_IGNOTZ_20241007_00029.jpg)
+
+- MediaValet ID: a25938cd-e39e-451c-8ec2-535d96cd1488
+- Shot October 7, 2024. UBWM - Uncommon Bed-Stuy West Middle School, NYC, middle school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The yard and brick building with the Uncommon sign, students gathering.
+
+### Find a Middle School: Uncommon Brownsville North Middle School: 3 exterior photos
+
+#### 20260926_UBNMS_NYC_0025
+
+![20260926_UBNMS_NYC_0025](uncommon-middle-schools/20260926_UBNMS_NYC_0025.jpg)
+
+- MediaValet ID: 9633c4ea-e9c3-4510-b588-2213844af7d1
+- Shot September 26, 2026. UBNM - Uncommon Brownsville North Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Staff greeting students at the yellow doors beside the Uncommon Brownsville North sign.
+
+#### 20260122_BK_UBNM_0119
+
+![20260122_BK_UBNM_0119](uncommon-middle-schools/20260122_BK_UBNM_0119.jpg)
+
+- MediaValet ID: 540b688a-06ed-4c9b-9f37-00e5a8d266a9
+- Shot January 22, 2026. UBNM - Uncommon Brownsville North Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students arriving at the entrance past the Uncommon Brownsville North sign.
+
+#### 20260122_BK_UBNM_0146
+
+![20260122_BK_UBNM_0146](uncommon-middle-schools/20260122_BK_UBNM_0146.jpg)
+
+- MediaValet ID: 5b429110-644b-4cba-a9e1-8cce8189ff89
+- Shot January 22, 2026. UBNM - Uncommon Brownsville North Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: A staff member greeting a student at the gate by the Uncommon Brownsville North sign.
+
+### Find a Middle School: Uncommon Brownsville South Middle School: 3 exterior photos
+
+#### NYC_UBSM_20241010_IGNOTZ_0021
+
+![NYC_UBSM_20241010_IGNOTZ_0021](uncommon-middle-schools/NYC_UBSM_20241010_IGNOTZ_0021.jpg)
+
+- MediaValet ID: c808edad-a84b-40da-92c9-99c385cd53df
+- Shot October 10, 2024. UBSM - Uncommon Brownsville South Middle School, NYC, middle school. 3872 x 2581, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students lined up in the courtyard of the Brownsville South building, the Uncommon sign on the wall.
+
+#### NYC_UBSM_20241010_IGNOTZ_0019
+
+![NYC_UBSM_20241010_IGNOTZ_0019](uncommon-middle-schools/NYC_UBSM_20241010_IGNOTZ_0019.jpg)
+
+- MediaValet ID: 5ef2c635-70db-411c-ab17-c62f1fb7cbd2
+- Shot October 10, 2024. UBSM - Uncommon Brownsville South Middle School, NYC, middle school. 3872 x 2581, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students lined up at the open door, the stone and brick front above.
+
+#### NYC_UBSM_20241010_IGNOTZ_0029
+
+![NYC_UBSM_20241010_IGNOTZ_0029](uncommon-middle-schools/NYC_UBSM_20241010_IGNOTZ_0029.jpg)
+
+- MediaValet ID: 8605d101-3e08-44a1-b41c-ad3184ffc488
+- Shot October 10, 2024. UBSM - Uncommon Brownsville South Middle School, NYC, middle school. 3872 x 2581, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students walking in from the courtyard, a staff member at the door.
+
+### Find a Middle School: Uncommon Excellence Boys Middle School: 2 exterior photos
+
+#### 20261105_NYC_UEBM_0059
+
+![20261105_NYC_UEBM_0059](uncommon-middle-schools/20261105_NYC_UEBM_0059.jpg)
+
+- MediaValet ID: 49318056-9fe6-453f-a30f-502d9152454d
+- Shot November 5, 2026. UEBM - Uncommon Excellence Boys Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: A staff member fist-bumping a student at the gate, the school's welcome signs behind (entrance).
+
+#### 20261105_NYC_UEBM_0047
+
+![20261105_NYC_UEBM_0047](uncommon-middle-schools/20261105_NYC_UEBM_0047.jpg)
+
+- MediaValet ID: 459c77ac-5b65-44d2-ad2d-fd2d9bddc6bd
+- Shot November 5, 2026. UEBM - Uncommon Excellence Boys Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Staff greeting students at the gate and steps, morning arrival (entrance).
+
+### Find a Middle School: Uncommon Canarsie Middle School: 3 exterior photos
+
+#### 20261123_7-3_NYC_UCMS_0128
+
+![20261123_7-3_NYC_UCMS_0128](uncommon-middle-schools/20261123_7-3_NYC_UCMS_0128.jpg)
+
+- MediaValet ID: 80e08076-2953-4a53-93b1-e938a3873eea
+- Shot November 23, 2026. UCMS - Uncommon Canarsie Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Canarsie building in winter light, a family at the red doors.
+
+#### 20261123_7-3_NYC_UCMS_0114
+
+![20261123_7-3_NYC_UCMS_0114](uncommon-middle-schools/20261123_7-3_NYC_UCMS_0114.jpg)
+
+- MediaValet ID: d2d37df7-0f30-49ef-9675-614cd8bf5bab
+- Shot November 23, 2026. UCMS - Uncommon Canarsie Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red doors under the Uncommon sign, students and a staff member out front.
+
+#### 20261123_7-3_NYC_UCMS_0125
+
+![20261123_7-3_NYC_UCMS_0125](uncommon-middle-schools/20261123_7-3_NYC_UCMS_0125.jpg)
+
+- MediaValet ID: 3d8310b1-1c07-4055-bbb7-a78ebe9ecf08
+- Shot November 23, 2026. UCMS - Uncommon Canarsie Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The long Canarsie building from across the street.
+
+### Find a Middle School: Uncommon Excellence Girls Middle School: 4 exterior photos
+
+#### 20261027_NYC_UEGM_0092
+
+![20261027_NYC_UEGM_0092](uncommon-middle-schools/20261027_NYC_UEGM_0092.jpg)
+
+- MediaValet ID: 65119090-d578-4d53-9388-8379e43438be
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, , middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Girls arriving at the blue doors of The Paul Robeson School, Uncommon Excellence Girls banners on the gate.
+
+#### 20261027_NYC_UEGM_0094
+
+![20261027_NYC_UEGM_0094](uncommon-middle-schools/20261027_NYC_UEGM_0094.jpg)
+
+- MediaValet ID: afbea46e-0800-427c-af9a-8713fc052718
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, , middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: A line of girls at the blue doors, a staff member greeting each one.
+
+#### 20261027_NYC_UEGM_0093
+
+![20261027_NYC_UEGM_0093](uncommon-middle-schools/20261027_NYC_UEGM_0093.jpg)
+
+- MediaValet ID: 58af8986-799d-4eb4-b388-24c8af226633
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, , middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: A staff member greeting a student at the doors, the Excellence Girls banners either side.
+
+#### 20261027_NYC_UEGM_0091
+
+![20261027_NYC_UEGM_0091](uncommon-middle-schools/20261027_NYC_UEGM_0091.jpg)
+
+- MediaValet ID: ec78b18b-067c-4421-aed9-e99bf0c52fd0
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, , middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Girls walking in past the Uncommon Excellence Girls MS banners, the stone front above.
+
+### Find a Middle School: Uncommon Kings Middle School: 3 exterior photos
+
+#### 20261112_NYC-UKMS_0063
+
+![20261112_NYC-UKMS_0063](uncommon-middle-schools/20261112_NYC-UKMS_0063.jpg)
+
+- MediaValet ID: a2926aee-5648-4adf-811a-94206a5193bc
+- Shot November 12, 2026. UKMS - Uncommon Kings Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: The pale stone front of the Kings building, blue doors and the students' portrait banners.
+
+#### 20261112_NYC-UKMS_0064
+
+![20261112_NYC-UKMS_0064](uncommon-middle-schools/20261112_NYC-UKMS_0064.jpg)
+
+- MediaValet ID: 2a89d6c7-8856-4b11-a67e-c45d84901f62
+- Shot November 12, 2026. UKMS - Uncommon Kings Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: The same stone front and blue doors, straight on.
+
+#### NYC_UKMS_20240930_7-11_IGNOTZ_0113
+
+![NYC_UKMS_20240930_7-11_IGNOTZ_0113](uncommon-middle-schools/NYC_UKMS_20240930_7-11_IGNOTZ_0113.jpg)
+
+- MediaValet ID: 9bc8e9f7-c579-4ff8-b4e5-334bc1d95921
+- Shot September 30, 2024. UKMS - Uncommon Kings Middle School, NYC, middle school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students arriving at the Kings building's gate, a staff member greeting them.
+
+### Find a Middle School: Uncommon Ocean Hill Middle School: 2 exterior photos
+
+#### 20251008_BK_UOHM_7-11_0019
+
+![20251008_BK_UOHM_7-11_0019](uncommon-middle-schools/20251008_BK_UOHM_7-11_0019.jpg)
+
+- MediaValet ID: 959fb095-6ccc-4b3c-a9f7-cf71d0cdb6cd
+- Shot October 8, 2025. UOHM - Uncommon Ocean Hill Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students and staff on the Ocean Hill steps by the Open Seats Available banner (entrance).
+
+#### 20251008_BK_UOHM_7-11_0018
+
+![20251008_BK_UOHM_7-11_0018](uncommon-middle-schools/20251008_BK_UOHM_7-11_0018.jpg)
+
+- MediaValet ID: d1061c4c-d42f-4a37-849b-a1500cadce63
+- Shot October 8, 2025. UOHM - Uncommon Ocean Hill Middle School, NYC, middle school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students waiting on the Ocean Hill steps, a staff member at the door (entrance).
+
+### Find a Middle School: Uncommon Williamsburg Middle School: 2 exterior photos
+
+#### 20261201_NYC_UWMS_1371
+
+![20261201_NYC_UWMS_1371](uncommon-middle-schools/20261201_NYC_UWMS_1371.jpg)
+
+- MediaValet ID: 56b03283-c465-4c41-9c0c-1c0d9592de89
+- Shot December 1, 2026. UWMS - Uncommon Williamsburg Middle School, NYC, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The tall brick and stone Williamsburg building, its entrance and Uncommon signs, this December.
+
+#### NYC_UWMS_20241001_7-11_IGNOTZ_0120
+
+![NYC_UWMS_20241001_7-11_IGNOTZ_0120](uncommon-middle-schools/NYC_UWMS_20241001_7-11_IGNOTZ_0120.jpg)
+
+- MediaValet ID: 00ba0f33-e8e9-49f2-a60d-116f8492cc8e
+- Shot October 1, 2024. UWMS - Uncommon Williamsburg Middle School, NYC, middle school. 4241 x 2829, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Students lined up along the stone front at the blue doors.
+
+### Find a Middle School: Rochester Prep Brooks Campus Middle School: 5 exterior photos
+
+#### 20261106_7-11_RPBCMS-ROC_0393
+
+![20261106_7-11_RPBCMS-ROC_0393](uncommon-middle-schools/20261106_7-11_RPBCMS-ROC_0393.jpg)
+
+- MediaValet ID: bedf3c65-c982-4545-a828-227183e2c501
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The tall Rochester Prep banner on the corner of the Brooks building, close.
+
+#### 20261106_7-11_RPBCMS-ROC_0389
+
+![20261106_7-11_RPBCMS-ROC_0389](uncommon-middle-schools/20261106_7-11_RPBCMS-ROC_0389.jpg)
+
+- MediaValet ID: 415d8bcb-05fc-4373-bea4-e8ae7310ec56
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The pale stone Brooks building from the corner, its sign on the lawn.
+
+#### 20261106_7-11_RPBCMS-ROC_0386
+
+![20261106_7-11_RPBCMS-ROC_0386](uncommon-middle-schools/20261106_7-11_RPBCMS-ROC_0386.jpg)
+
+- MediaValet ID: 464ac64c-a7a7-4e5c-b8b1-0d7736022da3
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Brooks building down the street, the blue awning at the side door.
+
+#### 20261106_7-11_RPBCMS-ROC_0392
+
+![20261106_7-11_RPBCMS-ROC_0392](uncommon-middle-schools/20261106_7-11_RPBCMS-ROC_0392.jpg)
+
+- MediaValet ID: aff13298-09a5-4071-b694-987859832a66
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Brooks building from across the street, autumn trees.
+
+#### 20261106_7-11_RPBCMS-ROC_0387
+
+![20261106_7-11_RPBCMS-ROC_0387](uncommon-middle-schools/20261106_7-11_RPBCMS-ROC_0387.jpg)
+
+- MediaValet ID: ece18e7e-a8c2-4cc0-bb1c-3b6834f953fb
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The 630 Brooks Ave. Rochester Prep Brooks MS sign by the arched door.
+
+### Find a Middle School: Rochester Prep Chili Campus Middle School: 5 exterior photos
+
+#### 20261102_7-11_RPCCMS-ROC_0038
+
+![20261102_7-11_RPCCMS-ROC_0038](uncommon-middle-schools/20261102_7-11_RPCCMS-ROC_0038.jpg)
+
+- MediaValet ID: 02c60e7d-7fc4-402b-b643-f0c70d531ace
+- Shot November 2, 2026. RPCC–MS - Rochester Prep Chili Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The blue 432 Chili Ave. Rochester Prep Chili MS sign on the lawn.
+
+#### 20261102_7-11_RPCCMS-ROC_0040
+
+![20261102_7-11_RPCCMS-ROC_0040](uncommon-middle-schools/20261102_7-11_RPCCMS-ROC_0040.jpg)
+
+- MediaValet ID: 0c2de7f2-7ff9-4e25-b894-bac24bb0c056
+- Shot November 2, 2026. RPCC–MS - Rochester Prep Chili Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The yellow brick Chili campus with its tower roof and blue awning, from the street.
+
+#### 20261102_7-11_RPCCMS-ROC_0042
+
+![20261102_7-11_RPCCMS-ROC_0042](uncommon-middle-schools/20261102_7-11_RPCCMS-ROC_0042.jpg)
+
+- MediaValet ID: 8ee60d6f-5f15-48f7-bc29-9d1851ba4cdf
+- Shot November 2, 2026. RPCC–MS - Rochester Prep Chili Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The yellow brick building and the blue Rochester Prep awning, closer.
+
+#### 20261102_7-11_RPCCMS-ROC_0045
+
+![20261102_7-11_RPCCMS-ROC_0045](uncommon-middle-schools/20261102_7-11_RPCCMS-ROC_0045.jpg)
+
+- MediaValet ID: c3262fa0-fb7f-4e89-9ebc-f7fae50395d8
+- Shot November 2, 2026. RPCC–MS - Rochester Prep Chili Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The blue Rochester Prep Chili MS awning over the door, straight on.
+
+#### 20261102_7-11_RPCCMS-ROC_0047
+
+![20261102_7-11_RPCCMS-ROC_0047](uncommon-middle-schools/20261102_7-11_RPCCMS-ROC_0047.jpg)
+
+- MediaValet ID: 2705825c-366f-4ee8-87c7-23d13f6c903e
+- Shot November 2, 2026. RPCC–MS - Rochester Prep Chili Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The awning and the ramp to the door from the side.
+
+### Find a Middle School: Rochester Prep St. Jacob Campus Middle School: 4 exterior photos
+
+#### ROC_RPSJCMS_20240910_12-4_IGNOTZ_0083
+
+![ROC_RPSJCMS_20240910_12-4_IGNOTZ_0083](uncommon-middle-schools/ROC_RPSJCMS_20240910_12-4_IGNOTZ_0083.jpg)
+
+- MediaValet ID: 36790803-f623-42e5-aaae-8d42d450e9e6
+- Shot September 10, 2024. RPSJC-MS - Rochester Prep St. Jacob Campus – Middle School, Rochester, middle school. 3463 x 2310, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Two staff members at the St. Jacob pencil doorway, Greatness Starts Here (2024).
+
+#### ROC_RPSJCMS_20240910_12-4_IGNOTZ_0092
+
+![ROC_RPSJCMS_20240910_12-4_IGNOTZ_0092](uncommon-middle-schools/ROC_RPSJCMS_20240910_12-4_IGNOTZ_0092.jpg)
+
+- MediaValet ID: 8ecc3f88-4bc4-4150-a91a-b0795e8650b9
+- Shot September 10, 2024. RPSJC-MS - Rochester Prep St. Jacob Campus – Middle School, Rochester, middle school. 3463 x 2310, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The same doorway and staff members, a step closer (2024).
+
+#### 20261110_7-11_RPSJCES-ROC_0183
+
+![20261110_7-11_RPSJCES-ROC_0183](uncommon-middle-schools/20261110_7-11_RPSJCES-ROC_0183.jpg)
+
+- MediaValet ID: 3797f061-f331-434f-9d63-495a2e10c870
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The long brick St. Jacob building from the street, the pencil doorway in the middle.
+
+#### 20261110_7-11_RPSJCES-ROC_0193
+
+![20261110_7-11_RPSJCES-ROC_0193](uncommon-middle-schools/20261110_7-11_RPSJCES-ROC_0193.jpg)
+
+- MediaValet ID: bf4ff908-f6c8-4a61-a6a1-ecc0a5385e03
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The building from the corner under the flag, banners along the fence.

@@ -12,6 +12,8 @@ Working collection in MediaValet: "Website Redesign - Uncommon PreK". Portal: "W
 
 Status of each section: all eight in the portal "Website Redesign - Uncommon PreK", published December 3, 2026 (49 photos, every section read back against this catalog before publishing); Anthony prunes inside the portal. The Camden Prep Pre-K card holds Mt. Ephraim Elementary children because the library has no Camden Pre-K photo; Anthony decides whether it stays.
 
+December 10, 2026: school exterior photos added to the Crown Heights, Excellence and Camden Prep cards and republished, 11 photos (60 in the portal), read back against the plan first (D-146, D-147); see "School exteriors" at the end. Bed-Stuy Pre-K has none in the library.
+
 ---
 ## Hero
 
@@ -468,3 +470,101 @@ Status of each section: all eight in the portal "Website Redesign - Uncommon Pre
 - Shot October 21, 2026. UBPK - Uncommon Bed-Stuy Pre-K, Pre-K. Region not recorded. 4743 x 3162, landscape. Release status: blank.
 - Why: A Bed-Stuy Pre-K girl turns from her work to beam at the camera, a classmate behind her. Her face is left of centre, so this one needs the headline to the right.
 
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 11 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. No exterior photo was found for Uncommon Bed-Stuy Pre-K; its section is unchanged.
+
+### Find a Pre-K School: Uncommon Crown Heights Pre-K: 5 exterior photos
+
+#### 20261014_UCPK_NYC_0263
+
+![20261014_UCPK_NYC_0263](uncommon-prek/20261014_UCPK_NYC_0263.jpg)
+
+- MediaValet ID: e8f26be7-10b6-4b80-a58d-cf1a11627d2b
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: The blue Crown Heights Pre-K building with its sign over the blue doors, the painted play yard in front.
+
+#### 20261014_UCPK_NYC_0262
+
+![20261014_UCPK_NYC_0262](uncommon-prek/20261014_UCPK_NYC_0262.jpg)
+
+- MediaValet ID: 7a638135-287c-4b14-8f35-d5fb1b2b1807
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: The blue building and doors straight on, planters by the benches.
+
+#### 20261014_UCPK_NYC_0064
+
+![20261014_UCPK_NYC_0064](uncommon-prek/20261014_UCPK_NYC_0064.jpg)
+
+- MediaValet ID: a63b23ce-169b-4ba3-9771-b9ada8608d86
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: The Pre-K building through the gate, a family at the door.
+
+#### 20261014_UCPK_NYC_0265
+
+![20261014_UCPK_NYC_0265](uncommon-prek/20261014_UCPK_NYC_0265.jpg)
+
+- MediaValet ID: 456b0e75-6499-4cbc-961c-310de43d770a
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: The building through the open gate, the play yard and the Uncommon banner.
+
+#### 20261014_UCPK_NYC_0063
+
+![20261014_UCPK_NYC_0063](uncommon-prek/20261014_UCPK_NYC_0063.jpg)
+
+- MediaValet ID: 49612aea-50a0-48b4-bf5d-21e370d3a06b
+- Shot October 14, 2026. UCPK - Uncommon Crown Heights Pre-K, NYC, pre-k. 4743 x 3162, landscape. Release status: blank.
+- Why: The large Uncommon Crown Heights Pre-K banner on the fence, the building behind.
+
+### Find a Pre-K School: Uncommon Excellence Pre-K: 3 exterior photos
+
+#### 20261020_UEBE_UEPK_0998
+
+![20261020_UEBE_UEPK_0998](uncommon-prek/20261020_UEBE_UEPK_0998.jpg)
+
+- MediaValet ID: 697a9df3-2888-44b6-946d-8e254ce66c55
+- Shot October 20, 2026. UEBE - Uncommon Excellence Boys Elementary School, UEPK - Uncommon Excellence Pre-K, NYC, pre-k, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The red brick Excellence building under a deep blue sky, the Uncommon banner at the gate.
+
+#### 20261020_UEBE_UEPK_1001
+
+![20261020_UEBE_UEPK_1001](uncommon-prek/20261020_UEBE_UEPK_1001.jpg)
+
+- MediaValet ID: df04d020-9098-45dc-9cfc-541a743295f3
+- Shot October 20, 2026. UEBE - Uncommon Excellence Boys Elementary School, UEPK - Uncommon Excellence Pre-K, NYC, pre-k, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The building from down the street, Excellence Boys and Uncommon banners and the flag.
+
+#### 20261020_UEBE_UEPK_1002
+
+![20261020_UEBE_UEPK_1002](uncommon-prek/20261020_UEBE_UEPK_1002.jpg)
+
+- MediaValet ID: 250a2ffa-258e-4ccf-ba38-00f8d2bab992
+- Shot October 20, 2026. UEBE - Uncommon Excellence Boys Elementary School, UEPK - Uncommon Excellence Pre-K, NYC, pre-k, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The front closer, its Uncommon Schools and Excellence Boys banners.
+
+### Find a Pre-K School: Camden Prep Pre-K: 3 exterior photos
+
+#### 20261119_CAM-CPMESPREK_0001
+
+![20261119_CAM-CPMESPREK_0001](uncommon-prek/20261119_CAM-CPMESPREK_0001.jpg)
+
+- MediaValet ID: ed9174e1-5ac3-43e9-b4bc-9cfea43bbe56
+- Shot November 19, 2026. CPMPK - Uncommon Schools Camden Prep Pre-K at Mt. Ephraim Campus, CPMES - Camden Prep Mt Ephraim Elementary, Camden, pre-k, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick Mt. Ephraim campus in autumn light, the Uncommon Camden Prep banner on the wall.
+
+#### 20261119_CAM-CPMESPREK_0003
+
+![20261119_CAM-CPMESPREK_0003](uncommon-prek/20261119_CAM-CPMESPREK_0003.jpg)
+
+- MediaValet ID: 68baf077-23ba-4786-836b-4a2c0d749407
+- Shot November 19, 2026. CPMPK - Uncommon Schools Camden Prep Pre-K at Mt. Ephraim Campus, CPMES - Camden Prep Mt Ephraim Elementary, Camden, pre-k, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The same front a step back, a family walking to the door.
+
+#### 20261119_CAM-CPMESPREK_0064
+
+![20261119_CAM-CPMESPREK_0064](uncommon-prek/20261119_CAM-CPMESPREK_0064.jpg)
+
+- MediaValet ID: 76e616f1-48ba-480e-8513-490127912157
+- Shot November 19, 2026. CPMPK - Uncommon Schools Camden Prep Pre-K at Mt. Ephraim Campus, CPMES - Camden Prep Mt Ephraim Elementary, Camden, pre-k, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The yellow Mt. Ephraim Pre-Kindergarten sign on the gate.

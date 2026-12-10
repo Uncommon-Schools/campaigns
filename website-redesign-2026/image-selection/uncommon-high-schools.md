@@ -10,6 +10,8 @@ Working collection in MediaValet: "Website Redesign - Uncommon High Schools" (cr
 
 Status: published December 3, 2026, night, unpruned (D-124): portal "Website Redesign - Uncommon High Schools", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-UncommonHighSchools, all 81 photos in 13 sections (Hero 9; Feature banner 8; nine school cards, 5 each; A Day in High School 10; Enroll in High School 9), every section read back against this catalog before Publish; no photo in two sections. The portal keeps the Homepage portal's settings, including the access key. Anthony prunes in the portal or the collection.
 
+December 10, 2026: school exterior photos added to eight of the nine school card sections and republished, 20 photos (101 in the portal), read back against the plan first (D-146, D-147); see "School exteriors" at the end. Uncommon Leadership has none in the library.
+
 ## The page's photo blocks
 
 Lindsey's copy has eight blocks. Four take a photo of the page's own, and the third takes one per school:
@@ -842,3 +844,183 @@ No photo: block 4 (What Students Learn), block 6 (High School Results) and block
 - Why: Uncommon Collegiate graduates waving caps under the "To and Through" banner, June 2025. The college promise over their heads; faces centre and right.
 
 ---
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 20 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. No exterior photo was found for Uncommon Leadership Charter High School (only a graduation venue); its section is unchanged. Camden Prep High School's are from 2024, the newest there are.
+
+### Roxbury Prep High School: 4 exterior photos
+
+#### 20251118_BOS_RPHS_7-12_0115
+
+![20251118_BOS_RPHS_7-12_0115](uncommon-high-schools/20251118_BOS_RPHS_7-12_0115.jpg)
+
+- MediaValet ID: 272e9d51-9b51-44ef-a8a9-3ecee9656857
+- Shot November 18, 2025. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Approved.
+- Why: The high school front in morning light, Roxbury Prep letters over the entrance, students arriving.
+
+#### 20251118_BOS_RPHS_7-12_0117
+
+![20251118_BOS_RPHS_7-12_0117](uncommon-high-schools/20251118_BOS_RPHS_7-12_0117.jpg)
+
+- MediaValet ID: 732e2267-bb6b-42cb-9109-fd358d3bf21b
+- Shot November 18, 2025. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Roxbury Prep letters on the high school's facade, close.
+
+#### 20251118_BOS_RPHS_7-12_0119
+
+![20251118_BOS_RPHS_7-12_0119](uncommon-high-schools/20251118_BOS_RPHS_7-12_0119.jpg)
+
+- MediaValet ID: 45d49a97-66b6-43d4-a381-1451d3897046
+- Shot November 18, 2025. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The gold An Uncommon School letters on the facade, close.
+
+#### 20261008_RPHS-girlssoccer_BOSTON_0292
+
+![20261008_RPHS-girlssoccer_BOSTON_0292](uncommon-high-schools/20261008_RPHS-girlssoccer_BOSTON_0292.jpg)
+
+- MediaValet ID: 1d7b2d5b-d98a-4794-801e-953604df0a15
+- Shot October 8, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The high school seen across its football field.
+
+### Camden Prep High School: 3 exterior photos
+
+#### CAM_CPHS_20240924_7-11_IGNOTZ_0105
+
+![CAM_CPHS_20240924_7-11_IGNOTZ_0105](uncommon-high-schools/CAM_CPHS_20240924_7-11_IGNOTZ_0105.jpg)
+
+- MediaValet ID: 395c0d3a-7aa9-4a1c-a0f4-ce7af2239dfe
+- Shot September 24, 2024. CPHS - Camden Prep High School, Camden, high school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Camden Prep High School front with its name over the entrance, students going in.
+
+#### CAM_CPHS_20240924_7-11_IGNOTZ_0211
+
+![CAM_CPHS_20240924_7-11_IGNOTZ_0211](uncommon-high-schools/CAM_CPHS_20240924_7-11_IGNOTZ_0211.jpg)
+
+- MediaValet ID: 742f2945-e7c3-448c-a507-20880890be95
+- Shot September 24, 2024. CPHS - Camden Prep High School, Camden, high school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The glass front with the large CAM letters and a Good Morning CPHS screen.
+
+#### CAM_CPHS_20240924_7-11_IGNOTZ_0212
+
+![CAM_CPHS_20240924_7-11_IGNOTZ_0212](uncommon-high-schools/CAM_CPHS_20240924_7-11_IGNOTZ_0212.jpg)
+
+- MediaValet ID: b24af2b5-ed82-4d7d-b5b5-743ca6143f50
+- Shot September 24, 2024. CPHS - Camden Prep High School, Camden, high school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The front doors, close, the Good Morning CPHS screen behind the glass.
+
+### North Star Academy Lincoln Park High School: 2 exterior photos
+
+#### 20261103_NWK-LPHS_0862
+
+![20261103_NWK-LPHS_0862](uncommon-high-schools/20261103_NWK-LPHS_0862.jpg)
+
+- MediaValet ID: 8232b6a7-c5fd-4761-a633-b4957d60606b
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: The yellow Lincoln Park High School front with the North Star sign over the glass entrance.
+
+#### 20261103_NWK-LPHS_0023
+
+![20261103_NWK-LPHS_0023](uncommon-high-schools/20261103_NWK-LPHS_0023.jpg)
+
+- MediaValet ID: aa859ed8-bf7e-4103-9485-29164f89f665
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: Students climbing the entrance steps into Lincoln Park in the morning.
+
+### North Star Academy Washington Park High School: 1 exterior photo
+
+#### 20251002_NWK_WPHS_7-11_0140
+
+![20251002_NWK_WPHS_7-11_0140](uncommon-high-schools/20251002_NWK_WPHS_7-11_0140.jpg)
+
+- MediaValet ID: 0264e694-301e-4562-815c-55541cbcfc26
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Washington Park High School front, North Star sign over the entrance, students arriving.
+
+### Uncommon Charter High School: 3 exterior photos
+
+#### 20261006_7-2_UCHS-BROOKLY_0456
+
+![20261006_7-2_UCHS-BROOKLY_0456](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0456.jpg)
+
+- MediaValet ID: cfe2edfa-a738-4326-918c-10d6fc39274c
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Looking up the red brick front at the Uncommon Schools banner, blue sky.
+
+#### 20261006_7-2_UCHS-BROOKLY_0454
+
+![20261006_7-2_UCHS-BROOKLY_0454](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0454.jpg)
+
+- MediaValet ID: bec6191d-5702-4b45-8fa8-ef6ee20007fc
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The red brick front and entrance with the Uncommon banners.
+
+#### 20261006_7-2_UCHS-BROOKLY_0453
+
+![20261006_7-2_UCHS-BROOKLY_0453](uncommon-high-schools/20261006_7-2_UCHS-BROOKLY_0453.jpg)
+
+- MediaValet ID: dc8c4140-1c40-4db1-9c28-095ce2e11093
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The brick front from the corner, banners along the windows.
+
+### Uncommon Collegiate Charter High School: 3 exterior photos
+
+#### 20261013_UCC_0502
+
+![20261013_UCC_0502](uncommon-high-schools/20261013_UCC_0502.jpg)
+
+- MediaValet ID: d45a073a-46d5-4bc6-86b6-69a446b265f4
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The grand arched stone entrance of the Boys High School building, steps and railings.
+
+#### 20261013_UCC_0504
+
+![20261013_UCC_0504](uncommon-high-schools/20261013_UCC_0504.jpg)
+
+- MediaValet ID: 1a4a3c3a-ab53-4138-9a49-237714683e3a
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Looking up at the carved Boys High School arch through the trees.
+
+#### 20261013_UCC_0506
+
+![20261013_UCC_0506](uncommon-high-schools/20261013_UCC_0506.jpg)
+
+- MediaValet ID: 9a9547d9-de4b-480b-ac11-7bbce1b2566c
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The full arched front from the street, students going in, Uncommon banners on the fence.
+
+### Uncommon Preparatory Charter High School: 2 exterior photos
+
+#### 20261013_UPCHS_NYC_0009
+
+![20261013_UPCHS_NYC_0009](uncommon-high-schools/20261013_UPCHS_NYC_0009.jpg)
+
+- MediaValet ID: aea71dc1-bb29-4873-b91b-762753ff0935
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: The rounded front of the Uncommon Prep building against a clear sky.
+
+#### 20251021_BROOKLYN_UPC_012-2
+
+![20251021_BROOKLYN_UPC_012-2](uncommon-high-schools/20251021_BROOKLYN_UPC_012-2.jpg)
+
+- MediaValet ID: 2752d888-3abe-41b7-89e0-7ff71e2eb596
+- Shot October 21, 2025. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Under the curved front of the building, the column-lined entrance.
+
+### Rochester Prep High School: 2 exterior photos
+
+#### ROC_RPHS_20240911_7-11_IGNOTZ_0084
+
+![ROC_RPHS_20240911_7-11_IGNOTZ_0084](uncommon-high-schools/ROC_RPHS_20240911_7-11_IGNOTZ_0084.jpg)
+
+- MediaValet ID: d80e54e3-1d91-4c7e-8405-8b47e187582d
+- Shot September 11, 2024. RPHS - Rochester Prep High School, Rochester, high school. 3463 x 2310, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The glass corner of the high school with the large PREP letters (2024).
+
+#### 20261109_7-1_RPHS_ROC_0566
+
+![20261109_7-1_RPHS_ROC_0566](uncommon-high-schools/20261109_7-1_RPHS_ROC_0566.jpg)
+
+- MediaValet ID: f9b3b598-3ea8-4ae3-80e9-cd82b5bba94c
+- Shot November 9, 2026. RPHS - Rochester Prep High School, Rochester, high school. 4742 x 3163, landscape. Release status: blank.
+- Why: Two students cheering in front of the high school's glass doors (more students than building).
