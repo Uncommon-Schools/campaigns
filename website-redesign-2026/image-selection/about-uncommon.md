@@ -8,6 +8,8 @@ Working collection in MediaValet: "Website Redesign - About Uncommon". Portal: "
 
 Status: all nine sections proposed, in the working collection and published in the portal, December 3, 2026; awaiting Anthony's prune in the portal. Open points: five executive headshots are not in the library; the Uncommon Stories student's school does not match the copy.
 
+December 10, 2026: five school exteriors added to We Build Schools That Demand More (now 13), one building per region, read back and republished (D-146, D-147); see "School exteriors" at the end.
+
 ## The page's photo blocks
 
 The design has ten blocks. Seven take photos chosen for a scene; one takes headshots of named people; one takes the photo of the person quoted. The Our Board, Interested in Careers and Frequently Asked Questions blocks carry no photo, so they have no section here. The portal's sections, in page order:
@@ -617,3 +619,49 @@ A note on the design's own placeholders: the We Build Schools block shows a scho
 - Why: a middle schooler at the lockers, backpack on, peace sign and a wide grin at the camera. The one older child in this set, and Boston for the region spread.
 
 ---
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 5 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. One building per region (Boston, Camden, Newark, New York City, Rochester), each a wide exterior, newest shoots first. Each of the seven pages that has a school-explore section got different photos, so the same building shot does not repeat from page to page.
+
+### We Build Schools That Demand More: 5 exterior photos
+
+#### 20261008_7-11_RPC_BOSTON_0024
+
+![20261008_7-11_RPC_BOSTON_0024](about-uncommon/20261008_7-11_RPC_BOSTON_0024.jpg)
+
+- MediaValet ID: 7ac17599-130b-4157-8a61-2ffa097ba2c9
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The long front of the building with the Roxbury Prep letters over the glass, students at the doors.
+
+#### 20251113_CAM_CPCMS_12-4-00002
+
+![20251113_CAM_CPCMS_12-4-00002](about-uncommon/20251113_CAM_CPCMS_12-4-00002.jpg)
+
+- MediaValet ID: 09475936-0df7-4664-8f22-a8de3cfb4674
+- Shot November 13, 2025. CPCMS - Camden Prep Copewood Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The bright yellow entrance with the Uncommon Schools Camden Prep sign, the walkway in front.
+
+#### 20261026_12-4_CMS_NWK_0009
+
+![20261026_12-4_CMS_NWK_0009](about-uncommon/20261026_12-4_CMS_NWK_0009.jpg)
+
+- MediaValet ID: 4b802182-d28b-43db-ba2d-43b4ef252057
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick Central Avenue building from the corner, church spire behind.
+
+#### 20261020_UEBE_UEPK_0998
+
+![20261020_UEBE_UEPK_0998](about-uncommon/20261020_UEBE_UEPK_0998.jpg)
+
+- MediaValet ID: 697a9df3-2888-44b6-946d-8e254ce66c55
+- Shot October 20, 2026. UEBE - Uncommon Excellence Boys Elementary School, UEPK - Uncommon Excellence Pre-K, NYC, pre-k, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The red brick Excellence building under a deep blue sky, the Uncommon banner at the gate.
+
+#### 20261102_7-11_RPCCMS-ROC_0040
+
+![20261102_7-11_RPCCMS-ROC_0040](about-uncommon/20261102_7-11_RPCCMS-ROC_0040.jpg)
+
+- MediaValet ID: 0c2de7f2-7ff9-4e25-b894-bac24bb0c056
+- Shot November 2, 2026. RPCC–MS - Rochester Prep Chili Campus – Middle School, Rochester, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The yellow brick Chili campus with its tower roof and blue awning, from the street.

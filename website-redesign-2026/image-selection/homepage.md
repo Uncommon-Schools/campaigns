@@ -16,6 +16,8 @@ Working collection in MediaValet: "Website Redesign - Homepage". Portal: "Websit
 
 Status of each section: in portal, published December 3, 2026, after Anthony's "build the portal". The collection was not pruned before the build, so every option below is in its portal section; sections were read back against this catalog after filling (Hero 6, Uncommon Schools Are 15, Explore 12, Why Families 10, High Expectations 14, Uncommon Stories 3, Give Dreams 5), and no photo sits in two sections. December 9, 2026 (D-141): Uncommon Stories now holds six photos of Yvanna Saint-Fort in place of Justin Salvador's three; collection 70, portal read back and republished. The two Francesca Perry portraits stay in the collection only, for the proposed Alumni card.
 
+December 10, 2026: five school exteriors added to Explore Our Schools (now 17), one building per region, read back and republished (D-146, D-147); see "School exteriors" at the end.
+
 ---
 
 ## 1. Hero (proposed December 3, 2026)
@@ -725,3 +727,49 @@ Removed from the working collection "Website Redesign - Homepage" on December 3,
 | 20240529_BROOKLYN_UCHS-SSD_ALEXIS_0672 | f7784ec9-23bb-4994-9e13-9f374d2727d5 | Uncommon Stories | Justin Salvador at a podium, side-on, looking away; 2024 (rule 9) |
 
 **Kept but moved.** 20260612_AlumniPortraits-BK_Francesca Perry_0129 (ID 7a9bdff3-b838-4852-948f-7efdb9115910) and _0189 (ID cdadc882-2f86-4296-81eb-3122b0c8c56b): not in document B's Stories copy; held in the collection for the proposed Alumni card.
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 5 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. One building per region (Boston, Camden, Newark, New York City, Rochester), each a wide exterior, newest shoots first. Each of the seven pages that has a school-explore section got different photos, so the same building shot does not repeat from page to page.
+
+### Explore Our Schools: 5 exterior photos
+
+#### 20261005_RPDC_7-3_BOSTON_1613
+
+![20261005_RPDC_7-3_BOSTON_1613](homepage/20261005_RPDC_7-3_BOSTON_1613.jpg)
+
+- MediaValet ID: 772ce6c9-c7e4-4a80-b158-79951a6a6166
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The whole brick front of the Dorchester Campus with its lawn, flag and blue Roxbury Prep sign, under a blue sky.
+
+#### 20261119_CAM-CPMESPREK_0001
+
+![20261119_CAM-CPMESPREK_0001](homepage/20261119_CAM-CPMESPREK_0001.jpg)
+
+- MediaValet ID: ed9174e1-5ac3-43e9-b4bc-9cfea43bbe56
+- Shot November 19, 2026. CPMPK - Uncommon Schools Camden Prep Pre-K at Mt. Ephraim Campus, CPMES - Camden Prep Mt Ephraim Elementary, Camden, pre-k, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick Mt. Ephraim campus in autumn light, the Uncommon Camden Prep banner on the wall.
+
+#### 20261103_NWK-LPHS_0862
+
+![20261103_NWK-LPHS_0862](homepage/20261103_NWK-LPHS_0862.jpg)
+
+- MediaValet ID: 8232b6a7-c5fd-4761-a633-b4957d60606b
+- Shot November 3, 2026. NSA LPHS - Lincoln Park High School, Newark, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: The yellow Lincoln Park High School front with the North Star sign over the glass entrance.
+
+#### 20261013_UCC_0506
+
+![20261013_UCC_0506](homepage/20261013_UCC_0506.jpg)
+
+- MediaValet ID: 9a9547d9-de4b-480b-ac11-7bbce1b2566c
+- Shot October 13, 2026. UCC - Uncommon Collegiate Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The full arched front from the street, students going in, Uncommon banners on the fence.
+
+#### 20261110_7-11_RPSJCES-ROC_0188
+
+![20261110_7-11_RPSJCES-ROC_0188](homepage/20261110_7-11_RPSJCES-ROC_0188.jpg)
+
+- MediaValet ID: 31ab216e-99c4-4cc5-82b2-118eef0d08d9
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The whole St. Jacob building from the far corner, the flag flying.

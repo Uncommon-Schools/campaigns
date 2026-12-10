@@ -16,6 +16,8 @@ Working collection in MediaValet: "Website Redesign - Why Uncommon" (created Dec
 
 Status: published December 3, 2026, all twelve sections in the portal, awaiting Anthony's prune in the portal or the collection. Twelve sections, 82 options.
 
+December 10, 2026: five school exteriors added to Explore Uncommon Schools (now 12), one building per region, read back and republished (D-146, D-147); see "School exteriors" at the end.
+
 ## The page's photo sections
 
 | Portal section | Copy section | What the slot is taken to be |
@@ -852,3 +854,49 @@ No photo: the FAQs.
 - Why: A Bed-Stuy West elementary boy at his desk grinning at the camera, classmates behind him. Shot this October.
 
 ---
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 5 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. One building per region (Boston, Camden, Newark, New York City, Rochester), each a wide exterior, newest shoots first. Each of the seven pages that has a school-explore section got different photos, so the same building shot does not repeat from page to page.
+
+### Explore Uncommon Schools: 5 exterior photos
+
+#### 20261008_7-11_RPC_BOSTON_0019
+
+![20261008_7-11_RPC_BOSTON_0019](why-uncommon/20261008_7-11_RPC_BOSTON_0019.jpg)
+
+- MediaValet ID: a0e54872-187f-40db-aeb9-144cd3c03946
+- Shot October 8, 2026. RXPPS - Roxbury Prep Proctor Street, Boston, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The new building from the corner, students lining up at the entrance in the morning.
+
+#### 20251112_CAM_CPMMS_0111
+
+![20251112_CAM_CPMMS_0111](why-uncommon/20251112_CAM_CPMMS_0111.jpg)
+
+- MediaValet ID: d1968928-a23b-4d4a-bfee-52f31d4d931b
+- Shot November 12, 2025. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The brick Mt. Ephraim building with the blue Camden Prep banner, from the corner.
+
+#### 20261026_12-4_CMS_NWK_0011
+
+![20261026_12-4_CMS_NWK_0011](why-uncommon/20261026_12-4_CMS_NWK_0011.jpg)
+
+- MediaValet ID: 68e00555-a962-452b-98e8-472c185bebae
+- Shot October 26, 2026. NSA CMS - Central Avenue Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick front straight on, the entrance steps and the North Star sign.
+
+#### 20261013_UPCHS_NYC_0009
+
+![20261013_UPCHS_NYC_0009](why-uncommon/20261013_UPCHS_NYC_0009.jpg)
+
+- MediaValet ID: aea71dc1-bb29-4873-b91b-762753ff0935
+- Shot October 13, 2026. UPC - Uncommon Prep Charter High School, NYC, high school. 4743 x 3162, landscape. Release status: blank.
+- Why: The rounded front of the Uncommon Prep building against a clear sky.
+
+#### 20261105_7-11_RPACES-ROC_1407
+
+![20261105_7-11_RPACES-ROC_1407](why-uncommon/20261105_7-11_RPACES-ROC_1407.jpg)
+
+- MediaValet ID: 29f8f000-4262-4c9d-ac9a-54f0100f6fa2
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick building with the Rochester Prep Andrews ES letters, from the parking lot.

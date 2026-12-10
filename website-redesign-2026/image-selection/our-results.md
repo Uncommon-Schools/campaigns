@@ -10,6 +10,8 @@ Working collection in MediaValet: "Website Redesign - Our Results" (created Dece
 
 Status: December 3, 2026. All four sections proposed and published in the portal "Website Redesign - Our Results", https://uncommonschools.mediavalet.com/portals/WebsiteRedesign-OurResults (Hero 10, Student Quote 10, College Persistence 13, Explore Uncommon Schools 10; every section read back against this catalog and matched, no photo in two sections). Anthony prunes inside the portal (D-121). The name search for Rreyonna Hurst, the student quoted in the carousel, found no photo of her in the library; her card uses a Rochester Prep high school student unless a photo is supplied.
 
+December 10, 2026: five school exteriors added to Explore Uncommon Schools (now 15), one building per region, read back and republished (D-146, D-147); see "School exteriors" at the end.
+
 ## The page's photo blocks
 
 The Our Results design has ten blocks (Hero; Graduate quote and six figures; Results by Region; Student quote; High School and Beyond; Where our QuestBridge & Posse scholars go; Top Colleges; College Persistence; About this data; Explore Uncommon Schools). Four of them take photos:
@@ -416,3 +418,49 @@ No Boston option in this section yet: the Boston Enrollment Final Selects hold m
 - MediaValet ID: 80bdcb6a-ef89-42d2-b854-7dc9827baf5a
 - Shot September 29, 2025 (file name: Newark, LPHS). School and region not in the record. 2829 x 4241, portrait. Release status: blank.
 - Why: A young man in shirt and tie by the lockers, arms crossed, smiling. The one male option and the Newark one; portrait fits the square.
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 5 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. One building per region (Boston, Camden, Newark, New York City, Rochester), each a wide exterior, newest shoots first. Each of the seven pages that has a school-explore section got different photos, so the same building shot does not repeat from page to page.
+
+### Explore Uncommon Schools: 5 exterior photos
+
+#### 20251118_BOS_RPHS_7-12_0115
+
+![20251118_BOS_RPHS_7-12_0115](our-results/20251118_BOS_RPHS_7-12_0115.jpg)
+
+- MediaValet ID: 272e9d51-9b51-44ef-a8a9-3ecee9656857
+- Shot November 18, 2025. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Approved.
+- Why: The high school front in morning light, Roxbury Prep letters over the entrance, students arriving.
+
+#### 20261117_12-4_CPMMS-CAM_0905
+
+![20261117_12-4_CPMMS-CAM_0905](our-results/20261117_12-4_CPMMS-CAM_0905.jpg)
+
+- MediaValet ID: f320f7db-3c0f-4a32-b2ba-b3eaa392b24b
+- Shot November 17, 2026. CPMMS - Camden Prep Mt Ephraim Middle, Camden, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The arched brick front and glass entrance with the Uncommon Schools Camden Prep sign.
+
+#### 20251002_NWK_WPHS_7-11_0140
+
+![20251002_NWK_WPHS_7-11_0140](our-results/20251002_NWK_WPHS_7-11_0140.jpg)
+
+- MediaValet ID: 0264e694-301e-4562-815c-55541cbcfc26
+- Shot October 2, 2025. NSA WPHS - Washington Park High School, Newark, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Washington Park High School front, North Star sign over the entrance, students arriving.
+
+#### 20261026_NYC_UWES_0140
+
+![20261026_NYC_UWES_0140](our-results/20261026_NYC_UWES_0140.jpg)
+
+- MediaValet ID: 7f828556-dc49-4feb-a6c6-e8fbd140892d
+- Shot October 26, 2026. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The red brick Gothic front of Williamsburg Elementary with its yellow and blue doors and Uncommon banners.
+
+#### 20261106_7-11_RPBCMS-ROC_0389
+
+![20261106_7-11_RPBCMS-ROC_0389](our-results/20261106_7-11_RPBCMS-ROC_0389.jpg)
+
+- MediaValet ID: 415d8bcb-05fc-4373-bea4-e8ae7310ec56
+- Shot November 6, 2026. RPBC–MS - Rochester Prep Brooks Campus – Middle School, , middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: The pale stone Brooks building from the corner, its sign on the lawn.

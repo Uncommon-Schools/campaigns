@@ -16,6 +16,8 @@ Working collection in MediaValet: "Website Redesign - Mission" (created December
 
 Status: published December 3, 2026, all nine sections in the portal, awaiting Anthony's prune in the portal or the collection. Nine sections, 57 options.
 
+December 10, 2026: five school exteriors added to Explore Uncommon Schools (now 12), one building per region, read back and republished (D-146, D-147); see "School exteriors" at the end.
+
 ## The page's photo sections
 
 | Portal section | Copy section | What the slot is taken to be |
@@ -595,3 +597,49 @@ Status: published December 3, 2026, all nine sections in the portal, awaiting An
 - Why: a Roxbury Prep middle schooler with an open book, a half smile at the camera, the class working behind him. Boston and the oldest of the seven.
 
 **Also read at full size, not proposed:** 20261104_NYC_UCES_0751, 20261022_UBWM_NYC_0434, 0215 and 0433, 20261022_UBWE_0567, 20261029_7-11_UBWE_NYC_0473, NYC_UEBEA_IGNOTZ_20241007_00170, BK_UCMS_20250924_7-11_0635, 20260926_UBNMS_NYC_0321, 20251203_BK_UBNE_0104 (all NYC; the set already has three NYC children and these add no new face type); 20251216_NWK_FES_0229 and 20261029_7-11_UBWE_NYC_0417 (portrait, rule 13); 20261110_7-11_RPSJCES-ROC_0347 and 20261014_UCPK_NYC_0391 (posed on a couch or in costume, not at work); 20261117_7-11_CPMES-CAM_0974 (a second child looks off frame); _retouched_20251113_CAM_CPCES_7-11_1154 and 1174, 20251119_BOS_RPDC_7-1130_1155, RETOUCHED_20251106_NWK_LPES_7-11_1680 and RETOUCHED_20250925_BROOKLYN_UEBMS_266 (good frames held back so the regions balance; available if Anthony wants swaps); 20261028_7-11_IPES_NWK_0199, RETOUCHED_20251120_BK_UCES_309-2 and _retouched_20251113_CAM_CPCES_7-11_1116 (About Uncommon's picks).
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 5 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. One building per region (Boston, Camden, Newark, New York City, Rochester), each a wide exterior, newest shoots first. Each of the seven pages that has a school-explore section got different photos, so the same building shot does not repeat from page to page.
+
+### Explore Uncommon Schools: 5 exterior photos
+
+#### 20261005_RPDC_7-3_BOSTON_1614
+
+![20261005_RPDC_7-3_BOSTON_1614](mission/20261005_RPDC_7-3_BOSTON_1614.jpg)
+
+- MediaValet ID: 46266282-6e1c-431a-89a8-a5185d73c3d6
+- Shot October 5, 2026. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Closer on the brick front: the flag, the entrance and the blue sign behind the gate.
+
+#### CAM_CPCES_20240925_7-11_IGNOTZ_0631
+
+![CAM_CPCES_20240925_7-11_IGNOTZ_0631](mission/CAM_CPCES_20240925_7-11_IGNOTZ_0631.jpg)
+
+- MediaValet ID: c09a4321-1fb5-4b78-a131-38f947b6bd65
+- Shot September 25, 2024. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The front with the Camden Prep sign over the entrance, street lamps on the corner.
+
+#### 20261102_NWK-LES_1002
+
+![20261102_NWK-LES_1002](mission/20261102_NWK-LES_1002.jpg)
+
+- MediaValet ID: 3e5e755e-66ef-44c9-a27f-317dfd416a8a
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Liberty's front doors under the North Star, An Uncommon School sign.
+
+#### 20261006_7-2_UCHS-BROOKLY_0454
+
+![20261006_7-2_UCHS-BROOKLY_0454](mission/20261006_7-2_UCHS-BROOKLY_0454.jpg)
+
+- MediaValet ID: bec6191d-5702-4b45-8fa8-ef6ee20007fc
+- Shot October 6, 2026. UCHS - Uncommon Charter High School, NYC, high school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The red brick front and entrance with the Uncommon banners.
+
+#### 20261104_7-11_RPJCES-ROC_1464
+
+![20261104_7-11_RPJCES-ROC_1464](mission/20261104_7-11_RPJCES-ROC_1464.jpg)
+
+- MediaValet ID: 86c9c38c-02cf-4c8b-9d3b-2471c3a5ce87
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick building and its three arched doors from across the street.

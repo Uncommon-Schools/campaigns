@@ -16,6 +16,8 @@ Working collection in MediaValet: "Website Redesign - Student Experience" (creat
 
 Status: catalog sent December 3, 2026, awaiting Anthony's prune. Twenty-one sections.
 
+December 10, 2026: five school exteriors added to Explore Uncommon Schools (now 15), one building per region, read back and republished (D-146, D-147); see "School exteriors" at the end. Before the five were added the portal held 158 photos, not the 169 published on December 4: eleven options were no longer in their sections (Hero 3, Academics Elementary, Middle and High 1 each, Culture 03 3, Arts 1, Support 02 1), removed before this change, which only added photos.
+
 ## The page's photo sections
 
 | Portal section | Copy section | What the slot is taken to be |
@@ -1642,3 +1644,49 @@ Not proposed after judging at full size: 20251002_NWK_WPHS_7-11_0162 (the adult'
 - MediaValet ID: e1e10e73-8223-4591-8995-4313b85cb7e3
 - Shot November 20, 2024. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4241 x 2829, landscape. Release status: Not Yet Reported.
 - Why: A parent with her arm round her daughter on the sidewalk outside school, both smiling. A second arrival; 2024.
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 5 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. One building per region (Boston, Camden, Newark, New York City, Rochester), each a wide exterior, newest shoots first. Each of the seven pages that has a school-explore section got different photos, so the same building shot does not repeat from page to page.
+
+### Explore Uncommon Schools: 5 exterior photos
+
+#### 20261008_RPHS-girlssoccer_BOSTON_0292
+
+![20261008_RPHS-girlssoccer_BOSTON_0292](student-experience/20261008_RPHS-girlssoccer_BOSTON_0292.jpg)
+
+- MediaValet ID: 1d7b2d5b-d98a-4794-801e-953604df0a15
+- Shot October 8, 2026. RXPHS - Roxbury Prep High School, Boston, high school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The high school seen across its football field.
+
+#### 20261116_7-11_CAM_CPCES_0079
+
+![20261116_7-11_CAM_CPCES_0079](student-experience/20261116_7-11_CAM_CPCES_0079.jpg)
+
+- MediaValet ID: 2daaa563-a684-4bef-bbf2-be6f2839f0dd
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: Students lined up with their teacher outside the grey and yellow building, morning.
+
+#### 20261026_7-11_FES_NWK_0162
+
+![20261026_7-11_FES_NWK_0162](student-experience/20261026_7-11_FES_NWK_0162.jpg)
+
+- MediaValet ID: a4f05a1c-7ec6-4b3a-b3a3-8e92c2d0d658
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Fairmount building along the street, children walking to the door.
+
+#### 20251027_BK_UEBES-PK_7-2_0135
+
+![20251027_BK_UEBES-PK_7-2_0135](student-experience/20251027_BK_UEBES-PK_7-2_0135.jpg)
+
+- MediaValet ID: da55ef12-612f-4cf8-9bca-4b02d3068654
+- Shot October 27, 2025. UEBE - Uncommon Excellence Boys Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The whole red brick building from the corner, banners along the front.
+
+#### 20261110_7-11_RPSJCES-ROC_0183
+
+![20261110_7-11_RPSJCES-ROC_0183](student-experience/20261110_7-11_RPSJCES-ROC_0183.jpg)
+
+- MediaValet ID: 3797f061-f331-434f-9d63-495a2e10c870
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The long brick St. Jacob building from the street, the pencil doorway in the middle.

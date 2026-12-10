@@ -10,6 +10,8 @@ Working collection in MediaValet: "Website Redesign - Enroll Now" (created Decem
 
 Status: published December 3, 2026, unpruned, all 64 options in seven portal sections, every section read back against this catalog before Publish (D-121). Anthony prunes in the portal or the collection as he prefers.
 
+December 10, 2026: five school exteriors added to Grade/Region Selection (now 23), one building per region, read back and republished (D-146, D-147); see "School exteriors" at the end.
+
 ## The page's photo blocks
 
 The Enroll Now document lists seven sections. With no design, every one of them is treated as a possible photo slot, and the portal gets one section per heading so the agency can fill whichever blocks carry a photo:
@@ -644,3 +646,49 @@ Proposed portal sections, one per heading: Apply Hero; Enrollment Steps; Grade/R
 **Also considered, not proposed:** Across the page: every region appears in at least two sections; Pre-K through high school all appear; no photo is in two sections.
 
 ---
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 5 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. One building per region (Boston, Camden, Newark, New York City, Rochester), each a wide exterior, newest shoots first. Each of the seven pages that has a school-explore section got different photos, so the same building shot does not repeat from page to page.
+
+### Grade/Region Selection: 5 exterior photos
+
+#### 20251119_BOS_RPDC_7-1130_0129
+
+![20251119_BOS_RPDC_7-1130_0129](enroll-now/20251119_BOS_RPDC_7-1130_0129.jpg)
+
+- MediaValet ID: 174ccd65-bbf6-4c46-bed6-12b3d466d5b7
+- Shot November 19, 2025. RXPDC - Roxbury Prep Dorchester, Boston, middle school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The front steps with the flag and the blue sign, students going in.
+
+#### 20261117_7-11_CPMES-CAM_0084
+
+![20261117_7-11_CPMES-CAM_0084](enroll-now/20261117_7-11_CPMES-CAM_0084.jpg)
+
+- MediaValet ID: d4581597-cb16-41fc-99c0-b63aa8da4d77
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick building and its entrance with the Uncommon Schools sign.
+
+#### 20261027_7-11_VMS-NWK_0110
+
+![20261027_7-11_VMS-NWK_0110](enroll-now/20261027_7-11_VMS-NWK_0110.jpg)
+
+- MediaValet ID: 87109acf-a8cc-4248-b8b2-47dc2fb361de
+- Shot October 27, 2026. NSA VMS - Vailsburg Middle, Newark, middle school. 4742 x 3163, landscape. Release status: blank.
+- Why: Students lined up along the grey Vailsburg building before school.
+
+#### 20261027_NYC_UEGM_0092
+
+![20261027_NYC_UEGM_0092](enroll-now/20261027_NYC_UEGM_0092.jpg)
+
+- MediaValet ID: 65119090-d578-4d53-9388-8379e43438be
+- Shot October 27, 2026. UEGM - Uncommon Excellence Girls Middle School, , middle school. 4743 x 3162, landscape. Release status: blank.
+- Why: Girls arriving at the blue doors of The Paul Robeson School, Uncommon Excellence Girls banners on the gate.
+
+#### 20261110_7-11_RPSJCES-ROC_0187
+
+![20261110_7-11_RPSJCES-ROC_0187](enroll-now/20261110_7-11_RPSJCES-ROC_0187.jpg)
+
+- MediaValet ID: abdcacd0-2dec-4c7e-910f-10b473f9ba13
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick building and its white cupola from the corner, banners on the fence.

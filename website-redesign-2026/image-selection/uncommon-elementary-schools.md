@@ -8,6 +8,8 @@ Working collection in MediaValet: "Website Redesign - Uncommon Elementary School
 
 Status: in portal, published December 3, 2026, 8:40 PM, on Anthony's "build the portal", before any prune: every option below is in its section (30 photos, four sections, none in two sections), read back against this plan from a fresh load of the editor before publishing. A prune, if Anthony wants one, is now done in the portal section by section (trash icon on a card) or in the collection and then the portal. The 21 school cards of block 3 wait on Anthony's word (own sections, or filled from the School Profile pages).
 
+December 10, 2026: the school cards now have sections. Nineteen new sections, one per school card, placed after the Feature banner and filled with each school's exterior photos (49 photos, 79 in the portal), read back against the plan and republished (D-146, D-147); see "School exteriors" at the end. Lincoln Park Elementary and Excellence Girls Elementary have no exterior from 2024 or later, so they have no section.
+
 ## The page's photo blocks
 
 Lindsey's Draft 1 has eight blocks (1 Hero; 2 Feature banner; 3 Find an Elementary School; 4 What Students Learn; 5 A Day in Elementary School; 6 Elementary School Results; 7 Elementary School FAQs; 8 Enroll in Elementary School). The Home 2 (Grade) design gives four of them a page-wide photo:
@@ -354,3 +356,437 @@ Proposed portal sections for the page-wide slots: Hero; Feature banner; A Day in
 **What the photo has to do.** Make a parent feel the start of the journey: a kindergartner or young student arriving at school, greeted at the door, with a parent at drop-off, or a young child looking ahead with a wide smile. Warm and forward-looking rather than academic. Landscape, subject right of centre, strong enough to read under a dark tint.
 
 ---
+
+## School exteriors (added December 10, 2026; D-146, D-147)
+
+Courtney Clayton noted on December 10 that the school exterior shots from the latest shoots were missing from the photo folders; guide rule 8 had kept building exteriors out. Anthony chose to put them inside the existing portals, in each school's own card section, on every page where a building makes sense (D-146, D-147). 49 exterior photos were added to this page's portal from the working collection "Website Redesign - School Exteriors" (139 photos, every school's usable exteriors, newest shoots first, landscape only, each judged at full size; one dropped for children with their backs to the camera). The sections already in the portal were not touched otherwise. Nineteen new sections, one per school card, placed after the Feature banner in the order of the page's school grid (Camden, Newark, Brooklyn, Rochester). Two of the 21 school cards have no section because the library has no exterior from 2024 or later: North Star Academy Lincoln Park Elementary School and Uncommon Excellence Girls Elementary School. Alexander Street, Vailsburg, West Side Park, Canarsie, Brownsville North and Kings have one photo each; at Alexander Street, Vailsburg and Kings it is the entrance with staff greeting children. Rochester Prep Jay Campus: the files are named RPJCES and show a different building from St. Jacob, but their records give the school as St. Jacob Campus Elementary; they are placed under Jay Campus on the evidence of the file names and the building, and the records need correcting by the library's owners.
+
+### Find an Elementary School: Camden Prep Copewood Elementary School: 5 exterior photos
+
+#### 20261116_7-11_CAM_CPCES_0079
+
+![20261116_7-11_CAM_CPCES_0079](uncommon-elementary-schools/20261116_7-11_CAM_CPCES_0079.jpg)
+
+- MediaValet ID: 2daaa563-a684-4bef-bbf2-be6f2839f0dd
+- Shot November 16, 2026. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: Students lined up with their teacher outside the grey and yellow building, morning.
+
+#### CAM_CPCES_20240925_7-11_IGNOTZ_0629
+
+![CAM_CPCES_20240925_7-11_IGNOTZ_0629](uncommon-elementary-schools/CAM_CPCES_20240925_7-11_IGNOTZ_0629.jpg)
+
+- MediaValet ID: 2fa355b6-430d-482a-8b46-92ba95a4a628
+- Shot September 25, 2024. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The Copewood building from across the intersection, traffic light in front.
+
+#### CAM_CPCES_20240925_7-11_IGNOTZ_0631
+
+![CAM_CPCES_20240925_7-11_IGNOTZ_0631](uncommon-elementary-schools/CAM_CPCES_20240925_7-11_IGNOTZ_0631.jpg)
+
+- MediaValet ID: c09a4321-1fb5-4b78-a131-38f947b6bd65
+- Shot September 25, 2024. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The front with the Camden Prep sign over the entrance, street lamps on the corner.
+
+#### CAM_CPCES_20240925_7-11_IGNOTZ_0633
+
+![CAM_CPCES_20240925_7-11_IGNOTZ_0633](uncommon-elementary-schools/CAM_CPCES_20240925_7-11_IGNOTZ_0633.jpg)
+
+- MediaValet ID: ad4ca44f-ca2a-47a8-95c4-b0d85b281c98
+- Shot September 25, 2024. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The front with its yellow window frames and the Camden Prep entrance.
+
+#### CAM_CPCES_20240925_7-11_IGNOTZ_0637
+
+![CAM_CPCES_20240925_7-11_IGNOTZ_0637](uncommon-elementary-schools/CAM_CPCES_20240925_7-11_IGNOTZ_0637.jpg)
+
+- MediaValet ID: a67b7c54-321e-4060-8882-be57236af302
+- Shot September 25, 2024. CPCES - Camden Prep Copewood Elementary, Camden, elementary school. 3871 x 2582, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The full front of the building from the street.
+
+### Find an Elementary School: Camden Prep Mt. Ephraim Elementary School: 3 exterior photos
+
+#### 20251111_CAM_CPMES_7-11_0138
+
+![20251111_CAM_CPMES_7-11_0138](uncommon-elementary-schools/20251111_CAM_CPMES_7-11_0138.jpg)
+
+- MediaValet ID: 746bb3ec-bbbd-48c9-8728-05b77f04ac69
+- Shot November 11, 2025. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: A staff member at the door under the Mt. Ephraim Elementary School sign, children arriving.
+
+#### 20251111_CAM_CPMES_7-11_0164
+
+![20251111_CAM_CPMES_7-11_0164](uncommon-elementary-schools/20251111_CAM_CPMES_7-11_0164.jpg)
+
+- MediaValet ID: 3c6b6c41-c336-4d10-98a3-63c709e3c251
+- Shot November 11, 2025. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: A staff member greets children at the gate, the brick school behind.
+
+#### 20261117_7-11_CPMES-CAM_0084
+
+![20261117_7-11_CPMES-CAM_0084](uncommon-elementary-schools/20261117_7-11_CPMES-CAM_0084.jpg)
+
+- MediaValet ID: d4581597-cb16-41fc-99c0-b63aa8da4d77
+- Shot November 17, 2026. CPMES - Camden Prep Mt Ephraim Elementary, Camden, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick building and its entrance with the Uncommon Schools sign.
+
+### Find an Elementary School: North Star Academy Alexander Street Elementary School: 1 exterior photo
+
+#### 20260121_NWK_AES_0235
+
+![20260121_NWK_AES_0235](uncommon-elementary-schools/20260121_NWK_AES_0235.jpg)
+
+- MediaValet ID: 23b6f3bf-42c8-4a07-a2ca-427bf8b0d169
+- Shot January 21, 2026. NSA AES - Alexander Street Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Staff greeting families at the Alexander Street door (entrance only).
+
+### Find an Elementary School: North Star Academy Fairmount Elementary School: 2 exterior photos
+
+#### 20261026_7-11_FES_NWK_0162
+
+![20261026_7-11_FES_NWK_0162](uncommon-elementary-schools/20261026_7-11_FES_NWK_0162.jpg)
+
+- MediaValet ID: a4f05a1c-7ec6-4b3a-b3a3-8e92c2d0d658
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Fairmount building along the street, children walking to the door.
+
+#### 20261026_7-11_FES_NWK_0166
+
+![20261026_7-11_FES_NWK_0166](uncommon-elementary-schools/20261026_7-11_FES_NWK_0166.jpg)
+
+- MediaValet ID: b888b2e9-6c74-4396-a128-7d9be7ae5789
+- Shot October 26, 2026. NSA FES - Fairmount Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Fairmount building from down the street, families at the entrance.
+
+### Find an Elementary School: North Star Academy Independence Park Elementary School: 2 exterior photos
+
+#### 20261119_NWK-Ribbon Cuttin_0032
+
+![20261119_NWK-Ribbon Cuttin_0032](uncommon-elementary-schools/20261119_NWK-Ribbon_Cuttin_0032.jpg)
+
+- MediaValet ID: 957fa411-4259-4275-8deb-bd4868ac8f0f
+- Shot November 19, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Two children on the Independence Park steps under a blue, yellow and white balloon arch, ribbon-cutting day.
+
+#### 20261119_NWK-Ribbon Cuttin_0001
+
+![20261119_NWK-Ribbon Cuttin_0001](uncommon-elementary-schools/20261119_NWK-Ribbon_Cuttin_0001.jpg)
+
+- MediaValet ID: 3921eab1-74d2-4a00-b8ba-df39c332809d
+- Shot November 19, 2026. NSA IPES - Independence Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The Independence Park entrance under the balloon arch, a staff member greeting a child.
+
+### Find an Elementary School: North Star Academy Liberty Elementary School: 3 exterior photos
+
+#### 20261102_NWK-LES_0058
+
+![20261102_NWK-LES_0058](uncommon-elementary-schools/20261102_NWK-LES_0058.jpg)
+
+- MediaValet ID: b1100966-ba8e-4638-a797-38b142196259
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Staff greeting students at Liberty's open doors under the North Star sign.
+
+#### 20261102_NWK-LES_0068
+
+![20261102_NWK-LES_0068](uncommon-elementary-schools/20261102_NWK-LES_0068.jpg)
+
+- MediaValet ID: c81627d6-20ac-4b66-a9f9-adf5a979f239
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Liberty's entrance steps, staff at the door, children walking up.
+
+#### 20261102_NWK-LES_1002
+
+![20261102_NWK-LES_1002](uncommon-elementary-schools/20261102_NWK-LES_1002.jpg)
+
+- MediaValet ID: 3e5e755e-66ef-44c9-a27f-317dfd416a8a
+- Shot November 2, 2026. NSA LES - Liberty Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Liberty's front doors under the North Star, An Uncommon School sign.
+
+### Find an Elementary School: North Star Academy Vailsburg Elementary School: 1 exterior photo
+
+#### 20251218_NWK_VES_0191
+
+![20251218_NWK_VES_0191](uncommon-elementary-schools/20251218_NWK_VES_0191.jpg)
+
+- MediaValet ID: 98634f48-16b0-450a-ae24-856bf580096c
+- Shot December 18, 2025. NSA VES - Vailsburg Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Staff greeting a child at the Vailsburg Elementary entrance (entrance only).
+
+### Find an Elementary School: North Star Academy West Side Park Elementary School: 1 exterior photo
+
+#### 20261029_NWK-WPES_0015
+
+![20261029_NWK-WPES_0015](uncommon-elementary-schools/20261029_NWK-WPES_0015.jpg)
+
+- MediaValet ID: 45112165-1b8f-45c9-9b86-36a59f9e61d3
+- Shot October 29, 2026. NSA WPES - West Side Park Elementary, Newark, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Students lined up at the West Side Park entrance, a staff member shaking hands at the door.
+
+### Find an Elementary School: Uncommon Bed-Stuy West Elementary School: 2 exterior photos
+
+#### NYC_UBWE_IGNOTZ_20241015_00032
+
+![NYC_UBWE_IGNOTZ_20241015_00032](uncommon-elementary-schools/NYC_UBWE_IGNOTZ_20241015_00032.jpg)
+
+- MediaValet ID: 52d8babd-668e-4db9-8276-f366c8d3a50b
+- Shot October 15, 2024. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4242 x 2828, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The blue doors of Bed-Stuy West Elementary, families going in.
+
+#### 20261022_UBWE_0059
+
+![20261022_UBWE_0059](uncommon-elementary-schools/20261022_UBWE_0059.jpg)
+
+- MediaValet ID: 2fc56e19-5ffb-4794-a29a-6b93258362a4
+- Shot October 22, 2026. UBWE - Uncommon Bed-Stuy West Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: Staff at the open blue doors welcoming children in the morning.
+
+### Find an Elementary School: Uncommon Excellence Boys Elementary School: 3 exterior photos
+
+#### 20251027_BK_UEBES-PK_7-2_0138
+
+![20251027_BK_UEBES-PK_7-2_0138](uncommon-elementary-schools/20251027_BK_UEBES-PK_7-2_0138.jpg)
+
+- MediaValet ID: eb0bc731-4d58-430d-9181-7419a2d5e8fe
+- Shot October 27, 2025. UEBE - Uncommon Excellence Boys Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The red brick Excellence Boys building with its Excellence Boys and Uncommon Schools banners and the flag.
+
+#### 20251027_BK_UEBES-PK_7-2_0142
+
+![20251027_BK_UEBES-PK_7-2_0142](uncommon-elementary-schools/20251027_BK_UEBES-PK_7-2_0142.jpg)
+
+- MediaValet ID: 788f72c0-37cb-47a3-b10f-b43f1294604b
+- Shot October 27, 2025. UEBE - Uncommon Excellence Boys Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Looking up at the red brick front and its tower through autumn leaves.
+
+#### 20251027_BK_UEBES-PK_7-2_0135
+
+![20251027_BK_UEBES-PK_7-2_0135](uncommon-elementary-schools/20251027_BK_UEBES-PK_7-2_0135.jpg)
+
+- MediaValet ID: da55ef12-612f-4cf8-9bca-4b02d3068654
+- Shot October 27, 2025. UEBE - Uncommon Excellence Boys Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The whole red brick building from the corner, banners along the front.
+
+### Find an Elementary School: Uncommon Brownsville South Elementary School: 2 exterior photos
+
+#### 20251016_BROOKLYN_UBSE_611-2
+
+![20251016_BROOKLYN_UBSE_611-2](uncommon-elementary-schools/20251016_BROOKLYN_UBSE_611-2.jpg)
+
+- MediaValet ID: e4c81636-6492-46e9-8c6c-4d423aed6b31
+- Shot October 16, 2025. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Six children in uniform walking arm in arm past the Uncommon Brownsville South ES banner.
+
+#### 20251016_BROOKLYN_UBSE_610-2
+
+![20251016_BROOKLYN_UBSE_610-2](uncommon-elementary-schools/20251016_BROOKLYN_UBSE_610-2.jpg)
+
+- MediaValet ID: 553e2334-face-485c-8784-a806027d1198
+- Shot October 16, 2025. UBSE - Uncommon Brownsville South Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: The same six children, closer, smiling as they walk by the banner.
+
+### Find an Elementary School: Uncommon Canarsie Elementary School: 1 exterior photo
+
+#### 20261104_NYC_UCES_0869
+
+![20261104_NYC_UCES_0869](uncommon-elementary-schools/20261104_NYC_UCES_0869.jpg)
+
+- MediaValet ID: 518b18fb-92dd-46b2-b893-4854a2369326
+- Shot November 4, 2026. UCES - Uncommon Canarsie Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The Uncommon Canarsie Elementary sign on the fence in front of the entrance, blue sky.
+
+### Find an Elementary School: Uncommon Crown Heights Elementary School: 2 exterior photos
+
+#### 20261116_NYC-UCHE_0056
+
+![20261116_NYC-UCHE_0056](uncommon-elementary-schools/20261116_NYC-UCHE_0056.jpg)
+
+- MediaValet ID: ead892e3-b419-45c4-8d61-9beeb3905099
+- Shot November 16, 2026. UCHE - Uncommon Crown Heights Elementary School, , elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The Uncommon Crown Heights ES banner on the fence, the school and the American flag behind.
+
+#### 20251014_BROOKLYN_UCHE_030-2
+
+![20251014_BROOKLYN_UCHE_030-2](uncommon-elementary-schools/20251014_BROOKLYN_UCHE_030-2.jpg)
+
+- MediaValet ID: 0e32d633-d9f1-499e-831d-7c8e9c5f319a
+- Shot October 14, 2025. UCHE - Uncommon Crown Heights Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Families and staff at the open Welcome doors in the morning.
+
+### Find an Elementary School: Uncommon Brownsville North Elementary School: 1 exterior photo
+
+#### 20251203_BK_UBNE_0008
+
+![20251203_BK_UBNE_0008](uncommon-elementary-schools/20251203_BK_UBNE_0008.jpg)
+
+- MediaValet ID: 6924d17a-c37d-4e69-a070-a0f38641d156
+- Shot December 3, 2025. UBNE - Uncommon Brownsville North Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Children with backpacks going up the steps into Brownsville North Elementary.
+
+### Find an Elementary School: Uncommon Williamsburg Elementary School: 2 exterior photos
+
+#### 20261026_NYC_UWES_0140
+
+![20261026_NYC_UWES_0140](uncommon-elementary-schools/20261026_NYC_UWES_0140.jpg)
+
+- MediaValet ID: 7f828556-dc49-4feb-a6c6-e8fbd140892d
+- Shot October 26, 2026. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The red brick Gothic front of Williamsburg Elementary with its yellow and blue doors and Uncommon banners.
+
+#### 20261026_NYC_UWES_0704
+
+![20261026_NYC_UWES_0704](uncommon-elementary-schools/20261026_NYC_UWES_0704.jpg)
+
+- MediaValet ID: 77587eda-080a-404f-a933-3b8cd12cd67f
+- Shot October 26, 2026. UWES - Uncommon Williamsburg Elementary School, NYC, elementary school. 4743 x 3162, landscape. Release status: blank.
+- Why: The same Gothic doorway and banners, a step to the side.
+
+### Find an Elementary School: Uncommon Kings Elementary School: 1 exterior photo
+
+#### 20251010_BK_UKES_7-1230_0126
+
+![20251010_BK_UKES_7-1230_0126](uncommon-elementary-schools/20251010_BK_UKES_7-1230_0126.jpg)
+
+- MediaValet ID: d8222208-b961-48e0-a7c3-29b5fbde96fd
+- Shot October 10, 2025. UKES - Uncommon Kings Elementary School, NYC, elementary school. 4742 x 3163, landscape. Release status: Not Yet Reported (select during mass upload).
+- Why: Staff and a child at the Kings Elementary gate under the trees (entrance only).
+
+### Find an Elementary School: Rochester Prep Andrews Campus Elementary School: 6 exterior photos
+
+#### 20261105_7-11_RPACES-ROC_1408
+
+![20261105_7-11_RPACES-ROC_1408](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_1408.jpg)
+
+- MediaValet ID: b3ee4a61-85ae-4796-b73d-4293f4975792
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Rochester Prep Andrews ES, An Uncommon School letters on the brick wall, close.
+
+#### 20261105_7-11_RPACES-ROC_1396
+
+![20261105_7-11_RPACES-ROC_1396](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_1396.jpg)
+
+- MediaValet ID: 30aa624b-ac07-4a99-935e-2856cddf2c92
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Andrews campus from the drive, the building and its banner.
+
+#### 20261105_7-11_RPACES-ROC_1397
+
+![20261105_7-11_RPACES-ROC_1397](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_1397.jpg)
+
+- MediaValet ID: 6a8d581c-ae83-4486-9d74-81954c7a8dad
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The blue 305 Andrews St. Rochester Prep Andrews ES sign out front.
+
+#### 20261105_7-11_RPACES-ROC_1399
+
+![20261105_7-11_RPACES-ROC_1399](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_1399.jpg)
+
+- MediaValet ID: ffe27130-b50f-4cb5-a07d-0725f4d754d6
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: A Rochester Prep Andrews ES banner on a lamppost by the building.
+
+#### 20261105_7-11_RPACES-ROC_1407
+
+![20261105_7-11_RPACES-ROC_1407](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_1407.jpg)
+
+- MediaValet ID: 29f8f000-4262-4c9d-ac9a-54f0100f6fa2
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick building with the Rochester Prep Andrews ES letters, from the parking lot.
+
+#### 20261105_7-11_RPACES-ROC_1405
+
+![20261105_7-11_RPACES-ROC_1405](uncommon-elementary-schools/20261105_7-11_RPACES-ROC_1405.jpg)
+
+- MediaValet ID: 05927e20-9e6d-4280-98ef-a462960fb6d3
+- Shot November 5, 2026. RPAC–ES - Rochester Prep Andrews Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The entrance under the building, its pillars painted as giant crayons.
+
+### Find an Elementary School: Rochester Prep Jay Campus Elementary School: 5 exterior photos
+
+#### 20261104_7-11_RPJCES-ROC_0118
+
+![20261104_7-11_RPJCES-ROC_0118](uncommon-elementary-schools/20261104_7-11_RPJCES-ROC_0118.jpg)
+
+- MediaValet ID: 30741425-3420-4a68-8564-3804d06eefaf
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The Rochester Prep banner on the corner of the red brick Jay Campus building.
+
+#### 20261104_7-11_RPJCES-ROC_0120
+
+![20261104_7-11_RPJCES-ROC_0120](uncommon-elementary-schools/20261104_7-11_RPJCES-ROC_0120.jpg)
+
+- MediaValet ID: 508d6b53-5bb8-423a-a18c-0bf219949b2e
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick building along the street, school buses lined up for arrival.
+
+#### 20261104_7-11_RPJCES-ROC_1464
+
+![20261104_7-11_RPJCES-ROC_1464](uncommon-elementary-schools/20261104_7-11_RPJCES-ROC_1464.jpg)
+
+- MediaValet ID: 86c9c38c-02cf-4c8b-9d3b-2471c3a5ce87
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick building and its three arched doors from across the street.
+
+#### 20261104_7-11_RPJCES-ROC_1468
+
+![20261104_7-11_RPJCES-ROC_1468](uncommon-elementary-schools/20261104_7-11_RPJCES-ROC_1468.jpg)
+
+- MediaValet ID: e7ee88df-d935-436b-8ccc-0253cf6ff146
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The three arched blue doors, each with its Rochester Prep sign.
+
+#### 20261104_7-11_RPJCES-ROC_1469
+
+![20261104_7-11_RPJCES-ROC_1469](uncommon-elementary-schools/20261104_7-11_RPJCES-ROC_1469.jpg)
+
+- MediaValet ID: baba0a13-0521-464e-a88c-ad098d6ddc93
+- Shot November 4, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The red brick corner with the Rochester Prep banner and the blue awning.
+
+### Find an Elementary School: Rochester Prep St. Jacob Campus Elementary School: 6 exterior photos
+
+#### 20261110_7-11_RPSJCES-ROC_0197
+
+![20261110_7-11_RPSJCES-ROC_0197](uncommon-elementary-schools/20261110_7-11_RPSJCES-ROC_0197.jpg)
+
+- MediaValet ID: d8ecc9a8-20a3-401f-b80f-3d7d563b0232
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The St. Jacob doorway with its giant pencils and Greatness Starts Here doors.
+
+#### 20261110_7-11_RPSJCES-ROC_0183
+
+![20261110_7-11_RPSJCES-ROC_0183](uncommon-elementary-schools/20261110_7-11_RPSJCES-ROC_0183.jpg)
+
+- MediaValet ID: 3797f061-f331-434f-9d63-495a2e10c870
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The long brick St. Jacob building from the street, the pencil doorway in the middle.
+
+#### 20261110_7-11_RPSJCES-ROC_0187
+
+![20261110_7-11_RPSJCES-ROC_0187](uncommon-elementary-schools/20261110_7-11_RPSJCES-ROC_0187.jpg)
+
+- MediaValet ID: abdcacd0-2dec-4c7e-910f-10b473f9ba13
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick building and its white cupola from the corner, banners on the fence.
+
+#### 20261110_7-11_RPSJCES-ROC_0188
+
+![20261110_7-11_RPSJCES-ROC_0188](uncommon-elementary-schools/20261110_7-11_RPSJCES-ROC_0188.jpg)
+
+- MediaValet ID: 31ab216e-99c4-4cc5-82b2-118eef0d08d9
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The whole St. Jacob building from the far corner, the flag flying.
+
+#### 20261110_7-11_RPSJCES-ROC_0193
+
+![20261110_7-11_RPSJCES-ROC_0193](uncommon-elementary-schools/20261110_7-11_RPSJCES-ROC_0193.jpg)
+
+- MediaValet ID: bf4ff908-f6c8-4a61-a6a1-ecc0a5385e03
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The building from the corner under the flag, banners along the fence.
+
+#### 20261110_7-11_RPSJCES-ROC_0194
+
+![20261110_7-11_RPSJCES-ROC_0194](uncommon-elementary-schools/20261110_7-11_RPSJCES-ROC_0194.jpg)
+
+- MediaValet ID: b2e7e453-9b48-4cd2-ad50-f293cd17ab32
+- Shot November 10, 2026. RPSJC–ES - Rochester Prep St. Jacob Campus – Elementary School, Rochester, elementary school. 4742 x 3163, landscape. Release status: blank.
+- Why: The brick building and cupola close to the corner, banners on the fence.
