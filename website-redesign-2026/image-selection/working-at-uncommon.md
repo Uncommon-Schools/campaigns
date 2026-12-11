@@ -317,7 +317,7 @@ Every person the copy names was searched by name. What was found, so nobody repe
 
 ---
 
-## 5. Uncommon Stories (3 options, proposed December 4, 2026)
+## 5. Uncommon Stories (proposed December 4, 2026; Justin Salvador replaced by Yvanna Saint-Fort, December 11, 2026)
 
 **Brief.** Copy: a quote from Justin Salvador, Principal, Uncommon Charter High School, with Watch Video. The photo has to be Justin Salvador himself (a name search), or failing that a poster frame of Uncommon Charter High School staff. Anthony's open question on the Homepage (Justin Salvador portraits in a landscape slot) applies here too; this slot is roughly square, so his portraits fit.
 
@@ -352,6 +352,56 @@ Every person the copy names was searched by name. What was found, so nobody repe
 - Why: Justin in his gown handing a diploma to a graduate, both smiling at the camera. The one landscape photo of him; also on the Homepage.
 
 **Change of December 11, 2026 (D-156).** On Anthony's word, all three photos of Justin Salvador came out of this portal section and out of the working collection; the section is now empty. The page document's featured testimonial became Yvanna Saint-Fort on December 9 (D-143); photos for this section were not chosen in this change. The portal was read back and republished the same day.
+
+**Change of December 11, 2026 (D-157).** On Anthony's yes, the six Yvanna Saint-Fort options already approved for the Homepage's Uncommon Stories (D-141) went into this portal section and the working collection (now 78 photos), as options 4 to 9 below. Her records name her under People; all six are Camden Prep Copewood Elementary (CPCES), Camden, and landscape; this card is roughly square (section brief), so each will be cropped at the sides. None is in another section of this page (rule 12). The portal was read back (Uncommon Stories 6, every other section unchanged) and republished the same day with "Publish Successful".
+
+### Option 4: 20261116_7-11_CAM_CPCES_0603
+
+![Option 4](working-at-uncommon/20261116_7-11_CAM_CPCES_0603.jpg)
+
+- MediaValet ID: f3d8e46d-8584-46b8-ad18-b17d487ca0d4
+- Shot November 16, 2026 (SY 26-27). CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna alone in her school's hallway, both thumbs up, a wide smile straight at the camera. The clearest "this is her" still for a name card. Also on the Homepage (another page, so rule 12 holds).
+
+### Option 5: 20261116_7-11_CAM_CPCES_1185
+
+![Option 5](working-at-uncommon/20261116_7-11_CAM_CPCES_1185.jpg)
+
+- MediaValet ID: e540f1a3-91d1-43aa-851d-f6a0b8ff3d5f
+- Shot November 16, 2026. CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna in the hallway with three of her students, all smiling at the camera. Shows her with the children she serves. Also on the Homepage and Careers catalogs (other pages, so rule 12 holds).
+
+### Option 6: 20261116_7-11_CAM_CPCES_1344
+
+![Option 6](working-at-uncommon/20261116_7-11_CAM_CPCES_1344.jpg)
+
+- MediaValet ID: 44555c5f-d4f7-4137-b2aa-c104ee9ef911
+- Shot November 16, 2026. CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna smiling at the camera in front of the school's painted staircase (Caring, Responsibility, Courage, Justice, Respect). Places her clearly in her school. Also on the Homepage (another page, so rule 12 holds).
+
+### Option 7: 20261116_7-11_CAM_CPCES_0328
+
+![Option 7](working-at-uncommon/20261116_7-11_CAM_CPCES_0328.jpg)
+
+- MediaValet ID: 090f1256-a616-4d8a-93ad-a7d9005318a7
+- Shot November 16, 2026. CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status blank.
+- Why: Yvanna leading a full room of students, arm raised, the children's hands up with hers. The one action shot: her at work, not posing. Also on the Homepage (another page, so rule 12 holds).
+
+### Option 8: _retouched_20251113_CAM_CPCES_7-11_0927
+
+![Option 8](working-at-uncommon/_retouched_20251113_CAM_CPCES_7-11_0927.jpg)
+
+- MediaValet ID: cd905ecd-11ca-49cc-9973-70aad4f3ef6b
+- Shot November 13, 2025. Camden Retouched category; the unretouched original (20251113_CAM_CPCES_7-11_0927) records CPCES, Camden, elementary school, SY 25-26. 4742 x 3163, landscape. Release status "Approved", "Approved for External Use: Yes".
+- Why: Yvanna laughing with three students in the hallway, everyone delighted. Retouched and approved for external use. Also on the Homepage and the Find a School, Careers and Mission catalogs (other pages).
+
+### Option 9: 20251113_CAM_CPCES_7-11_0538
+
+![Option 9](working-at-uncommon/20251113_CAM_CPCES_7-11_0538.jpg)
+
+- MediaValet ID: 57156aaa-896d-45f9-823e-0134d7c3136d
+- Shot November 13, 2025 (SY 25-26). CPCES, Camden, elementary school. 4742 x 3163, landscape. Release status "Not Yet Reported".
+- Why: Yvanna laughing toward the camera in front of a "School Mission" sign. Energetic and warm; the sign ties her to the school's purpose. Also on the Homepage (another page, so rule 12 holds).
 
 ---
 
