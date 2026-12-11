@@ -70,7 +70,7 @@ Status: published December 4, 2026, all fourteen sections in the portal, unprune
 
 Every person the copy names was searched by name. What was found, so nobody repeats the search:
 
-- **Justin Salvador** (Uncommon Stories): the three photos the Homepage catalog found are proposed here too, since it is his quote.
+- **Justin Salvador** (Uncommon Stories): the three photos the Homepage catalog found were proposed here too, since it was his quote. All three, and the Hero hallway photo that very likely shows him, came out on December 11, 2026 (D-156). The library tags him by name: the first 233 results of that search, checked on December 11 against all 16 project collections, matched only the photos removed then, and every photo in those collections was also checked by eye.
 - **Tim O'Leary** (Teachers tab): one frame, Roxies26-771, a man with a "Tim" name badge at the Roxbury Prep Roxies event, and a place card for "Timothy O'Leary" from the same event (IMG_4088, a table, no person). Proposed as option 1 of the Teachers tab, for Anthony to confirm it is him.
 - **Shradha Patel** (School Leaders tab): no photo of her. The search finds a 2022 Zoom screen and two undated frames without her.
 - **Sunita Yadavalli** (Operations tab): four undated frames (IMG_2555, 2556, 2557, 2615) from a Camden Prep Copewood Elementary "Week 1" set: a woman with a name badge, looking down, beside a boy at a construction site, and a poster board. Not proposed: no shoot date (rule 5) and she does not face the camera (rule 9). Named here in case Anthony knows the badge is hers.
@@ -86,6 +86,8 @@ Every person the copy names was searched by name. What was found, so nobody repe
 **Brief.** Copy: "Extraordinary Work. Extraordinary Colleagues." and colleagues "as invested in your success as they are in their students'". The photo has to show adults who work together, glad to be there, ideally with students in the frame so the work is visible. Educators, not children, are the subject: this page speaks to job candidates.
 
 ### Option 1: 20251020_BROOKLYN_UCHS_347-2
+
+**Removed December 11, 2026 (D-156).** Very likely Justin Salvador, the man in the brown sweater (matched by eye; the library does not tag him on it); it came out of the portal section and the working collection.
 
 ![Option 1](working-at-uncommon/20251020_BROOKLYN_UCHS_347-2.jpg)
 
@@ -140,6 +142,8 @@ Every person the copy names was searched by name. What was found, so nobody repe
 - MediaValet ID: fd0481f2-fc8e-4355-8c78-640132fcb8fd
 - Shot October 27, 2026. Vailsburg Elementary, Newark, elementary school. 4742 x 3163, landscape. Release status: blank.
 - Why: five women hugging close and grinning at the camera. The tightest group, the clearest "invested in each other"; Newark.
+
+**Change of December 11, 2026 (D-156).** On Anthony's word, option 1 (20251020_BROOKLYN_UCHS_347-2) came out of the portal section and out of the working collection "Website Redesign - Working at Uncommon": the man in the brown sweater is very likely Justin Salvador. The section was read back with 6 options and the portal republished the same day.
 
 ---
 
@@ -319,6 +323,8 @@ Every person the copy names was searched by name. What was found, so nobody repe
 
 ### Option 1: 20261006_7-2_UCHS-BROOKLY_0368
 
+**Removed December 11, 2026 (D-156).** Justin Salvador is in this photo; it came out of the portal section and the working collection.
+
 ![Option 1](working-at-uncommon/20261006_7-2_UCHS-BROOKLY_0368.jpg)
 
 - MediaValet ID: 9b7cc02d-2c65-43b4-9df8-ef3b42b56ea4
@@ -326,6 +332,8 @@ Every person the copy names was searched by name. What was found, so nobody repe
 - Why: Justin Salvador himself, arms crossed, smiling, in front of his school's lion mural. Portrait, which suits a near-square card; also proposed on the Homepage.
 
 ### Option 2: 20261006_7-2_UCHS-BROOKLY_0367
+
+**Removed December 11, 2026 (D-156).** Justin Salvador is in this photo; it came out of the portal section and the working collection.
 
 ![Option 2](working-at-uncommon/20261006_7-2_UCHS-BROOKLY_0367.jpg)
 
@@ -335,11 +343,15 @@ Every person the copy names was searched by name. What was found, so nobody repe
 
 ### Option 3: 20250612_2-UCHS-Graduation-IGNOTZ_1259
 
+**Removed December 11, 2026 (D-156).** Justin Salvador is in this photo; it came out of the portal section and the working collection.
+
 ![Option 3](working-at-uncommon/20250612_2-UCHS-Graduation-IGNOTZ_1259.jpg)
 
 - MediaValet ID: 9c3286ab-df37-4cd4-8cf8-d804530f13c0
 - Shot June 12, 2025. Uncommon Charter High School, NYC, high school. 4241 x 2829, landscape. Release status: Not Yet Reported.
 - Why: Justin in his gown handing a diploma to a graduate, both smiling at the camera. The one landscape photo of him; also on the Homepage.
+
+**Change of December 11, 2026 (D-156).** On Anthony's word, all three photos of Justin Salvador came out of this portal section and out of the working collection; the section is now empty. The page document's featured testimonial became Yvanna Saint-Fort on December 9 (D-143); photos for this section were not chosen in this change. The portal was read back and republished the same day.
 
 ---
 

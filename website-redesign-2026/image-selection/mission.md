@@ -438,6 +438,8 @@ December 10, 2026: five school exteriors added to Explore Uncommon Schools (now 
 
 ### Option 1: 20250612_2-UCHS-Graduation-IGNOTZ_1416
 
+**Removed December 11, 2026 (D-156).** Justin Salvador is at the podium, top right (the library tags him on it); it came out of the portal section and the working collection.
+
 ![Option 1](mission/20250612_2-UCHS-Graduation-IGNOTZ_1416.jpg)
 
 - MediaValet ID: 5e15c7ab-aac2-46f9-8671-2d40adbc48af
@@ -477,6 +479,8 @@ December 10, 2026: five school exteriors added to Explore Uncommon Schools (now 
 - Why: the auditorium from above, the Class of 2026 holding up pennants from Canton to Albright to Buffalo State. The most recent signing day; a texture of colleges for a tile.
 
 **Also read at full size, not proposed:** grad_c_rochesterprep_2026-06-04-189 and -833, graduation_rochesterprep_stage_20250605-215, 20250612_1-UCC-Graduation-IGNOTZ_0807 and 20250612_4-ULC-Graduation-IGNOTZ_1554 (faces turned up or away, or a second frame of a section 2 option); _DSC3210 (About Uncommon's pick).
+
+**Change of December 11, 2026 (D-156).** On Anthony's word, option 1 (20250612_2-UCHS-Graduation-IGNOTZ_1416) came out of the portal section and out of the working collection "Website Redesign - Mission": Justin Salvador is at the podium. The section was read back with 4 options and the portal republished the same day.
 
 ## 8. Uncommon Stories (proposed December 3, 2026)
 

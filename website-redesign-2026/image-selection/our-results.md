@@ -179,6 +179,8 @@ Not proposed after judging at full size: the second frame of the Roxbury stairca
 
 ### Option 7: 20250612_2-UCHS-Graduation-IGNOTZ_1259
 
+**Removed December 11, 2026 (D-156).** Justin Salvador is in this photo; it came out of the portal section and the working collection.
+
 ![Option 7](our-results/20250612_2-UCHS-Graduation-IGNOTZ_1259.jpg)
 
 - MediaValet ID: 9c3286ab-df37-4cd4-8cf8-d804530f13c0
@@ -236,6 +238,8 @@ Not proposed after judging at full size: the second frame of the Roxbury stairca
 Also in the library, found by the later name searches and not yet judged: alumni portrait sessions from June 2024 (Rochester Prep, files 20240607_ROCHESTER_RPHS-alumni_DK-IGNOTZ; Newark, 20240617_NEWARK_AlumniPortraits-IGNOTZ) and May to June 2025 (named alumni Sammy, Ernest, RJ, Collen, Brianna; Newark, Roy). They are a pool for swaps if Anthony wants an alumni face from Rochester or Newark here.
 
 Not proposed from the same pool: 20260529_SSD_RPHS-BOSTON_0147 (a senior speaking at the podium; the person beside him looks down, so the frame does not read as joyous), the wide pennant crowds from the ULC signing day (faces too small for a poster), and the studio portrait of Francesca reading a picture book (0178; the book does not fit the copy).
+
+**Change of December 11, 2026 (D-156).** On Anthony's word, option 7 (20250612_2-UCHS-Graduation-IGNOTZ_1259, Justin Salvador handing the diploma) came out of the portal section and out of the working collection "Website Redesign - Our Results". The section was read back with 12 options and the portal republished the same day.
 
 ## Explore Uncommon Schools (proposed December 3, 2026)
 
